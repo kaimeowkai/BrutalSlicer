@@ -1,0 +1,631 @@
+﻿Nozzle mm,Process,T0,T1,T2,T3,Tower strategy,Result,Sliced grams,Tool changes
+0.4,0.20mm Standard @FF AD5X,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X,Flashforge PLA Basic @FF AD5X,Flashforge PLA Color Change @FF AD5X,standard,Pass,7.31,75
+0.4,0.20mm Standard @FF AD5X,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X,Flashforge PLA Basic @FF AD5X,Flashforge PLA Color Change @FF AD5X,off,Pass,2.91,75
+0.4,0.20mm Standard @FF AD5X,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X,Flashforge PLA Basic @FF AD5X,Flashforge PLA Color Change @FF AD5X,inside,Pass,2.91,75
+0.4,0.20mm Standard @FF AD5X,Flashforge HS PLA @FF AD5X,Flashforge PLA Basic @FF AD5X,Flashforge PLA Color Change @FF AD5X,Flashforge PLA Galaxy @FF AD5X,standard,Pass,7.31,75
+0.4,0.20mm Standard @FF AD5X,Flashforge HS PLA @FF AD5X,Flashforge PLA Basic @FF AD5X,Flashforge PLA Color Change @FF AD5X,Flashforge PLA Galaxy @FF AD5X,off,Pass,2.91,75
+0.4,0.20mm Standard @FF AD5X,Flashforge HS PLA @FF AD5X,Flashforge PLA Basic @FF AD5X,Flashforge PLA Color Change @FF AD5X,Flashforge PLA Galaxy @FF AD5X,inside,Pass,2.91,75
+0.4,0.20mm Standard @FF AD5X,Flashforge PLA Basic @FF AD5X,Flashforge PLA Color Change @FF AD5X,Flashforge PLA Galaxy @FF AD5X,Flashforge PLA Luminous @FF AD5X,standard,Pass,7.31,75
+0.4,0.20mm Standard @FF AD5X,Flashforge PLA Basic @FF AD5X,Flashforge PLA Color Change @FF AD5X,Flashforge PLA Galaxy @FF AD5X,Flashforge PLA Luminous @FF AD5X,off,Pass,2.91,75
+0.4,0.20mm Standard @FF AD5X,Flashforge PLA Basic @FF AD5X,Flashforge PLA Color Change @FF AD5X,Flashforge PLA Galaxy @FF AD5X,Flashforge PLA Luminous @FF AD5X,inside,Pass,2.91,75
+0.4,0.20mm Standard @FF AD5X,Flashforge PLA Color Change @FF AD5X,Flashforge PLA Galaxy @FF AD5X,Flashforge PLA Luminous @FF AD5X,Flashforge PLA Matte @FF AD5X,standard,Pass,7.31,75
+0.4,0.20mm Standard @FF AD5X,Flashforge PLA Color Change @FF AD5X,Flashforge PLA Galaxy @FF AD5X,Flashforge PLA Luminous @FF AD5X,Flashforge PLA Matte @FF AD5X,off,Pass,2.91,75
+0.4,0.20mm Standard @FF AD5X,Flashforge PLA Color Change @FF AD5X,Flashforge PLA Galaxy @FF AD5X,Flashforge PLA Luminous @FF AD5X,Flashforge PLA Matte @FF AD5X,inside,Pass,2.91,75
+0.4,0.20mm Standard @FF AD5X,Flashforge PLA Galaxy @FF AD5X,Flashforge PLA Luminous @FF AD5X,Flashforge PLA Matte @FF AD5X,Flashforge PLA Metal @FF AD5X,standard,Pass,7.31,75
+0.4,0.20mm Standard @FF AD5X,Flashforge PLA Galaxy @FF AD5X,Flashforge PLA Luminous @FF AD5X,Flashforge PLA Matte @FF AD5X,Flashforge PLA Metal @FF AD5X,off,Pass,2.91,75
+0.4,0.20mm Standard @FF AD5X,Flashforge PLA Galaxy @FF AD5X,Flashforge PLA Luminous @FF AD5X,Flashforge PLA Matte @FF AD5X,Flashforge PLA Metal @FF AD5X,inside,Pass,2.91,75
+0.4,0.20mm Standard @FF AD5X,Flashforge PLA Luminous @FF AD5X,Flashforge PLA Matte @FF AD5X,Flashforge PLA Metal @FF AD5X,Flashforge PLA Pro @FF AD5X,standard,Pass,7.31,75
+0.4,0.20mm Standard @FF AD5X,Flashforge PLA Luminous @FF AD5X,Flashforge PLA Matte @FF AD5X,Flashforge PLA Metal @FF AD5X,Flashforge PLA Pro @FF AD5X,off,Pass,2.91,75
+0.4,0.20mm Standard @FF AD5X,Flashforge PLA Luminous @FF AD5X,Flashforge PLA Matte @FF AD5X,Flashforge PLA Metal @FF AD5X,Flashforge PLA Pro @FF AD5X,inside,Pass,2.91,75
+0.4,0.20mm Standard @FF AD5X,Flashforge PLA Matte @FF AD5X,Flashforge PLA Metal @FF AD5X,Flashforge PLA Pro @FF AD5X,Flashforge PLA Silk @FF AD5X,standard,Pass,7.30,75
+0.4,0.20mm Standard @FF AD5X,Flashforge PLA Matte @FF AD5X,Flashforge PLA Metal @FF AD5X,Flashforge PLA Pro @FF AD5X,Flashforge PLA Silk @FF AD5X,off,Pass,2.90,75
+0.4,0.20mm Standard @FF AD5X,Flashforge PLA Matte @FF AD5X,Flashforge PLA Metal @FF AD5X,Flashforge PLA Pro @FF AD5X,Flashforge PLA Silk @FF AD5X,inside,Pass,2.90,75
+0.4,0.20mm Standard @FF AD5X,Flashforge PLA Metal @FF AD5X,Flashforge PLA Pro @FF AD5X,Flashforge PLA Silk @FF AD5X,Flashforge PLA Sparkle @FF AD5X,standard,Pass,7.30,75
+0.4,0.20mm Standard @FF AD5X,Flashforge PLA Metal @FF AD5X,Flashforge PLA Pro @FF AD5X,Flashforge PLA Silk @FF AD5X,Flashforge PLA Sparkle @FF AD5X,off,Pass,2.90,75
+0.4,0.20mm Standard @FF AD5X,Flashforge PLA Metal @FF AD5X,Flashforge PLA Pro @FF AD5X,Flashforge PLA Silk @FF AD5X,Flashforge PLA Sparkle @FF AD5X,inside,Pass,2.90,75
+0.4,0.20mm Standard @FF AD5X,Flashforge PLA Pro @FF AD5X,Flashforge PLA Silk @FF AD5X,Flashforge PLA Sparkle @FF AD5X,Generic HS PLA @Flashforge,standard,Pass,7.30,75
+0.4,0.20mm Standard @FF AD5X,Flashforge PLA Pro @FF AD5X,Flashforge PLA Silk @FF AD5X,Flashforge PLA Sparkle @FF AD5X,Generic HS PLA @Flashforge,off,Pass,2.90,75
+0.4,0.20mm Standard @FF AD5X,Flashforge PLA Pro @FF AD5X,Flashforge PLA Silk @FF AD5X,Flashforge PLA Sparkle @FF AD5X,Generic HS PLA @Flashforge,inside,Pass,2.90,75
+0.4,0.20mm Standard @FF AD5X,Flashforge PLA Silk @FF AD5X,Flashforge PLA Sparkle @FF AD5X,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,standard,Pass,7.31,75
+0.4,0.20mm Standard @FF AD5X,Flashforge PLA Silk @FF AD5X,Flashforge PLA Sparkle @FF AD5X,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,off,Pass,2.91,75
+0.4,0.20mm Standard @FF AD5X,Flashforge PLA Silk @FF AD5X,Flashforge PLA Sparkle @FF AD5X,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,inside,Pass,2.91,75
+0.4,0.20mm Standard @FF AD5X,Flashforge PLA Sparkle @FF AD5X,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,standard,Pass,7.35,75
+0.4,0.20mm Standard @FF AD5X,Flashforge PLA Sparkle @FF AD5X,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,off,Pass,2.95,75
+0.4,0.20mm Standard @FF AD5X,Flashforge PLA Sparkle @FF AD5X,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,inside,Pass,2.95,75
+0.4,0.20mm Standard @FF AD5X,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,standard,Pass,7.44,75
+0.4,0.20mm Standard @FF AD5X,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,off,Pass,3.00,75
+0.4,0.20mm Standard @FF AD5X,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,inside,Pass,3.00,75
+0.4,0.20mm Standard @FF AD5X,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,standard,Pass,7.44,75
+0.4,0.20mm Standard @FF AD5X,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,off,Pass,3.01,75
+0.4,0.20mm Standard @FF AD5X,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,inside,Pass,3.01,75
+0.4,0.20mm Standard @FF AD5X,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,standard,Pass,7.47,75
+0.4,0.20mm Standard @FF AD5X,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,off,Pass,3.02,75
+0.4,0.20mm Standard @FF AD5X,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,inside,Pass,3.02,75
+0.4,0.20mm Standard @FF AD5X,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,standard,Pass,7.45,75
+0.4,0.20mm Standard @FF AD5X,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,off,Pass,3.01,75
+0.4,0.20mm Standard @FF AD5X,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,inside,Pass,3.01,75
+0.4,0.20mm Standard @FF AD5X,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,standard,Pass,7.19,75
+0.4,0.20mm Standard @FF AD5X,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,off,Pass,2.91,75
+0.4,0.20mm Standard @FF AD5X,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,inside,Pass,2.91,75
+0.4,0.20mm Standard @FF AD5X,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,standard,Pass,7.20,75
+0.4,0.20mm Standard @FF AD5X,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,off,Pass,2.90,75
+0.4,0.20mm Standard @FF AD5X,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,inside,Pass,2.90,75
+0.4,0.20mm Standard @FF AD5X,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X,standard,Pass,7.13,75
+0.4,0.20mm Standard @FF AD5X,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X,off,Pass,2.87,75
+0.4,0.20mm Standard @FF AD5X,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X,inside,Pass,2.87,75
+0.4,0.20mm Standard @FF AD5X,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X,Flashforge PLA Basic @FF AD5X,standard,Pass,7.10,75
+0.4,0.20mm Standard @FF AD5X,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X,Flashforge PLA Basic @FF AD5X,off,Pass,2.86,75
+0.4,0.20mm Standard @FF AD5X,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X,Flashforge PLA Basic @FF AD5X,inside,Pass,2.86,75
+0.4,0.16mm Standard @FF AD5X,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X,Flashforge PLA Basic @FF AD5X,Flashforge PLA Color Change @FF AD5X,standard,Pass,8.54,93
+0.4,0.16mm Standard @FF AD5X,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X,Flashforge PLA Basic @FF AD5X,Flashforge PLA Color Change @FF AD5X,off,Pass,2.94,93
+0.4,0.16mm Standard @FF AD5X,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X,Flashforge PLA Basic @FF AD5X,Flashforge PLA Color Change @FF AD5X,inside,Pass,2.94,93
+0.4,0.16mm Standard @FF AD5X,Flashforge HS PLA @FF AD5X,Flashforge PLA Basic @FF AD5X,Flashforge PLA Color Change @FF AD5X,Flashforge PLA Galaxy @FF AD5X,standard,Pass,8.54,93
+0.4,0.16mm Standard @FF AD5X,Flashforge HS PLA @FF AD5X,Flashforge PLA Basic @FF AD5X,Flashforge PLA Color Change @FF AD5X,Flashforge PLA Galaxy @FF AD5X,off,Pass,2.94,93
+0.4,0.16mm Standard @FF AD5X,Flashforge HS PLA @FF AD5X,Flashforge PLA Basic @FF AD5X,Flashforge PLA Color Change @FF AD5X,Flashforge PLA Galaxy @FF AD5X,inside,Pass,2.94,93
+0.4,0.16mm Standard @FF AD5X,Flashforge PLA Basic @FF AD5X,Flashforge PLA Color Change @FF AD5X,Flashforge PLA Galaxy @FF AD5X,Flashforge PLA Luminous @FF AD5X,standard,Pass,8.54,93
+0.4,0.16mm Standard @FF AD5X,Flashforge PLA Basic @FF AD5X,Flashforge PLA Color Change @FF AD5X,Flashforge PLA Galaxy @FF AD5X,Flashforge PLA Luminous @FF AD5X,off,Pass,2.94,93
+0.4,0.16mm Standard @FF AD5X,Flashforge PLA Basic @FF AD5X,Flashforge PLA Color Change @FF AD5X,Flashforge PLA Galaxy @FF AD5X,Flashforge PLA Luminous @FF AD5X,inside,Pass,2.94,93
+0.4,0.16mm Standard @FF AD5X,Flashforge PLA Color Change @FF AD5X,Flashforge PLA Galaxy @FF AD5X,Flashforge PLA Luminous @FF AD5X,Flashforge PLA Matte @FF AD5X,standard,Pass,8.54,93
+0.4,0.16mm Standard @FF AD5X,Flashforge PLA Color Change @FF AD5X,Flashforge PLA Galaxy @FF AD5X,Flashforge PLA Luminous @FF AD5X,Flashforge PLA Matte @FF AD5X,off,Pass,2.94,93
+0.4,0.16mm Standard @FF AD5X,Flashforge PLA Color Change @FF AD5X,Flashforge PLA Galaxy @FF AD5X,Flashforge PLA Luminous @FF AD5X,Flashforge PLA Matte @FF AD5X,inside,Pass,2.94,93
+0.4,0.16mm Standard @FF AD5X,Flashforge PLA Galaxy @FF AD5X,Flashforge PLA Luminous @FF AD5X,Flashforge PLA Matte @FF AD5X,Flashforge PLA Metal @FF AD5X,standard,Pass,8.54,93
+0.4,0.16mm Standard @FF AD5X,Flashforge PLA Galaxy @FF AD5X,Flashforge PLA Luminous @FF AD5X,Flashforge PLA Matte @FF AD5X,Flashforge PLA Metal @FF AD5X,off,Pass,2.94,93
+0.4,0.16mm Standard @FF AD5X,Flashforge PLA Galaxy @FF AD5X,Flashforge PLA Luminous @FF AD5X,Flashforge PLA Matte @FF AD5X,Flashforge PLA Metal @FF AD5X,inside,Pass,2.94,93
+0.4,0.16mm Standard @FF AD5X,Flashforge PLA Luminous @FF AD5X,Flashforge PLA Matte @FF AD5X,Flashforge PLA Metal @FF AD5X,Flashforge PLA Pro @FF AD5X,standard,Pass,8.54,93
+0.4,0.16mm Standard @FF AD5X,Flashforge PLA Luminous @FF AD5X,Flashforge PLA Matte @FF AD5X,Flashforge PLA Metal @FF AD5X,Flashforge PLA Pro @FF AD5X,off,Pass,2.94,93
+0.4,0.16mm Standard @FF AD5X,Flashforge PLA Luminous @FF AD5X,Flashforge PLA Matte @FF AD5X,Flashforge PLA Metal @FF AD5X,Flashforge PLA Pro @FF AD5X,inside,Pass,2.94,93
+0.4,0.16mm Standard @FF AD5X,Flashforge PLA Matte @FF AD5X,Flashforge PLA Metal @FF AD5X,Flashforge PLA Pro @FF AD5X,Flashforge PLA Silk @FF AD5X,standard,Pass,8.53,93
+0.4,0.16mm Standard @FF AD5X,Flashforge PLA Matte @FF AD5X,Flashforge PLA Metal @FF AD5X,Flashforge PLA Pro @FF AD5X,Flashforge PLA Silk @FF AD5X,off,Pass,2.93,93
+0.4,0.16mm Standard @FF AD5X,Flashforge PLA Matte @FF AD5X,Flashforge PLA Metal @FF AD5X,Flashforge PLA Pro @FF AD5X,Flashforge PLA Silk @FF AD5X,inside,Pass,2.93,93
+0.4,0.16mm Standard @FF AD5X,Flashforge PLA Metal @FF AD5X,Flashforge PLA Pro @FF AD5X,Flashforge PLA Silk @FF AD5X,Flashforge PLA Sparkle @FF AD5X,standard,Pass,8.53,93
+0.4,0.16mm Standard @FF AD5X,Flashforge PLA Metal @FF AD5X,Flashforge PLA Pro @FF AD5X,Flashforge PLA Silk @FF AD5X,Flashforge PLA Sparkle @FF AD5X,off,Pass,2.93,93
+0.4,0.16mm Standard @FF AD5X,Flashforge PLA Metal @FF AD5X,Flashforge PLA Pro @FF AD5X,Flashforge PLA Silk @FF AD5X,Flashforge PLA Sparkle @FF AD5X,inside,Pass,2.93,93
+0.4,0.16mm Standard @FF AD5X,Flashforge PLA Pro @FF AD5X,Flashforge PLA Silk @FF AD5X,Flashforge PLA Sparkle @FF AD5X,Generic HS PLA @Flashforge,standard,Pass,8.53,93
+0.4,0.16mm Standard @FF AD5X,Flashforge PLA Pro @FF AD5X,Flashforge PLA Silk @FF AD5X,Flashforge PLA Sparkle @FF AD5X,Generic HS PLA @Flashforge,off,Pass,2.93,93
+0.4,0.16mm Standard @FF AD5X,Flashforge PLA Pro @FF AD5X,Flashforge PLA Silk @FF AD5X,Flashforge PLA Sparkle @FF AD5X,Generic HS PLA @Flashforge,inside,Pass,2.93,93
+0.4,0.16mm Standard @FF AD5X,Flashforge PLA Silk @FF AD5X,Flashforge PLA Sparkle @FF AD5X,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,standard,Pass,8.54,93
+0.4,0.16mm Standard @FF AD5X,Flashforge PLA Silk @FF AD5X,Flashforge PLA Sparkle @FF AD5X,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,off,Pass,2.94,93
+0.4,0.16mm Standard @FF AD5X,Flashforge PLA Silk @FF AD5X,Flashforge PLA Sparkle @FF AD5X,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,inside,Pass,2.94,93
+0.4,0.16mm Standard @FF AD5X,Flashforge PLA Sparkle @FF AD5X,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,standard,Pass,8.58,93
+0.4,0.16mm Standard @FF AD5X,Flashforge PLA Sparkle @FF AD5X,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,off,Pass,2.98,93
+0.4,0.16mm Standard @FF AD5X,Flashforge PLA Sparkle @FF AD5X,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,inside,Pass,2.98,93
+0.4,0.16mm Standard @FF AD5X,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,standard,Pass,8.68,93
+0.4,0.16mm Standard @FF AD5X,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,off,Pass,3.03,93
+0.4,0.16mm Standard @FF AD5X,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,inside,Pass,3.03,93
+0.4,0.16mm Standard @FF AD5X,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,standard,Pass,8.68,93
+0.4,0.16mm Standard @FF AD5X,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,off,Pass,3.04,93
+0.4,0.16mm Standard @FF AD5X,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,inside,Pass,3.04,93
+0.4,0.16mm Standard @FF AD5X,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,standard,Pass,8.71,93
+0.4,0.16mm Standard @FF AD5X,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,off,Pass,3.05,93
+0.4,0.16mm Standard @FF AD5X,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,inside,Pass,3.05,93
+0.4,0.16mm Standard @FF AD5X,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,standard,Pass,8.69,93
+0.4,0.16mm Standard @FF AD5X,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,off,Pass,3.05,93
+0.4,0.16mm Standard @FF AD5X,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,inside,Pass,3.05,93
+0.4,0.16mm Standard @FF AD5X,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,standard,Pass,8.38,93
+0.4,0.16mm Standard @FF AD5X,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,off,Pass,2.94,93
+0.4,0.16mm Standard @FF AD5X,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,inside,Pass,2.94,93
+0.4,0.16mm Standard @FF AD5X,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,standard,Pass,8.40,93
+0.4,0.16mm Standard @FF AD5X,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,off,Pass,2.93,93
+0.4,0.16mm Standard @FF AD5X,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,inside,Pass,2.93,93
+0.4,0.16mm Standard @FF AD5X,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X,standard,Pass,8.31,93
+0.4,0.16mm Standard @FF AD5X,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X,off,Pass,2.90,93
+0.4,0.16mm Standard @FF AD5X,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X,inside,Pass,2.90,93
+0.4,0.16mm Standard @FF AD5X,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X,Flashforge PLA Basic @FF AD5X,standard,Pass,8.28,93
+0.4,0.16mm Standard @FF AD5X,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X,Flashforge PLA Basic @FF AD5X,off,Pass,2.89,93
+0.4,0.16mm Standard @FF AD5X,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X,Flashforge PLA Basic @FF AD5X,inside,Pass,2.89,93
+0.4,0.24mm Draft @FF AD5X,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X,Flashforge PLA Basic @FF AD5X,Flashforge PLA Color Change @FF AD5X,standard,Pass,6.77,63
+0.4,0.24mm Draft @FF AD5X,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X,Flashforge PLA Basic @FF AD5X,Flashforge PLA Color Change @FF AD5X,off,Pass,3.05,63
+0.4,0.24mm Draft @FF AD5X,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X,Flashforge PLA Basic @FF AD5X,Flashforge PLA Color Change @FF AD5X,inside,Pass,3.05,63
+0.4,0.24mm Draft @FF AD5X,Flashforge HS PLA @FF AD5X,Flashforge PLA Basic @FF AD5X,Flashforge PLA Color Change @FF AD5X,Flashforge PLA Galaxy @FF AD5X,standard,Pass,6.77,63
+0.4,0.24mm Draft @FF AD5X,Flashforge HS PLA @FF AD5X,Flashforge PLA Basic @FF AD5X,Flashforge PLA Color Change @FF AD5X,Flashforge PLA Galaxy @FF AD5X,off,Pass,3.05,63
+0.4,0.24mm Draft @FF AD5X,Flashforge HS PLA @FF AD5X,Flashforge PLA Basic @FF AD5X,Flashforge PLA Color Change @FF AD5X,Flashforge PLA Galaxy @FF AD5X,inside,Pass,3.05,63
+0.4,0.24mm Draft @FF AD5X,Flashforge PLA Basic @FF AD5X,Flashforge PLA Color Change @FF AD5X,Flashforge PLA Galaxy @FF AD5X,Flashforge PLA Luminous @FF AD5X,standard,Pass,6.77,63
+0.4,0.24mm Draft @FF AD5X,Flashforge PLA Basic @FF AD5X,Flashforge PLA Color Change @FF AD5X,Flashforge PLA Galaxy @FF AD5X,Flashforge PLA Luminous @FF AD5X,off,Pass,3.05,63
+0.4,0.24mm Draft @FF AD5X,Flashforge PLA Basic @FF AD5X,Flashforge PLA Color Change @FF AD5X,Flashforge PLA Galaxy @FF AD5X,Flashforge PLA Luminous @FF AD5X,inside,Pass,3.05,63
+0.4,0.24mm Draft @FF AD5X,Flashforge PLA Color Change @FF AD5X,Flashforge PLA Galaxy @FF AD5X,Flashforge PLA Luminous @FF AD5X,Flashforge PLA Matte @FF AD5X,standard,Pass,6.77,63
+0.4,0.24mm Draft @FF AD5X,Flashforge PLA Color Change @FF AD5X,Flashforge PLA Galaxy @FF AD5X,Flashforge PLA Luminous @FF AD5X,Flashforge PLA Matte @FF AD5X,off,Pass,3.05,63
+0.4,0.24mm Draft @FF AD5X,Flashforge PLA Color Change @FF AD5X,Flashforge PLA Galaxy @FF AD5X,Flashforge PLA Luminous @FF AD5X,Flashforge PLA Matte @FF AD5X,inside,Pass,3.05,63
+0.4,0.24mm Draft @FF AD5X,Flashforge PLA Galaxy @FF AD5X,Flashforge PLA Luminous @FF AD5X,Flashforge PLA Matte @FF AD5X,Flashforge PLA Metal @FF AD5X,standard,Pass,6.77,63
+0.4,0.24mm Draft @FF AD5X,Flashforge PLA Galaxy @FF AD5X,Flashforge PLA Luminous @FF AD5X,Flashforge PLA Matte @FF AD5X,Flashforge PLA Metal @FF AD5X,off,Pass,3.05,63
+0.4,0.24mm Draft @FF AD5X,Flashforge PLA Galaxy @FF AD5X,Flashforge PLA Luminous @FF AD5X,Flashforge PLA Matte @FF AD5X,Flashforge PLA Metal @FF AD5X,inside,Pass,3.05,63
+0.4,0.24mm Draft @FF AD5X,Flashforge PLA Luminous @FF AD5X,Flashforge PLA Matte @FF AD5X,Flashforge PLA Metal @FF AD5X,Flashforge PLA Pro @FF AD5X,standard,Pass,6.77,63
+0.4,0.24mm Draft @FF AD5X,Flashforge PLA Luminous @FF AD5X,Flashforge PLA Matte @FF AD5X,Flashforge PLA Metal @FF AD5X,Flashforge PLA Pro @FF AD5X,off,Pass,3.05,63
+0.4,0.24mm Draft @FF AD5X,Flashforge PLA Luminous @FF AD5X,Flashforge PLA Matte @FF AD5X,Flashforge PLA Metal @FF AD5X,Flashforge PLA Pro @FF AD5X,inside,Pass,3.05,63
+0.4,0.24mm Draft @FF AD5X,Flashforge PLA Matte @FF AD5X,Flashforge PLA Metal @FF AD5X,Flashforge PLA Pro @FF AD5X,Flashforge PLA Silk @FF AD5X,standard,Pass,6.76,63
+0.4,0.24mm Draft @FF AD5X,Flashforge PLA Matte @FF AD5X,Flashforge PLA Metal @FF AD5X,Flashforge PLA Pro @FF AD5X,Flashforge PLA Silk @FF AD5X,off,Pass,3.03,63
+0.4,0.24mm Draft @FF AD5X,Flashforge PLA Matte @FF AD5X,Flashforge PLA Metal @FF AD5X,Flashforge PLA Pro @FF AD5X,Flashforge PLA Silk @FF AD5X,inside,Pass,3.03,63
+0.4,0.24mm Draft @FF AD5X,Flashforge PLA Metal @FF AD5X,Flashforge PLA Pro @FF AD5X,Flashforge PLA Silk @FF AD5X,Flashforge PLA Sparkle @FF AD5X,standard,Pass,6.76,63
+0.4,0.24mm Draft @FF AD5X,Flashforge PLA Metal @FF AD5X,Flashforge PLA Pro @FF AD5X,Flashforge PLA Silk @FF AD5X,Flashforge PLA Sparkle @FF AD5X,off,Pass,3.03,63
+0.4,0.24mm Draft @FF AD5X,Flashforge PLA Metal @FF AD5X,Flashforge PLA Pro @FF AD5X,Flashforge PLA Silk @FF AD5X,Flashforge PLA Sparkle @FF AD5X,inside,Pass,3.03,63
+0.4,0.24mm Draft @FF AD5X,Flashforge PLA Pro @FF AD5X,Flashforge PLA Silk @FF AD5X,Flashforge PLA Sparkle @FF AD5X,Generic HS PLA @Flashforge,standard,Pass,6.76,63
+0.4,0.24mm Draft @FF AD5X,Flashforge PLA Pro @FF AD5X,Flashforge PLA Silk @FF AD5X,Flashforge PLA Sparkle @FF AD5X,Generic HS PLA @Flashforge,off,Pass,3.03,63
+0.4,0.24mm Draft @FF AD5X,Flashforge PLA Pro @FF AD5X,Flashforge PLA Silk @FF AD5X,Flashforge PLA Sparkle @FF AD5X,Generic HS PLA @Flashforge,inside,Pass,3.03,63
+0.4,0.24mm Draft @FF AD5X,Flashforge PLA Silk @FF AD5X,Flashforge PLA Sparkle @FF AD5X,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,standard,Pass,6.77,63
+0.4,0.24mm Draft @FF AD5X,Flashforge PLA Silk @FF AD5X,Flashforge PLA Sparkle @FF AD5X,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,off,Pass,3.05,63
+0.4,0.24mm Draft @FF AD5X,Flashforge PLA Silk @FF AD5X,Flashforge PLA Sparkle @FF AD5X,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,inside,Pass,3.05,63
+0.4,0.24mm Draft @FF AD5X,Flashforge PLA Sparkle @FF AD5X,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,standard,Pass,6.81,63
+0.4,0.24mm Draft @FF AD5X,Flashforge PLA Sparkle @FF AD5X,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,off,Pass,3.09,63
+0.4,0.24mm Draft @FF AD5X,Flashforge PLA Sparkle @FF AD5X,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,inside,Pass,3.09,63
+0.4,0.24mm Draft @FF AD5X,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,standard,Pass,6.90,63
+0.4,0.24mm Draft @FF AD5X,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,off,Pass,3.14,63
+0.4,0.24mm Draft @FF AD5X,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,inside,Pass,3.14,63
+0.4,0.24mm Draft @FF AD5X,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,standard,Pass,6.90,63
+0.4,0.24mm Draft @FF AD5X,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,off,Pass,3.15,63
+0.4,0.24mm Draft @FF AD5X,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,inside,Pass,3.15,63
+0.4,0.24mm Draft @FF AD5X,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,standard,Pass,6.93,63
+0.4,0.24mm Draft @FF AD5X,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,off,Pass,3.16,63
+0.4,0.24mm Draft @FF AD5X,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,inside,Pass,3.16,63
+0.4,0.24mm Draft @FF AD5X,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,standard,Pass,6.91,63
+0.4,0.24mm Draft @FF AD5X,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,off,Pass,3.16,63
+0.4,0.24mm Draft @FF AD5X,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,inside,Pass,3.16,63
+0.4,0.24mm Draft @FF AD5X,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,standard,Pass,6.67,63
+0.4,0.24mm Draft @FF AD5X,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,off,Pass,3.05,63
+0.4,0.24mm Draft @FF AD5X,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,inside,Pass,3.05,63
+0.4,0.24mm Draft @FF AD5X,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,standard,Pass,6.68,63
+0.4,0.24mm Draft @FF AD5X,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,off,Pass,3.04,63
+0.4,0.24mm Draft @FF AD5X,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,inside,Pass,3.04,63
+0.4,0.24mm Draft @FF AD5X,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X,standard,Pass,6.61,63
+0.4,0.24mm Draft @FF AD5X,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X,off,Pass,3.01,63
+0.4,0.24mm Draft @FF AD5X,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X,inside,Pass,3.01,63
+0.4,0.24mm Draft @FF AD5X,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X,Flashforge PLA Basic @FF AD5X,standard,Pass,6.58,63
+0.4,0.24mm Draft @FF AD5X,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X,Flashforge PLA Basic @FF AD5X,off,Pass,2.99,63
+0.4,0.24mm Draft @FF AD5X,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X,Flashforge PLA Basic @FF AD5X,inside,Pass,2.99,63
+0.25,0.12mm Standard @FF AD5X 0.25 nozzle,Flashforge HS PLA @FF AD5X 0.25 nozzle,Flashforge PLA Basic @FF AD5X 0.25 nozzle,Flashforge PLA Color Change @FF AD5X 0.25 nozzle,Flashforge PLA Galaxy @FF AD5X 0.25 nozzle,standard,Pass,9.70,123
+0.25,0.12mm Standard @FF AD5X 0.25 nozzle,Flashforge HS PLA @FF AD5X 0.25 nozzle,Flashforge PLA Basic @FF AD5X 0.25 nozzle,Flashforge PLA Color Change @FF AD5X 0.25 nozzle,Flashforge PLA Galaxy @FF AD5X 0.25 nozzle,off,Pass,2.57,123
+0.25,0.12mm Standard @FF AD5X 0.25 nozzle,Flashforge HS PLA @FF AD5X 0.25 nozzle,Flashforge PLA Basic @FF AD5X 0.25 nozzle,Flashforge PLA Color Change @FF AD5X 0.25 nozzle,Flashforge PLA Galaxy @FF AD5X 0.25 nozzle,inside,Pass,2.57,123
+0.25,0.12mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Basic @FF AD5X 0.25 nozzle,Flashforge PLA Color Change @FF AD5X 0.25 nozzle,Flashforge PLA Galaxy @FF AD5X 0.25 nozzle,Flashforge PLA Luminous @FF AD5X 0.25 nozzle,standard,Pass,9.70,123
+0.25,0.12mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Basic @FF AD5X 0.25 nozzle,Flashforge PLA Color Change @FF AD5X 0.25 nozzle,Flashforge PLA Galaxy @FF AD5X 0.25 nozzle,Flashforge PLA Luminous @FF AD5X 0.25 nozzle,off,Pass,2.57,123
+0.25,0.12mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Basic @FF AD5X 0.25 nozzle,Flashforge PLA Color Change @FF AD5X 0.25 nozzle,Flashforge PLA Galaxy @FF AD5X 0.25 nozzle,Flashforge PLA Luminous @FF AD5X 0.25 nozzle,inside,Pass,2.57,123
+0.25,0.12mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Color Change @FF AD5X 0.25 nozzle,Flashforge PLA Galaxy @FF AD5X 0.25 nozzle,Flashforge PLA Luminous @FF AD5X 0.25 nozzle,Flashforge PLA Matte @FF AD5X 0.25 nozzle,standard,Pass,9.70,123
+0.25,0.12mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Color Change @FF AD5X 0.25 nozzle,Flashforge PLA Galaxy @FF AD5X 0.25 nozzle,Flashforge PLA Luminous @FF AD5X 0.25 nozzle,Flashforge PLA Matte @FF AD5X 0.25 nozzle,off,Pass,2.57,123
+0.25,0.12mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Color Change @FF AD5X 0.25 nozzle,Flashforge PLA Galaxy @FF AD5X 0.25 nozzle,Flashforge PLA Luminous @FF AD5X 0.25 nozzle,Flashforge PLA Matte @FF AD5X 0.25 nozzle,inside,Pass,2.57,123
+0.25,0.12mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Galaxy @FF AD5X 0.25 nozzle,Flashforge PLA Luminous @FF AD5X 0.25 nozzle,Flashforge PLA Matte @FF AD5X 0.25 nozzle,Flashforge PLA Metal @FF AD5X 0.25 nozzle,standard,Pass,9.70,123
+0.25,0.12mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Galaxy @FF AD5X 0.25 nozzle,Flashforge PLA Luminous @FF AD5X 0.25 nozzle,Flashforge PLA Matte @FF AD5X 0.25 nozzle,Flashforge PLA Metal @FF AD5X 0.25 nozzle,off,Pass,2.57,123
+0.25,0.12mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Galaxy @FF AD5X 0.25 nozzle,Flashforge PLA Luminous @FF AD5X 0.25 nozzle,Flashforge PLA Matte @FF AD5X 0.25 nozzle,Flashforge PLA Metal @FF AD5X 0.25 nozzle,inside,Pass,2.57,123
+0.25,0.12mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Luminous @FF AD5X 0.25 nozzle,Flashforge PLA Matte @FF AD5X 0.25 nozzle,Flashforge PLA Metal @FF AD5X 0.25 nozzle,Flashforge PLA Pro @FF AD5X 0.25 nozzle,standard,Pass,9.70,123
+0.25,0.12mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Luminous @FF AD5X 0.25 nozzle,Flashforge PLA Matte @FF AD5X 0.25 nozzle,Flashforge PLA Metal @FF AD5X 0.25 nozzle,Flashforge PLA Pro @FF AD5X 0.25 nozzle,off,Pass,2.57,123
+0.25,0.12mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Luminous @FF AD5X 0.25 nozzle,Flashforge PLA Matte @FF AD5X 0.25 nozzle,Flashforge PLA Metal @FF AD5X 0.25 nozzle,Flashforge PLA Pro @FF AD5X 0.25 nozzle,inside,Pass,2.57,123
+0.25,0.12mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Matte @FF AD5X 0.25 nozzle,Flashforge PLA Metal @FF AD5X 0.25 nozzle,Flashforge PLA Pro @FF AD5X 0.25 nozzle,Flashforge PLA Silk @FF AD5X 0.25 nozzle,standard,Pass,9.70,123
+0.25,0.12mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Matte @FF AD5X 0.25 nozzle,Flashforge PLA Metal @FF AD5X 0.25 nozzle,Flashforge PLA Pro @FF AD5X 0.25 nozzle,Flashforge PLA Silk @FF AD5X 0.25 nozzle,off,Pass,2.57,123
+0.25,0.12mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Matte @FF AD5X 0.25 nozzle,Flashforge PLA Metal @FF AD5X 0.25 nozzle,Flashforge PLA Pro @FF AD5X 0.25 nozzle,Flashforge PLA Silk @FF AD5X 0.25 nozzle,inside,Pass,2.57,123
+0.25,0.12mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Metal @FF AD5X 0.25 nozzle,Flashforge PLA Pro @FF AD5X 0.25 nozzle,Flashforge PLA Silk @FF AD5X 0.25 nozzle,Flashforge PLA Sparkle @FF AD5X 0.25 nozzle,standard,Pass,9.70,123
+0.25,0.12mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Metal @FF AD5X 0.25 nozzle,Flashforge PLA Pro @FF AD5X 0.25 nozzle,Flashforge PLA Silk @FF AD5X 0.25 nozzle,Flashforge PLA Sparkle @FF AD5X 0.25 nozzle,off,Pass,2.57,123
+0.25,0.12mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Metal @FF AD5X 0.25 nozzle,Flashforge PLA Pro @FF AD5X 0.25 nozzle,Flashforge PLA Silk @FF AD5X 0.25 nozzle,Flashforge PLA Sparkle @FF AD5X 0.25 nozzle,inside,Pass,2.57,123
+0.25,0.12mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Pro @FF AD5X 0.25 nozzle,Flashforge PLA Silk @FF AD5X 0.25 nozzle,Flashforge PLA Sparkle @FF AD5X 0.25 nozzle,Generic HS PLA @FF AD5M 0.25 Nozzle,standard,Pass,9.72,123
+0.25,0.12mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Pro @FF AD5X 0.25 nozzle,Flashforge PLA Silk @FF AD5X 0.25 nozzle,Flashforge PLA Sparkle @FF AD5X 0.25 nozzle,Generic HS PLA @FF AD5M 0.25 Nozzle,off,Pass,2.58,123
+0.25,0.12mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Pro @FF AD5X 0.25 nozzle,Flashforge PLA Silk @FF AD5X 0.25 nozzle,Flashforge PLA Sparkle @FF AD5X 0.25 nozzle,Generic HS PLA @FF AD5M 0.25 Nozzle,inside,Pass,2.58,123
+0.25,0.12mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Silk @FF AD5X 0.25 nozzle,Flashforge PLA Sparkle @FF AD5X 0.25 nozzle,Generic HS PLA @FF AD5M 0.25 Nozzle,Generic PLA @FF AD5M 0.25 Nozzle,standard,Pass,9.73,123
+0.25,0.12mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Silk @FF AD5X 0.25 nozzle,Flashforge PLA Sparkle @FF AD5X 0.25 nozzle,Generic HS PLA @FF AD5M 0.25 Nozzle,Generic PLA @FF AD5M 0.25 Nozzle,off,Pass,2.60,123
+0.25,0.12mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Silk @FF AD5X 0.25 nozzle,Flashforge PLA Sparkle @FF AD5X 0.25 nozzle,Generic HS PLA @FF AD5M 0.25 Nozzle,Generic PLA @FF AD5M 0.25 Nozzle,inside,Pass,2.60,123
+0.25,0.12mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Sparkle @FF AD5X 0.25 nozzle,Generic HS PLA @FF AD5M 0.25 Nozzle,Generic PLA @FF AD5M 0.25 Nozzle,SUNLU PLA Matte @FF AD5M 0.25 Nozzle,standard,Pass,9.83,123
+0.25,0.12mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Sparkle @FF AD5X 0.25 nozzle,Generic HS PLA @FF AD5M 0.25 Nozzle,Generic PLA @FF AD5M 0.25 Nozzle,SUNLU PLA Matte @FF AD5M 0.25 Nozzle,off,Pass,2.64,123
+0.25,0.12mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Sparkle @FF AD5X 0.25 nozzle,Generic HS PLA @FF AD5M 0.25 Nozzle,Generic PLA @FF AD5M 0.25 Nozzle,SUNLU PLA Matte @FF AD5M 0.25 Nozzle,inside,Pass,2.64,123
+0.25,0.12mm Standard @FF AD5X 0.25 nozzle,Generic HS PLA @FF AD5M 0.25 Nozzle,Generic PLA @FF AD5M 0.25 Nozzle,SUNLU PLA Matte @FF AD5M 0.25 Nozzle,Flashforge HS PLA @FF AD5X 0.25 nozzle,standard,Pass,9.83,123
+0.25,0.12mm Standard @FF AD5X 0.25 nozzle,Generic HS PLA @FF AD5M 0.25 Nozzle,Generic PLA @FF AD5M 0.25 Nozzle,SUNLU PLA Matte @FF AD5M 0.25 Nozzle,Flashforge HS PLA @FF AD5X 0.25 nozzle,off,Pass,2.64,123
+0.25,0.12mm Standard @FF AD5X 0.25 nozzle,Generic HS PLA @FF AD5M 0.25 Nozzle,Generic PLA @FF AD5M 0.25 Nozzle,SUNLU PLA Matte @FF AD5M 0.25 Nozzle,Flashforge HS PLA @FF AD5X 0.25 nozzle,inside,Pass,2.64,123
+0.25,0.12mm Standard @FF AD5X 0.25 nozzle,Generic PLA @FF AD5M 0.25 Nozzle,SUNLU PLA Matte @FF AD5M 0.25 Nozzle,Flashforge HS PLA @FF AD5X 0.25 nozzle,Flashforge PLA Basic @FF AD5X 0.25 nozzle,standard,Pass,9.88,123
+0.25,0.12mm Standard @FF AD5X 0.25 nozzle,Generic PLA @FF AD5M 0.25 Nozzle,SUNLU PLA Matte @FF AD5M 0.25 Nozzle,Flashforge HS PLA @FF AD5X 0.25 nozzle,Flashforge PLA Basic @FF AD5X 0.25 nozzle,off,Pass,2.63,123
+0.25,0.12mm Standard @FF AD5X 0.25 nozzle,Generic PLA @FF AD5M 0.25 Nozzle,SUNLU PLA Matte @FF AD5M 0.25 Nozzle,Flashforge HS PLA @FF AD5X 0.25 nozzle,Flashforge PLA Basic @FF AD5X 0.25 nozzle,inside,Pass,2.63,123
+0.25,0.12mm Standard @FF AD5X 0.25 nozzle,SUNLU PLA Matte @FF AD5M 0.25 Nozzle,Flashforge HS PLA @FF AD5X 0.25 nozzle,Flashforge PLA Basic @FF AD5X 0.25 nozzle,Flashforge PLA Color Change @FF AD5X 0.25 nozzle,standard,Pass,9.86,123
+0.25,0.12mm Standard @FF AD5X 0.25 nozzle,SUNLU PLA Matte @FF AD5M 0.25 Nozzle,Flashforge HS PLA @FF AD5X 0.25 nozzle,Flashforge PLA Basic @FF AD5X 0.25 nozzle,Flashforge PLA Color Change @FF AD5X 0.25 nozzle,off,Pass,2.62,123
+0.25,0.12mm Standard @FF AD5X 0.25 nozzle,SUNLU PLA Matte @FF AD5M 0.25 Nozzle,Flashforge HS PLA @FF AD5X 0.25 nozzle,Flashforge PLA Basic @FF AD5X 0.25 nozzle,Flashforge PLA Color Change @FF AD5X 0.25 nozzle,inside,Pass,2.62,123
+0.25,0.10mm Standard @FF AD5X 0.25 nozzle,Flashforge HS PLA @FF AD5X 0.25 nozzle,Flashforge PLA Basic @FF AD5X 0.25 nozzle,Flashforge PLA Color Change @FF AD5X 0.25 nozzle,Flashforge PLA Galaxy @FF AD5X 0.25 nozzle,standard,Pass,11.31,150
+0.25,0.10mm Standard @FF AD5X 0.25 nozzle,Flashforge HS PLA @FF AD5X 0.25 nozzle,Flashforge PLA Basic @FF AD5X 0.25 nozzle,Flashforge PLA Color Change @FF AD5X 0.25 nozzle,Flashforge PLA Galaxy @FF AD5X 0.25 nozzle,off,Pass,2.57,150
+0.25,0.10mm Standard @FF AD5X 0.25 nozzle,Flashforge HS PLA @FF AD5X 0.25 nozzle,Flashforge PLA Basic @FF AD5X 0.25 nozzle,Flashforge PLA Color Change @FF AD5X 0.25 nozzle,Flashforge PLA Galaxy @FF AD5X 0.25 nozzle,inside,Pass,2.57,150
+0.25,0.10mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Basic @FF AD5X 0.25 nozzle,Flashforge PLA Color Change @FF AD5X 0.25 nozzle,Flashforge PLA Galaxy @FF AD5X 0.25 nozzle,Flashforge PLA Luminous @FF AD5X 0.25 nozzle,standard,Pass,11.31,150
+0.25,0.10mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Basic @FF AD5X 0.25 nozzle,Flashforge PLA Color Change @FF AD5X 0.25 nozzle,Flashforge PLA Galaxy @FF AD5X 0.25 nozzle,Flashforge PLA Luminous @FF AD5X 0.25 nozzle,off,Pass,2.57,150
+0.25,0.10mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Basic @FF AD5X 0.25 nozzle,Flashforge PLA Color Change @FF AD5X 0.25 nozzle,Flashforge PLA Galaxy @FF AD5X 0.25 nozzle,Flashforge PLA Luminous @FF AD5X 0.25 nozzle,inside,Pass,2.57,150
+0.25,0.10mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Color Change @FF AD5X 0.25 nozzle,Flashforge PLA Galaxy @FF AD5X 0.25 nozzle,Flashforge PLA Luminous @FF AD5X 0.25 nozzle,Flashforge PLA Matte @FF AD5X 0.25 nozzle,standard,Pass,11.31,150
+0.25,0.10mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Color Change @FF AD5X 0.25 nozzle,Flashforge PLA Galaxy @FF AD5X 0.25 nozzle,Flashforge PLA Luminous @FF AD5X 0.25 nozzle,Flashforge PLA Matte @FF AD5X 0.25 nozzle,off,Pass,2.57,150
+0.25,0.10mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Color Change @FF AD5X 0.25 nozzle,Flashforge PLA Galaxy @FF AD5X 0.25 nozzle,Flashforge PLA Luminous @FF AD5X 0.25 nozzle,Flashforge PLA Matte @FF AD5X 0.25 nozzle,inside,Pass,2.57,150
+0.25,0.10mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Galaxy @FF AD5X 0.25 nozzle,Flashforge PLA Luminous @FF AD5X 0.25 nozzle,Flashforge PLA Matte @FF AD5X 0.25 nozzle,Flashforge PLA Metal @FF AD5X 0.25 nozzle,standard,Pass,11.31,150
+0.25,0.10mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Galaxy @FF AD5X 0.25 nozzle,Flashforge PLA Luminous @FF AD5X 0.25 nozzle,Flashforge PLA Matte @FF AD5X 0.25 nozzle,Flashforge PLA Metal @FF AD5X 0.25 nozzle,off,Pass,2.57,150
+0.25,0.10mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Galaxy @FF AD5X 0.25 nozzle,Flashforge PLA Luminous @FF AD5X 0.25 nozzle,Flashforge PLA Matte @FF AD5X 0.25 nozzle,Flashforge PLA Metal @FF AD5X 0.25 nozzle,inside,Pass,2.57,150
+0.25,0.10mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Luminous @FF AD5X 0.25 nozzle,Flashforge PLA Matte @FF AD5X 0.25 nozzle,Flashforge PLA Metal @FF AD5X 0.25 nozzle,Flashforge PLA Pro @FF AD5X 0.25 nozzle,standard,Pass,11.31,150
+0.25,0.10mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Luminous @FF AD5X 0.25 nozzle,Flashforge PLA Matte @FF AD5X 0.25 nozzle,Flashforge PLA Metal @FF AD5X 0.25 nozzle,Flashforge PLA Pro @FF AD5X 0.25 nozzle,off,Pass,2.57,150
+0.25,0.10mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Luminous @FF AD5X 0.25 nozzle,Flashforge PLA Matte @FF AD5X 0.25 nozzle,Flashforge PLA Metal @FF AD5X 0.25 nozzle,Flashforge PLA Pro @FF AD5X 0.25 nozzle,inside,Pass,2.57,150
+0.25,0.10mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Matte @FF AD5X 0.25 nozzle,Flashforge PLA Metal @FF AD5X 0.25 nozzle,Flashforge PLA Pro @FF AD5X 0.25 nozzle,Flashforge PLA Silk @FF AD5X 0.25 nozzle,standard,Pass,11.31,150
+0.25,0.10mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Matte @FF AD5X 0.25 nozzle,Flashforge PLA Metal @FF AD5X 0.25 nozzle,Flashforge PLA Pro @FF AD5X 0.25 nozzle,Flashforge PLA Silk @FF AD5X 0.25 nozzle,off,Pass,2.57,150
+0.25,0.10mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Matte @FF AD5X 0.25 nozzle,Flashforge PLA Metal @FF AD5X 0.25 nozzle,Flashforge PLA Pro @FF AD5X 0.25 nozzle,Flashforge PLA Silk @FF AD5X 0.25 nozzle,inside,Pass,2.57,150
+0.25,0.10mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Metal @FF AD5X 0.25 nozzle,Flashforge PLA Pro @FF AD5X 0.25 nozzle,Flashforge PLA Silk @FF AD5X 0.25 nozzle,Flashforge PLA Sparkle @FF AD5X 0.25 nozzle,standard,Pass,11.31,150
+0.25,0.10mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Metal @FF AD5X 0.25 nozzle,Flashforge PLA Pro @FF AD5X 0.25 nozzle,Flashforge PLA Silk @FF AD5X 0.25 nozzle,Flashforge PLA Sparkle @FF AD5X 0.25 nozzle,off,Pass,2.57,150
+0.25,0.10mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Metal @FF AD5X 0.25 nozzle,Flashforge PLA Pro @FF AD5X 0.25 nozzle,Flashforge PLA Silk @FF AD5X 0.25 nozzle,Flashforge PLA Sparkle @FF AD5X 0.25 nozzle,inside,Pass,2.57,150
+0.25,0.10mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Pro @FF AD5X 0.25 nozzle,Flashforge PLA Silk @FF AD5X 0.25 nozzle,Flashforge PLA Sparkle @FF AD5X 0.25 nozzle,Generic HS PLA @FF AD5M 0.25 Nozzle,standard,Pass,11.32,150
+0.25,0.10mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Pro @FF AD5X 0.25 nozzle,Flashforge PLA Silk @FF AD5X 0.25 nozzle,Flashforge PLA Sparkle @FF AD5X 0.25 nozzle,Generic HS PLA @FF AD5M 0.25 Nozzle,off,Pass,2.59,150
+0.25,0.10mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Pro @FF AD5X 0.25 nozzle,Flashforge PLA Silk @FF AD5X 0.25 nozzle,Flashforge PLA Sparkle @FF AD5X 0.25 nozzle,Generic HS PLA @FF AD5M 0.25 Nozzle,inside,Pass,2.59,150
+0.25,0.10mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Silk @FF AD5X 0.25 nozzle,Flashforge PLA Sparkle @FF AD5X 0.25 nozzle,Generic HS PLA @FF AD5M 0.25 Nozzle,Generic PLA @FF AD5M 0.25 Nozzle,standard,Pass,11.33,150
+0.25,0.10mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Silk @FF AD5X 0.25 nozzle,Flashforge PLA Sparkle @FF AD5X 0.25 nozzle,Generic HS PLA @FF AD5M 0.25 Nozzle,Generic PLA @FF AD5M 0.25 Nozzle,off,Pass,2.60,150
+0.25,0.10mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Silk @FF AD5X 0.25 nozzle,Flashforge PLA Sparkle @FF AD5X 0.25 nozzle,Generic HS PLA @FF AD5M 0.25 Nozzle,Generic PLA @FF AD5M 0.25 Nozzle,inside,Pass,2.60,150
+0.25,0.10mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Sparkle @FF AD5X 0.25 nozzle,Generic HS PLA @FF AD5M 0.25 Nozzle,Generic PLA @FF AD5M 0.25 Nozzle,SUNLU PLA Matte @FF AD5M 0.25 Nozzle,standard,Pass,11.45,150
+0.25,0.10mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Sparkle @FF AD5X 0.25 nozzle,Generic HS PLA @FF AD5M 0.25 Nozzle,Generic PLA @FF AD5M 0.25 Nozzle,SUNLU PLA Matte @FF AD5M 0.25 Nozzle,off,Pass,2.64,150
+0.25,0.10mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Sparkle @FF AD5X 0.25 nozzle,Generic HS PLA @FF AD5M 0.25 Nozzle,Generic PLA @FF AD5M 0.25 Nozzle,SUNLU PLA Matte @FF AD5M 0.25 Nozzle,inside,Pass,2.64,150
+0.25,0.10mm Standard @FF AD5X 0.25 nozzle,Generic HS PLA @FF AD5M 0.25 Nozzle,Generic PLA @FF AD5M 0.25 Nozzle,SUNLU PLA Matte @FF AD5M 0.25 Nozzle,Flashforge HS PLA @FF AD5X 0.25 nozzle,standard,Pass,11.45,150
+0.25,0.10mm Standard @FF AD5X 0.25 nozzle,Generic HS PLA @FF AD5M 0.25 Nozzle,Generic PLA @FF AD5M 0.25 Nozzle,SUNLU PLA Matte @FF AD5M 0.25 Nozzle,Flashforge HS PLA @FF AD5X 0.25 nozzle,off,Pass,2.64,150
+0.25,0.10mm Standard @FF AD5X 0.25 nozzle,Generic HS PLA @FF AD5M 0.25 Nozzle,Generic PLA @FF AD5M 0.25 Nozzle,SUNLU PLA Matte @FF AD5M 0.25 Nozzle,Flashforge HS PLA @FF AD5X 0.25 nozzle,inside,Pass,2.64,150
+0.25,0.10mm Standard @FF AD5X 0.25 nozzle,Generic PLA @FF AD5M 0.25 Nozzle,SUNLU PLA Matte @FF AD5M 0.25 Nozzle,Flashforge HS PLA @FF AD5X 0.25 nozzle,Flashforge PLA Basic @FF AD5X 0.25 nozzle,standard,Pass,11.51,150
+0.25,0.10mm Standard @FF AD5X 0.25 nozzle,Generic PLA @FF AD5M 0.25 Nozzle,SUNLU PLA Matte @FF AD5M 0.25 Nozzle,Flashforge HS PLA @FF AD5X 0.25 nozzle,Flashforge PLA Basic @FF AD5X 0.25 nozzle,off,Pass,2.63,150
+0.25,0.10mm Standard @FF AD5X 0.25 nozzle,Generic PLA @FF AD5M 0.25 Nozzle,SUNLU PLA Matte @FF AD5M 0.25 Nozzle,Flashforge HS PLA @FF AD5X 0.25 nozzle,Flashforge PLA Basic @FF AD5X 0.25 nozzle,inside,Pass,2.63,150
+0.25,0.10mm Standard @FF AD5X 0.25 nozzle,SUNLU PLA Matte @FF AD5M 0.25 Nozzle,Flashforge HS PLA @FF AD5X 0.25 nozzle,Flashforge PLA Basic @FF AD5X 0.25 nozzle,Flashforge PLA Color Change @FF AD5X 0.25 nozzle,standard,Pass,11.48,150
+0.25,0.10mm Standard @FF AD5X 0.25 nozzle,SUNLU PLA Matte @FF AD5M 0.25 Nozzle,Flashforge HS PLA @FF AD5X 0.25 nozzle,Flashforge PLA Basic @FF AD5X 0.25 nozzle,Flashforge PLA Color Change @FF AD5X 0.25 nozzle,off,Pass,2.62,150
+0.25,0.10mm Standard @FF AD5X 0.25 nozzle,SUNLU PLA Matte @FF AD5M 0.25 Nozzle,Flashforge HS PLA @FF AD5X 0.25 nozzle,Flashforge PLA Basic @FF AD5X 0.25 nozzle,Flashforge PLA Color Change @FF AD5X 0.25 nozzle,inside,Pass,2.62,150
+0.25,0.14mm Standard @FF AD5X 0.25 nozzle,Flashforge HS PLA @FF AD5X 0.25 nozzle,Flashforge PLA Basic @FF AD5X 0.25 nozzle,Flashforge PLA Color Change @FF AD5X 0.25 nozzle,Flashforge PLA Galaxy @FF AD5X 0.25 nozzle,standard,Pass,9.02,108
+0.25,0.14mm Standard @FF AD5X 0.25 nozzle,Flashforge HS PLA @FF AD5X 0.25 nozzle,Flashforge PLA Basic @FF AD5X 0.25 nozzle,Flashforge PLA Color Change @FF AD5X 0.25 nozzle,Flashforge PLA Galaxy @FF AD5X 0.25 nozzle,off,Pass,2.70,108
+0.25,0.14mm Standard @FF AD5X 0.25 nozzle,Flashforge HS PLA @FF AD5X 0.25 nozzle,Flashforge PLA Basic @FF AD5X 0.25 nozzle,Flashforge PLA Color Change @FF AD5X 0.25 nozzle,Flashforge PLA Galaxy @FF AD5X 0.25 nozzle,inside,Pass,2.70,108
+0.25,0.14mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Basic @FF AD5X 0.25 nozzle,Flashforge PLA Color Change @FF AD5X 0.25 nozzle,Flashforge PLA Galaxy @FF AD5X 0.25 nozzle,Flashforge PLA Luminous @FF AD5X 0.25 nozzle,standard,Pass,9.02,108
+0.25,0.14mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Basic @FF AD5X 0.25 nozzle,Flashforge PLA Color Change @FF AD5X 0.25 nozzle,Flashforge PLA Galaxy @FF AD5X 0.25 nozzle,Flashforge PLA Luminous @FF AD5X 0.25 nozzle,off,Pass,2.70,108
+0.25,0.14mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Basic @FF AD5X 0.25 nozzle,Flashforge PLA Color Change @FF AD5X 0.25 nozzle,Flashforge PLA Galaxy @FF AD5X 0.25 nozzle,Flashforge PLA Luminous @FF AD5X 0.25 nozzle,inside,Pass,2.70,108
+0.25,0.14mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Color Change @FF AD5X 0.25 nozzle,Flashforge PLA Galaxy @FF AD5X 0.25 nozzle,Flashforge PLA Luminous @FF AD5X 0.25 nozzle,Flashforge PLA Matte @FF AD5X 0.25 nozzle,standard,Pass,9.02,108
+0.25,0.14mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Color Change @FF AD5X 0.25 nozzle,Flashforge PLA Galaxy @FF AD5X 0.25 nozzle,Flashforge PLA Luminous @FF AD5X 0.25 nozzle,Flashforge PLA Matte @FF AD5X 0.25 nozzle,off,Pass,2.70,108
+0.25,0.14mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Color Change @FF AD5X 0.25 nozzle,Flashforge PLA Galaxy @FF AD5X 0.25 nozzle,Flashforge PLA Luminous @FF AD5X 0.25 nozzle,Flashforge PLA Matte @FF AD5X 0.25 nozzle,inside,Pass,2.70,108
+0.25,0.14mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Galaxy @FF AD5X 0.25 nozzle,Flashforge PLA Luminous @FF AD5X 0.25 nozzle,Flashforge PLA Matte @FF AD5X 0.25 nozzle,Flashforge PLA Metal @FF AD5X 0.25 nozzle,standard,Pass,9.02,108
+0.25,0.14mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Galaxy @FF AD5X 0.25 nozzle,Flashforge PLA Luminous @FF AD5X 0.25 nozzle,Flashforge PLA Matte @FF AD5X 0.25 nozzle,Flashforge PLA Metal @FF AD5X 0.25 nozzle,off,Pass,2.70,108
+0.25,0.14mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Galaxy @FF AD5X 0.25 nozzle,Flashforge PLA Luminous @FF AD5X 0.25 nozzle,Flashforge PLA Matte @FF AD5X 0.25 nozzle,Flashforge PLA Metal @FF AD5X 0.25 nozzle,inside,Pass,2.70,108
+0.25,0.14mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Luminous @FF AD5X 0.25 nozzle,Flashforge PLA Matte @FF AD5X 0.25 nozzle,Flashforge PLA Metal @FF AD5X 0.25 nozzle,Flashforge PLA Pro @FF AD5X 0.25 nozzle,standard,Pass,9.02,108
+0.25,0.14mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Luminous @FF AD5X 0.25 nozzle,Flashforge PLA Matte @FF AD5X 0.25 nozzle,Flashforge PLA Metal @FF AD5X 0.25 nozzle,Flashforge PLA Pro @FF AD5X 0.25 nozzle,off,Pass,2.70,108
+0.25,0.14mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Luminous @FF AD5X 0.25 nozzle,Flashforge PLA Matte @FF AD5X 0.25 nozzle,Flashforge PLA Metal @FF AD5X 0.25 nozzle,Flashforge PLA Pro @FF AD5X 0.25 nozzle,inside,Pass,2.70,108
+0.25,0.14mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Matte @FF AD5X 0.25 nozzle,Flashforge PLA Metal @FF AD5X 0.25 nozzle,Flashforge PLA Pro @FF AD5X 0.25 nozzle,Flashforge PLA Silk @FF AD5X 0.25 nozzle,standard,Pass,9.02,108
+0.25,0.14mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Matte @FF AD5X 0.25 nozzle,Flashforge PLA Metal @FF AD5X 0.25 nozzle,Flashforge PLA Pro @FF AD5X 0.25 nozzle,Flashforge PLA Silk @FF AD5X 0.25 nozzle,off,Pass,2.70,108
+0.25,0.14mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Matte @FF AD5X 0.25 nozzle,Flashforge PLA Metal @FF AD5X 0.25 nozzle,Flashforge PLA Pro @FF AD5X 0.25 nozzle,Flashforge PLA Silk @FF AD5X 0.25 nozzle,inside,Pass,2.70,108
+0.25,0.14mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Metal @FF AD5X 0.25 nozzle,Flashforge PLA Pro @FF AD5X 0.25 nozzle,Flashforge PLA Silk @FF AD5X 0.25 nozzle,Flashforge PLA Sparkle @FF AD5X 0.25 nozzle,standard,Pass,9.02,108
+0.25,0.14mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Metal @FF AD5X 0.25 nozzle,Flashforge PLA Pro @FF AD5X 0.25 nozzle,Flashforge PLA Silk @FF AD5X 0.25 nozzle,Flashforge PLA Sparkle @FF AD5X 0.25 nozzle,off,Pass,2.70,108
+0.25,0.14mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Metal @FF AD5X 0.25 nozzle,Flashforge PLA Pro @FF AD5X 0.25 nozzle,Flashforge PLA Silk @FF AD5X 0.25 nozzle,Flashforge PLA Sparkle @FF AD5X 0.25 nozzle,inside,Pass,2.70,108
+0.25,0.14mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Pro @FF AD5X 0.25 nozzle,Flashforge PLA Silk @FF AD5X 0.25 nozzle,Flashforge PLA Sparkle @FF AD5X 0.25 nozzle,Generic HS PLA @FF AD5M 0.25 Nozzle,standard,Pass,9.03,108
+0.25,0.14mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Pro @FF AD5X 0.25 nozzle,Flashforge PLA Silk @FF AD5X 0.25 nozzle,Flashforge PLA Sparkle @FF AD5X 0.25 nozzle,Generic HS PLA @FF AD5M 0.25 Nozzle,off,Pass,2.72,108
+0.25,0.14mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Pro @FF AD5X 0.25 nozzle,Flashforge PLA Silk @FF AD5X 0.25 nozzle,Flashforge PLA Sparkle @FF AD5X 0.25 nozzle,Generic HS PLA @FF AD5M 0.25 Nozzle,inside,Pass,2.72,108
+0.25,0.14mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Silk @FF AD5X 0.25 nozzle,Flashforge PLA Sparkle @FF AD5X 0.25 nozzle,Generic HS PLA @FF AD5M 0.25 Nozzle,Generic PLA @FF AD5M 0.25 Nozzle,standard,Pass,9.05,108
+0.25,0.14mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Silk @FF AD5X 0.25 nozzle,Flashforge PLA Sparkle @FF AD5X 0.25 nozzle,Generic HS PLA @FF AD5M 0.25 Nozzle,Generic PLA @FF AD5M 0.25 Nozzle,off,Pass,2.73,108
+0.25,0.14mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Silk @FF AD5X 0.25 nozzle,Flashforge PLA Sparkle @FF AD5X 0.25 nozzle,Generic HS PLA @FF AD5M 0.25 Nozzle,Generic PLA @FF AD5M 0.25 Nozzle,inside,Pass,2.73,108
+0.25,0.14mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Sparkle @FF AD5X 0.25 nozzle,Generic HS PLA @FF AD5M 0.25 Nozzle,Generic PLA @FF AD5M 0.25 Nozzle,SUNLU PLA Matte @FF AD5M 0.25 Nozzle,standard,Pass,9.14,108
+0.25,0.14mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Sparkle @FF AD5X 0.25 nozzle,Generic HS PLA @FF AD5M 0.25 Nozzle,Generic PLA @FF AD5M 0.25 Nozzle,SUNLU PLA Matte @FF AD5M 0.25 Nozzle,off,Pass,2.78,108
+0.25,0.14mm Standard @FF AD5X 0.25 nozzle,Flashforge PLA Sparkle @FF AD5X 0.25 nozzle,Generic HS PLA @FF AD5M 0.25 Nozzle,Generic PLA @FF AD5M 0.25 Nozzle,SUNLU PLA Matte @FF AD5M 0.25 Nozzle,inside,Pass,2.78,108
+0.25,0.14mm Standard @FF AD5X 0.25 nozzle,Generic HS PLA @FF AD5M 0.25 Nozzle,Generic PLA @FF AD5M 0.25 Nozzle,SUNLU PLA Matte @FF AD5M 0.25 Nozzle,Flashforge HS PLA @FF AD5X 0.25 nozzle,standard,Pass,9.14,108
+0.25,0.14mm Standard @FF AD5X 0.25 nozzle,Generic HS PLA @FF AD5M 0.25 Nozzle,Generic PLA @FF AD5M 0.25 Nozzle,SUNLU PLA Matte @FF AD5M 0.25 Nozzle,Flashforge HS PLA @FF AD5X 0.25 nozzle,off,Pass,2.78,108
+0.25,0.14mm Standard @FF AD5X 0.25 nozzle,Generic HS PLA @FF AD5M 0.25 Nozzle,Generic PLA @FF AD5M 0.25 Nozzle,SUNLU PLA Matte @FF AD5M 0.25 Nozzle,Flashforge HS PLA @FF AD5X 0.25 nozzle,inside,Pass,2.78,108
+0.25,0.14mm Standard @FF AD5X 0.25 nozzle,Generic PLA @FF AD5M 0.25 Nozzle,SUNLU PLA Matte @FF AD5M 0.25 Nozzle,Flashforge HS PLA @FF AD5X 0.25 nozzle,Flashforge PLA Basic @FF AD5X 0.25 nozzle,standard,Pass,9.18,108
+0.25,0.14mm Standard @FF AD5X 0.25 nozzle,Generic PLA @FF AD5M 0.25 Nozzle,SUNLU PLA Matte @FF AD5M 0.25 Nozzle,Flashforge HS PLA @FF AD5X 0.25 nozzle,Flashforge PLA Basic @FF AD5X 0.25 nozzle,off,Pass,2.76,108
+0.25,0.14mm Standard @FF AD5X 0.25 nozzle,Generic PLA @FF AD5M 0.25 Nozzle,SUNLU PLA Matte @FF AD5M 0.25 Nozzle,Flashforge HS PLA @FF AD5X 0.25 nozzle,Flashforge PLA Basic @FF AD5X 0.25 nozzle,inside,Pass,2.76,108
+0.25,0.14mm Standard @FF AD5X 0.25 nozzle,SUNLU PLA Matte @FF AD5M 0.25 Nozzle,Flashforge HS PLA @FF AD5X 0.25 nozzle,Flashforge PLA Basic @FF AD5X 0.25 nozzle,Flashforge PLA Color Change @FF AD5X 0.25 nozzle,standard,Pass,9.16,108
+0.25,0.14mm Standard @FF AD5X 0.25 nozzle,SUNLU PLA Matte @FF AD5M 0.25 Nozzle,Flashforge HS PLA @FF AD5X 0.25 nozzle,Flashforge PLA Basic @FF AD5X 0.25 nozzle,Flashforge PLA Color Change @FF AD5X 0.25 nozzle,off,Pass,2.75,108
+0.25,0.14mm Standard @FF AD5X 0.25 nozzle,SUNLU PLA Matte @FF AD5M 0.25 Nozzle,Flashforge HS PLA @FF AD5X 0.25 nozzle,Flashforge PLA Basic @FF AD5X 0.25 nozzle,Flashforge PLA Color Change @FF AD5X 0.25 nozzle,inside,Pass,2.75,108
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.6 nozzle,Flashforge PLA Basic @FF AD5X 0.6 nozzle,Flashforge PLA Color Change @FF AD5X 0.6 nozzle,standard,Pass,6.54,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.6 nozzle,Flashforge PLA Basic @FF AD5X 0.6 nozzle,Flashforge PLA Color Change @FF AD5X 0.6 nozzle,off,Pass,3.59,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.6 nozzle,Flashforge PLA Basic @FF AD5X 0.6 nozzle,Flashforge PLA Color Change @FF AD5X 0.6 nozzle,inside,Pass,3.59,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,Flashforge HS PLA @FF AD5X 0.6 nozzle,Flashforge PLA Basic @FF AD5X 0.6 nozzle,Flashforge PLA Color Change @FF AD5X 0.6 nozzle,Flashforge PLA Galaxy @FF AD5X 0.6 nozzle,standard,Pass,6.54,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,Flashforge HS PLA @FF AD5X 0.6 nozzle,Flashforge PLA Basic @FF AD5X 0.6 nozzle,Flashforge PLA Color Change @FF AD5X 0.6 nozzle,Flashforge PLA Galaxy @FF AD5X 0.6 nozzle,off,Pass,3.59,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,Flashforge HS PLA @FF AD5X 0.6 nozzle,Flashforge PLA Basic @FF AD5X 0.6 nozzle,Flashforge PLA Color Change @FF AD5X 0.6 nozzle,Flashforge PLA Galaxy @FF AD5X 0.6 nozzle,inside,Pass,3.59,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,Flashforge PLA Basic @FF AD5X 0.6 nozzle,Flashforge PLA Color Change @FF AD5X 0.6 nozzle,Flashforge PLA Galaxy @FF AD5X 0.6 nozzle,Flashforge PLA Luminous @FF AD5X 0.6 nozzle,standard,Pass,6.54,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,Flashforge PLA Basic @FF AD5X 0.6 nozzle,Flashforge PLA Color Change @FF AD5X 0.6 nozzle,Flashforge PLA Galaxy @FF AD5X 0.6 nozzle,Flashforge PLA Luminous @FF AD5X 0.6 nozzle,off,Pass,3.59,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,Flashforge PLA Basic @FF AD5X 0.6 nozzle,Flashforge PLA Color Change @FF AD5X 0.6 nozzle,Flashforge PLA Galaxy @FF AD5X 0.6 nozzle,Flashforge PLA Luminous @FF AD5X 0.6 nozzle,inside,Pass,3.59,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,Flashforge PLA Color Change @FF AD5X 0.6 nozzle,Flashforge PLA Galaxy @FF AD5X 0.6 nozzle,Flashforge PLA Luminous @FF AD5X 0.6 nozzle,Flashforge PLA Matte @FF AD5X 0.6 nozzle,standard,Pass,6.54,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,Flashforge PLA Color Change @FF AD5X 0.6 nozzle,Flashforge PLA Galaxy @FF AD5X 0.6 nozzle,Flashforge PLA Luminous @FF AD5X 0.6 nozzle,Flashforge PLA Matte @FF AD5X 0.6 nozzle,off,Pass,3.59,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,Flashforge PLA Color Change @FF AD5X 0.6 nozzle,Flashforge PLA Galaxy @FF AD5X 0.6 nozzle,Flashforge PLA Luminous @FF AD5X 0.6 nozzle,Flashforge PLA Matte @FF AD5X 0.6 nozzle,inside,Pass,3.59,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,Flashforge PLA Galaxy @FF AD5X 0.6 nozzle,Flashforge PLA Luminous @FF AD5X 0.6 nozzle,Flashforge PLA Matte @FF AD5X 0.6 nozzle,Flashforge PLA Metal @FF AD5X 0.6 nozzle,standard,Pass,6.54,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,Flashforge PLA Galaxy @FF AD5X 0.6 nozzle,Flashforge PLA Luminous @FF AD5X 0.6 nozzle,Flashforge PLA Matte @FF AD5X 0.6 nozzle,Flashforge PLA Metal @FF AD5X 0.6 nozzle,off,Pass,3.59,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,Flashforge PLA Galaxy @FF AD5X 0.6 nozzle,Flashforge PLA Luminous @FF AD5X 0.6 nozzle,Flashforge PLA Matte @FF AD5X 0.6 nozzle,Flashforge PLA Metal @FF AD5X 0.6 nozzle,inside,Pass,3.59,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,Flashforge PLA Luminous @FF AD5X 0.6 nozzle,Flashforge PLA Matte @FF AD5X 0.6 nozzle,Flashforge PLA Metal @FF AD5X 0.6 nozzle,Flashforge PLA Pro @FF AD5X 0.6 nozzle,standard,Pass,6.54,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,Flashforge PLA Luminous @FF AD5X 0.6 nozzle,Flashforge PLA Matte @FF AD5X 0.6 nozzle,Flashforge PLA Metal @FF AD5X 0.6 nozzle,Flashforge PLA Pro @FF AD5X 0.6 nozzle,off,Pass,3.59,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,Flashforge PLA Luminous @FF AD5X 0.6 nozzle,Flashforge PLA Matte @FF AD5X 0.6 nozzle,Flashforge PLA Metal @FF AD5X 0.6 nozzle,Flashforge PLA Pro @FF AD5X 0.6 nozzle,inside,Pass,3.59,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,Flashforge PLA Matte @FF AD5X 0.6 nozzle,Flashforge PLA Metal @FF AD5X 0.6 nozzle,Flashforge PLA Pro @FF AD5X 0.6 nozzle,Flashforge PLA Silk @FF AD5X 0.6 nozzle,standard,Pass,6.52,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,Flashforge PLA Matte @FF AD5X 0.6 nozzle,Flashforge PLA Metal @FF AD5X 0.6 nozzle,Flashforge PLA Pro @FF AD5X 0.6 nozzle,Flashforge PLA Silk @FF AD5X 0.6 nozzle,off,Pass,3.57,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,Flashforge PLA Matte @FF AD5X 0.6 nozzle,Flashforge PLA Metal @FF AD5X 0.6 nozzle,Flashforge PLA Pro @FF AD5X 0.6 nozzle,Flashforge PLA Silk @FF AD5X 0.6 nozzle,inside,Pass,3.57,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,Flashforge PLA Metal @FF AD5X 0.6 nozzle,Flashforge PLA Pro @FF AD5X 0.6 nozzle,Flashforge PLA Silk @FF AD5X 0.6 nozzle,Flashforge PLA Sparkle @FF AD5X 0.6 nozzle,standard,Pass,6.52,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,Flashforge PLA Metal @FF AD5X 0.6 nozzle,Flashforge PLA Pro @FF AD5X 0.6 nozzle,Flashforge PLA Silk @FF AD5X 0.6 nozzle,Flashforge PLA Sparkle @FF AD5X 0.6 nozzle,off,Pass,3.57,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,Flashforge PLA Metal @FF AD5X 0.6 nozzle,Flashforge PLA Pro @FF AD5X 0.6 nozzle,Flashforge PLA Silk @FF AD5X 0.6 nozzle,Flashforge PLA Sparkle @FF AD5X 0.6 nozzle,inside,Pass,3.57,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,Flashforge PLA Pro @FF AD5X 0.6 nozzle,Flashforge PLA Silk @FF AD5X 0.6 nozzle,Flashforge PLA Sparkle @FF AD5X 0.6 nozzle,Generic HS PLA @Flashforge,standard,Pass,6.52,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,Flashforge PLA Pro @FF AD5X 0.6 nozzle,Flashforge PLA Silk @FF AD5X 0.6 nozzle,Flashforge PLA Sparkle @FF AD5X 0.6 nozzle,Generic HS PLA @Flashforge,off,Pass,3.57,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,Flashforge PLA Pro @FF AD5X 0.6 nozzle,Flashforge PLA Silk @FF AD5X 0.6 nozzle,Flashforge PLA Sparkle @FF AD5X 0.6 nozzle,Generic HS PLA @Flashforge,inside,Pass,3.57,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,Flashforge PLA Silk @FF AD5X 0.6 nozzle,Flashforge PLA Sparkle @FF AD5X 0.6 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,standard,Pass,6.54,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,Flashforge PLA Silk @FF AD5X 0.6 nozzle,Flashforge PLA Sparkle @FF AD5X 0.6 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,off,Pass,3.59,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,Flashforge PLA Silk @FF AD5X 0.6 nozzle,Flashforge PLA Sparkle @FF AD5X 0.6 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,inside,Pass,3.59,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,Flashforge PLA Sparkle @FF AD5X 0.6 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,standard,Pass,6.59,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,Flashforge PLA Sparkle @FF AD5X 0.6 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,off,Pass,3.63,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,Flashforge PLA Sparkle @FF AD5X 0.6 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,inside,Pass,3.63,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,standard,Pass,6.68,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,off,Pass,3.69,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,inside,Pass,3.69,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,standard,Pass,6.68,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,off,Pass,3.70,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,inside,Pass,3.70,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,standard,Pass,6.71,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,off,Pass,3.72,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,inside,Pass,3.72,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,standard,Pass,6.69,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,off,Pass,3.71,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,inside,Pass,3.71,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,standard,Pass,6.46,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,off,Pass,3.58,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,inside,Pass,3.58,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,standard,Pass,6.46,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,off,Pass,3.57,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,inside,Pass,3.57,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.6 nozzle,standard,Pass,6.39,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.6 nozzle,off,Pass,3.54,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.6 nozzle,inside,Pass,3.54,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.6 nozzle,Flashforge PLA Basic @FF AD5X 0.6 nozzle,standard,Pass,6.38,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.6 nozzle,Flashforge PLA Basic @FF AD5X 0.6 nozzle,off,Pass,3.52,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.6 nozzle,Flashforge PLA Basic @FF AD5X 0.6 nozzle,inside,Pass,3.52,51
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.6 nozzle,Flashforge PLA Basic @FF AD5X 0.6 nozzle,Flashforge PLA Color Change @FF AD5X 0.6 nozzle,standard,Pass,8.48,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.6 nozzle,Flashforge PLA Basic @FF AD5X 0.6 nozzle,Flashforge PLA Color Change @FF AD5X 0.6 nozzle,off,Pass,3.32,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.6 nozzle,Flashforge PLA Basic @FF AD5X 0.6 nozzle,Flashforge PLA Color Change @FF AD5X 0.6 nozzle,inside,Pass,3.32,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,Flashforge HS PLA @FF AD5X 0.6 nozzle,Flashforge PLA Basic @FF AD5X 0.6 nozzle,Flashforge PLA Color Change @FF AD5X 0.6 nozzle,Flashforge PLA Galaxy @FF AD5X 0.6 nozzle,standard,Pass,8.48,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,Flashforge HS PLA @FF AD5X 0.6 nozzle,Flashforge PLA Basic @FF AD5X 0.6 nozzle,Flashforge PLA Color Change @FF AD5X 0.6 nozzle,Flashforge PLA Galaxy @FF AD5X 0.6 nozzle,off,Pass,3.32,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,Flashforge HS PLA @FF AD5X 0.6 nozzle,Flashforge PLA Basic @FF AD5X 0.6 nozzle,Flashforge PLA Color Change @FF AD5X 0.6 nozzle,Flashforge PLA Galaxy @FF AD5X 0.6 nozzle,inside,Pass,3.32,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,Flashforge PLA Basic @FF AD5X 0.6 nozzle,Flashforge PLA Color Change @FF AD5X 0.6 nozzle,Flashforge PLA Galaxy @FF AD5X 0.6 nozzle,Flashforge PLA Luminous @FF AD5X 0.6 nozzle,standard,Pass,8.48,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,Flashforge PLA Basic @FF AD5X 0.6 nozzle,Flashforge PLA Color Change @FF AD5X 0.6 nozzle,Flashforge PLA Galaxy @FF AD5X 0.6 nozzle,Flashforge PLA Luminous @FF AD5X 0.6 nozzle,off,Pass,3.32,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,Flashforge PLA Basic @FF AD5X 0.6 nozzle,Flashforge PLA Color Change @FF AD5X 0.6 nozzle,Flashforge PLA Galaxy @FF AD5X 0.6 nozzle,Flashforge PLA Luminous @FF AD5X 0.6 nozzle,inside,Pass,3.32,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,Flashforge PLA Color Change @FF AD5X 0.6 nozzle,Flashforge PLA Galaxy @FF AD5X 0.6 nozzle,Flashforge PLA Luminous @FF AD5X 0.6 nozzle,Flashforge PLA Matte @FF AD5X 0.6 nozzle,standard,Pass,8.48,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,Flashforge PLA Color Change @FF AD5X 0.6 nozzle,Flashforge PLA Galaxy @FF AD5X 0.6 nozzle,Flashforge PLA Luminous @FF AD5X 0.6 nozzle,Flashforge PLA Matte @FF AD5X 0.6 nozzle,off,Pass,3.32,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,Flashforge PLA Color Change @FF AD5X 0.6 nozzle,Flashforge PLA Galaxy @FF AD5X 0.6 nozzle,Flashforge PLA Luminous @FF AD5X 0.6 nozzle,Flashforge PLA Matte @FF AD5X 0.6 nozzle,inside,Pass,3.32,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,Flashforge PLA Galaxy @FF AD5X 0.6 nozzle,Flashforge PLA Luminous @FF AD5X 0.6 nozzle,Flashforge PLA Matte @FF AD5X 0.6 nozzle,Flashforge PLA Metal @FF AD5X 0.6 nozzle,standard,Pass,8.48,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,Flashforge PLA Galaxy @FF AD5X 0.6 nozzle,Flashforge PLA Luminous @FF AD5X 0.6 nozzle,Flashforge PLA Matte @FF AD5X 0.6 nozzle,Flashforge PLA Metal @FF AD5X 0.6 nozzle,off,Pass,3.32,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,Flashforge PLA Galaxy @FF AD5X 0.6 nozzle,Flashforge PLA Luminous @FF AD5X 0.6 nozzle,Flashforge PLA Matte @FF AD5X 0.6 nozzle,Flashforge PLA Metal @FF AD5X 0.6 nozzle,inside,Pass,3.32,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,Flashforge PLA Luminous @FF AD5X 0.6 nozzle,Flashforge PLA Matte @FF AD5X 0.6 nozzle,Flashforge PLA Metal @FF AD5X 0.6 nozzle,Flashforge PLA Pro @FF AD5X 0.6 nozzle,standard,Pass,8.48,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,Flashforge PLA Luminous @FF AD5X 0.6 nozzle,Flashforge PLA Matte @FF AD5X 0.6 nozzle,Flashforge PLA Metal @FF AD5X 0.6 nozzle,Flashforge PLA Pro @FF AD5X 0.6 nozzle,off,Pass,3.32,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,Flashforge PLA Luminous @FF AD5X 0.6 nozzle,Flashforge PLA Matte @FF AD5X 0.6 nozzle,Flashforge PLA Metal @FF AD5X 0.6 nozzle,Flashforge PLA Pro @FF AD5X 0.6 nozzle,inside,Pass,3.32,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,Flashforge PLA Matte @FF AD5X 0.6 nozzle,Flashforge PLA Metal @FF AD5X 0.6 nozzle,Flashforge PLA Pro @FF AD5X 0.6 nozzle,Flashforge PLA Silk @FF AD5X 0.6 nozzle,standard,Pass,8.46,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,Flashforge PLA Matte @FF AD5X 0.6 nozzle,Flashforge PLA Metal @FF AD5X 0.6 nozzle,Flashforge PLA Pro @FF AD5X 0.6 nozzle,Flashforge PLA Silk @FF AD5X 0.6 nozzle,off,Pass,3.30,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,Flashforge PLA Matte @FF AD5X 0.6 nozzle,Flashforge PLA Metal @FF AD5X 0.6 nozzle,Flashforge PLA Pro @FF AD5X 0.6 nozzle,Flashforge PLA Silk @FF AD5X 0.6 nozzle,inside,Pass,3.30,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,Flashforge PLA Metal @FF AD5X 0.6 nozzle,Flashforge PLA Pro @FF AD5X 0.6 nozzle,Flashforge PLA Silk @FF AD5X 0.6 nozzle,Flashforge PLA Sparkle @FF AD5X 0.6 nozzle,standard,Pass,8.46,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,Flashforge PLA Metal @FF AD5X 0.6 nozzle,Flashforge PLA Pro @FF AD5X 0.6 nozzle,Flashforge PLA Silk @FF AD5X 0.6 nozzle,Flashforge PLA Sparkle @FF AD5X 0.6 nozzle,off,Pass,3.30,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,Flashforge PLA Metal @FF AD5X 0.6 nozzle,Flashforge PLA Pro @FF AD5X 0.6 nozzle,Flashforge PLA Silk @FF AD5X 0.6 nozzle,Flashforge PLA Sparkle @FF AD5X 0.6 nozzle,inside,Pass,3.30,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,Flashforge PLA Pro @FF AD5X 0.6 nozzle,Flashforge PLA Silk @FF AD5X 0.6 nozzle,Flashforge PLA Sparkle @FF AD5X 0.6 nozzle,Generic HS PLA @Flashforge,standard,Pass,8.46,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,Flashforge PLA Pro @FF AD5X 0.6 nozzle,Flashforge PLA Silk @FF AD5X 0.6 nozzle,Flashforge PLA Sparkle @FF AD5X 0.6 nozzle,Generic HS PLA @Flashforge,off,Pass,3.30,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,Flashforge PLA Pro @FF AD5X 0.6 nozzle,Flashforge PLA Silk @FF AD5X 0.6 nozzle,Flashforge PLA Sparkle @FF AD5X 0.6 nozzle,Generic HS PLA @Flashforge,inside,Pass,3.30,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,Flashforge PLA Silk @FF AD5X 0.6 nozzle,Flashforge PLA Sparkle @FF AD5X 0.6 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,standard,Pass,8.48,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,Flashforge PLA Silk @FF AD5X 0.6 nozzle,Flashforge PLA Sparkle @FF AD5X 0.6 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,off,Pass,3.32,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,Flashforge PLA Silk @FF AD5X 0.6 nozzle,Flashforge PLA Sparkle @FF AD5X 0.6 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,inside,Pass,3.32,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,Flashforge PLA Sparkle @FF AD5X 0.6 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,standard,Pass,8.52,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,Flashforge PLA Sparkle @FF AD5X 0.6 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,off,Pass,3.36,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,Flashforge PLA Sparkle @FF AD5X 0.6 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,inside,Pass,3.36,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,standard,Pass,8.62,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,off,Pass,3.42,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,inside,Pass,3.42,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,standard,Pass,8.64,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,off,Pass,3.43,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,inside,Pass,3.43,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,standard,Pass,8.65,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,off,Pass,3.44,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,inside,Pass,3.44,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,standard,Pass,8.63,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,off,Pass,3.44,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,inside,Pass,3.44,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,standard,Pass,8.34,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,off,Pass,3.32,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,inside,Pass,3.32,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,standard,Pass,8.33,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,off,Pass,3.31,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,inside,Pass,3.31,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.6 nozzle,standard,Pass,8.27,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.6 nozzle,off,Pass,3.27,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.6 nozzle,inside,Pass,3.27,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.6 nozzle,Flashforge PLA Basic @FF AD5X 0.6 nozzle,standard,Pass,8.24,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.6 nozzle,Flashforge PLA Basic @FF AD5X 0.6 nozzle,off,Pass,3.26,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.6 nozzle,Flashforge PLA Basic @FF AD5X 0.6 nozzle,inside,Pass,3.26,81
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.6 nozzle,Flashforge PLA Basic @FF AD5X 0.6 nozzle,Flashforge PLA Color Change @FF AD5X 0.6 nozzle,standard,Pass,6.29,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.6 nozzle,Flashforge PLA Basic @FF AD5X 0.6 nozzle,Flashforge PLA Color Change @FF AD5X 0.6 nozzle,off,Pass,3.94,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.6 nozzle,Flashforge PLA Basic @FF AD5X 0.6 nozzle,Flashforge PLA Color Change @FF AD5X 0.6 nozzle,inside,Pass,3.94,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,Flashforge HS PLA @FF AD5X 0.6 nozzle,Flashforge PLA Basic @FF AD5X 0.6 nozzle,Flashforge PLA Color Change @FF AD5X 0.6 nozzle,Flashforge PLA Galaxy @FF AD5X 0.6 nozzle,standard,Pass,6.29,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,Flashforge HS PLA @FF AD5X 0.6 nozzle,Flashforge PLA Basic @FF AD5X 0.6 nozzle,Flashforge PLA Color Change @FF AD5X 0.6 nozzle,Flashforge PLA Galaxy @FF AD5X 0.6 nozzle,off,Pass,3.94,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,Flashforge HS PLA @FF AD5X 0.6 nozzle,Flashforge PLA Basic @FF AD5X 0.6 nozzle,Flashforge PLA Color Change @FF AD5X 0.6 nozzle,Flashforge PLA Galaxy @FF AD5X 0.6 nozzle,inside,Pass,3.94,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,Flashforge PLA Basic @FF AD5X 0.6 nozzle,Flashforge PLA Color Change @FF AD5X 0.6 nozzle,Flashforge PLA Galaxy @FF AD5X 0.6 nozzle,Flashforge PLA Luminous @FF AD5X 0.6 nozzle,standard,Pass,6.29,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,Flashforge PLA Basic @FF AD5X 0.6 nozzle,Flashforge PLA Color Change @FF AD5X 0.6 nozzle,Flashforge PLA Galaxy @FF AD5X 0.6 nozzle,Flashforge PLA Luminous @FF AD5X 0.6 nozzle,off,Pass,3.94,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,Flashforge PLA Basic @FF AD5X 0.6 nozzle,Flashforge PLA Color Change @FF AD5X 0.6 nozzle,Flashforge PLA Galaxy @FF AD5X 0.6 nozzle,Flashforge PLA Luminous @FF AD5X 0.6 nozzle,inside,Pass,3.94,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,Flashforge PLA Color Change @FF AD5X 0.6 nozzle,Flashforge PLA Galaxy @FF AD5X 0.6 nozzle,Flashforge PLA Luminous @FF AD5X 0.6 nozzle,Flashforge PLA Matte @FF AD5X 0.6 nozzle,standard,Pass,6.29,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,Flashforge PLA Color Change @FF AD5X 0.6 nozzle,Flashforge PLA Galaxy @FF AD5X 0.6 nozzle,Flashforge PLA Luminous @FF AD5X 0.6 nozzle,Flashforge PLA Matte @FF AD5X 0.6 nozzle,off,Pass,3.94,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,Flashforge PLA Color Change @FF AD5X 0.6 nozzle,Flashforge PLA Galaxy @FF AD5X 0.6 nozzle,Flashforge PLA Luminous @FF AD5X 0.6 nozzle,Flashforge PLA Matte @FF AD5X 0.6 nozzle,inside,Pass,3.94,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,Flashforge PLA Galaxy @FF AD5X 0.6 nozzle,Flashforge PLA Luminous @FF AD5X 0.6 nozzle,Flashforge PLA Matte @FF AD5X 0.6 nozzle,Flashforge PLA Metal @FF AD5X 0.6 nozzle,standard,Pass,6.29,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,Flashforge PLA Galaxy @FF AD5X 0.6 nozzle,Flashforge PLA Luminous @FF AD5X 0.6 nozzle,Flashforge PLA Matte @FF AD5X 0.6 nozzle,Flashforge PLA Metal @FF AD5X 0.6 nozzle,off,Pass,3.94,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,Flashforge PLA Galaxy @FF AD5X 0.6 nozzle,Flashforge PLA Luminous @FF AD5X 0.6 nozzle,Flashforge PLA Matte @FF AD5X 0.6 nozzle,Flashforge PLA Metal @FF AD5X 0.6 nozzle,inside,Pass,3.94,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,Flashforge PLA Luminous @FF AD5X 0.6 nozzle,Flashforge PLA Matte @FF AD5X 0.6 nozzle,Flashforge PLA Metal @FF AD5X 0.6 nozzle,Flashforge PLA Pro @FF AD5X 0.6 nozzle,standard,Pass,6.29,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,Flashforge PLA Luminous @FF AD5X 0.6 nozzle,Flashforge PLA Matte @FF AD5X 0.6 nozzle,Flashforge PLA Metal @FF AD5X 0.6 nozzle,Flashforge PLA Pro @FF AD5X 0.6 nozzle,off,Pass,3.94,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,Flashforge PLA Luminous @FF AD5X 0.6 nozzle,Flashforge PLA Matte @FF AD5X 0.6 nozzle,Flashforge PLA Metal @FF AD5X 0.6 nozzle,Flashforge PLA Pro @FF AD5X 0.6 nozzle,inside,Pass,3.94,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,Flashforge PLA Matte @FF AD5X 0.6 nozzle,Flashforge PLA Metal @FF AD5X 0.6 nozzle,Flashforge PLA Pro @FF AD5X 0.6 nozzle,Flashforge PLA Silk @FF AD5X 0.6 nozzle,standard,Pass,6.27,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,Flashforge PLA Matte @FF AD5X 0.6 nozzle,Flashforge PLA Metal @FF AD5X 0.6 nozzle,Flashforge PLA Pro @FF AD5X 0.6 nozzle,Flashforge PLA Silk @FF AD5X 0.6 nozzle,off,Pass,3.92,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,Flashforge PLA Matte @FF AD5X 0.6 nozzle,Flashforge PLA Metal @FF AD5X 0.6 nozzle,Flashforge PLA Pro @FF AD5X 0.6 nozzle,Flashforge PLA Silk @FF AD5X 0.6 nozzle,inside,Pass,3.92,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,Flashforge PLA Metal @FF AD5X 0.6 nozzle,Flashforge PLA Pro @FF AD5X 0.6 nozzle,Flashforge PLA Silk @FF AD5X 0.6 nozzle,Flashforge PLA Sparkle @FF AD5X 0.6 nozzle,standard,Pass,6.27,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,Flashforge PLA Metal @FF AD5X 0.6 nozzle,Flashforge PLA Pro @FF AD5X 0.6 nozzle,Flashforge PLA Silk @FF AD5X 0.6 nozzle,Flashforge PLA Sparkle @FF AD5X 0.6 nozzle,off,Pass,3.92,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,Flashforge PLA Metal @FF AD5X 0.6 nozzle,Flashforge PLA Pro @FF AD5X 0.6 nozzle,Flashforge PLA Silk @FF AD5X 0.6 nozzle,Flashforge PLA Sparkle @FF AD5X 0.6 nozzle,inside,Pass,3.92,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,Flashforge PLA Pro @FF AD5X 0.6 nozzle,Flashforge PLA Silk @FF AD5X 0.6 nozzle,Flashforge PLA Sparkle @FF AD5X 0.6 nozzle,Generic HS PLA @Flashforge,standard,Pass,6.27,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,Flashforge PLA Pro @FF AD5X 0.6 nozzle,Flashforge PLA Silk @FF AD5X 0.6 nozzle,Flashforge PLA Sparkle @FF AD5X 0.6 nozzle,Generic HS PLA @Flashforge,off,Pass,3.92,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,Flashforge PLA Pro @FF AD5X 0.6 nozzle,Flashforge PLA Silk @FF AD5X 0.6 nozzle,Flashforge PLA Sparkle @FF AD5X 0.6 nozzle,Generic HS PLA @Flashforge,inside,Pass,3.92,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,Flashforge PLA Silk @FF AD5X 0.6 nozzle,Flashforge PLA Sparkle @FF AD5X 0.6 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,standard,Pass,6.29,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,Flashforge PLA Silk @FF AD5X 0.6 nozzle,Flashforge PLA Sparkle @FF AD5X 0.6 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,off,Pass,3.94,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,Flashforge PLA Silk @FF AD5X 0.6 nozzle,Flashforge PLA Sparkle @FF AD5X 0.6 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,inside,Pass,3.94,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,Flashforge PLA Sparkle @FF AD5X 0.6 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,standard,Pass,6.34,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,Flashforge PLA Sparkle @FF AD5X 0.6 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,off,Pass,3.99,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,Flashforge PLA Sparkle @FF AD5X 0.6 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,inside,Pass,3.99,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,standard,Pass,6.42,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,off,Pass,4.06,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,inside,Pass,4.06,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,standard,Pass,6.45,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,off,Pass,4.07,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,inside,Pass,4.07,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,standard,Pass,6.45,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,off,Pass,4.09,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,inside,Pass,4.09,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,standard,Pass,6.44,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,off,Pass,4.08,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,inside,Pass,4.08,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,standard,Pass,6.23,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,off,Pass,3.94,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,inside,Pass,3.94,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,standard,Pass,6.19,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,off,Pass,3.93,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,inside,Pass,3.93,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.6 nozzle,standard,Pass,6.16,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.6 nozzle,off,Pass,3.89,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.6 nozzle,inside,Pass,3.89,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.6 nozzle,Flashforge PLA Basic @FF AD5X 0.6 nozzle,standard,Pass,6.14,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.6 nozzle,Flashforge PLA Basic @FF AD5X 0.6 nozzle,off,Pass,3.87,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.6 nozzle,Flashforge PLA Basic @FF AD5X 0.6 nozzle,inside,Pass,3.87,36
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.8 nozzle,Flashforge PLA Basic @FF AD5X 0.8 nozzle,Flashforge PLA Color Change @FF AD5X 0.8 nozzle,standard,Pass,9.15,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.8 nozzle,Flashforge PLA Basic @FF AD5X 0.8 nozzle,Flashforge PLA Color Change @FF AD5X 0.8 nozzle,off,Pass,3.87,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.8 nozzle,Flashforge PLA Basic @FF AD5X 0.8 nozzle,Flashforge PLA Color Change @FF AD5X 0.8 nozzle,inside,Pass,3.87,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,Flashforge HS PLA @FF AD5X 0.8 nozzle,Flashforge PLA Basic @FF AD5X 0.8 nozzle,Flashforge PLA Color Change @FF AD5X 0.8 nozzle,Flashforge PLA Galaxy @FF AD5X 0.8 nozzle,standard,Pass,9.15,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,Flashforge HS PLA @FF AD5X 0.8 nozzle,Flashforge PLA Basic @FF AD5X 0.8 nozzle,Flashforge PLA Color Change @FF AD5X 0.8 nozzle,Flashforge PLA Galaxy @FF AD5X 0.8 nozzle,off,Pass,3.87,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,Flashforge HS PLA @FF AD5X 0.8 nozzle,Flashforge PLA Basic @FF AD5X 0.8 nozzle,Flashforge PLA Color Change @FF AD5X 0.8 nozzle,Flashforge PLA Galaxy @FF AD5X 0.8 nozzle,inside,Pass,3.87,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,Flashforge PLA Basic @FF AD5X 0.8 nozzle,Flashforge PLA Color Change @FF AD5X 0.8 nozzle,Flashforge PLA Galaxy @FF AD5X 0.8 nozzle,Flashforge PLA Luminous @FF AD5X 0.8 nozzle,standard,Pass,9.15,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,Flashforge PLA Basic @FF AD5X 0.8 nozzle,Flashforge PLA Color Change @FF AD5X 0.8 nozzle,Flashforge PLA Galaxy @FF AD5X 0.8 nozzle,Flashforge PLA Luminous @FF AD5X 0.8 nozzle,off,Pass,3.87,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,Flashforge PLA Basic @FF AD5X 0.8 nozzle,Flashforge PLA Color Change @FF AD5X 0.8 nozzle,Flashforge PLA Galaxy @FF AD5X 0.8 nozzle,Flashforge PLA Luminous @FF AD5X 0.8 nozzle,inside,Pass,3.87,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,Flashforge PLA Color Change @FF AD5X 0.8 nozzle,Flashforge PLA Galaxy @FF AD5X 0.8 nozzle,Flashforge PLA Luminous @FF AD5X 0.8 nozzle,Flashforge PLA Matte @FF AD5X 0.8 nozzle,standard,Pass,9.15,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,Flashforge PLA Color Change @FF AD5X 0.8 nozzle,Flashforge PLA Galaxy @FF AD5X 0.8 nozzle,Flashforge PLA Luminous @FF AD5X 0.8 nozzle,Flashforge PLA Matte @FF AD5X 0.8 nozzle,off,Pass,3.87,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,Flashforge PLA Color Change @FF AD5X 0.8 nozzle,Flashforge PLA Galaxy @FF AD5X 0.8 nozzle,Flashforge PLA Luminous @FF AD5X 0.8 nozzle,Flashforge PLA Matte @FF AD5X 0.8 nozzle,inside,Pass,3.87,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,Flashforge PLA Galaxy @FF AD5X 0.8 nozzle,Flashforge PLA Luminous @FF AD5X 0.8 nozzle,Flashforge PLA Matte @FF AD5X 0.8 nozzle,Flashforge PLA Metal @FF AD5X 0.8 nozzle,standard,Pass,9.15,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,Flashforge PLA Galaxy @FF AD5X 0.8 nozzle,Flashforge PLA Luminous @FF AD5X 0.8 nozzle,Flashforge PLA Matte @FF AD5X 0.8 nozzle,Flashforge PLA Metal @FF AD5X 0.8 nozzle,off,Pass,3.87,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,Flashforge PLA Galaxy @FF AD5X 0.8 nozzle,Flashforge PLA Luminous @FF AD5X 0.8 nozzle,Flashforge PLA Matte @FF AD5X 0.8 nozzle,Flashforge PLA Metal @FF AD5X 0.8 nozzle,inside,Pass,3.87,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,Flashforge PLA Luminous @FF AD5X 0.8 nozzle,Flashforge PLA Matte @FF AD5X 0.8 nozzle,Flashforge PLA Metal @FF AD5X 0.8 nozzle,Flashforge PLA Pro @FF AD5X 0.8 nozzle,standard,Pass,9.15,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,Flashforge PLA Luminous @FF AD5X 0.8 nozzle,Flashforge PLA Matte @FF AD5X 0.8 nozzle,Flashforge PLA Metal @FF AD5X 0.8 nozzle,Flashforge PLA Pro @FF AD5X 0.8 nozzle,off,Pass,3.87,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,Flashforge PLA Luminous @FF AD5X 0.8 nozzle,Flashforge PLA Matte @FF AD5X 0.8 nozzle,Flashforge PLA Metal @FF AD5X 0.8 nozzle,Flashforge PLA Pro @FF AD5X 0.8 nozzle,inside,Pass,3.87,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,Flashforge PLA Matte @FF AD5X 0.8 nozzle,Flashforge PLA Metal @FF AD5X 0.8 nozzle,Flashforge PLA Pro @FF AD5X 0.8 nozzle,Flashforge PLA Silk @FF AD5X 0.8 nozzle,standard,Pass,9.13,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,Flashforge PLA Matte @FF AD5X 0.8 nozzle,Flashforge PLA Metal @FF AD5X 0.8 nozzle,Flashforge PLA Pro @FF AD5X 0.8 nozzle,Flashforge PLA Silk @FF AD5X 0.8 nozzle,off,Pass,3.85,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,Flashforge PLA Matte @FF AD5X 0.8 nozzle,Flashforge PLA Metal @FF AD5X 0.8 nozzle,Flashforge PLA Pro @FF AD5X 0.8 nozzle,Flashforge PLA Silk @FF AD5X 0.8 nozzle,inside,Pass,3.85,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,Flashforge PLA Metal @FF AD5X 0.8 nozzle,Flashforge PLA Pro @FF AD5X 0.8 nozzle,Flashforge PLA Silk @FF AD5X 0.8 nozzle,Flashforge PLA Sparkle @FF AD5X 0.8 nozzle,standard,Pass,9.13,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,Flashforge PLA Metal @FF AD5X 0.8 nozzle,Flashforge PLA Pro @FF AD5X 0.8 nozzle,Flashforge PLA Silk @FF AD5X 0.8 nozzle,Flashforge PLA Sparkle @FF AD5X 0.8 nozzle,off,Pass,3.85,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,Flashforge PLA Metal @FF AD5X 0.8 nozzle,Flashforge PLA Pro @FF AD5X 0.8 nozzle,Flashforge PLA Silk @FF AD5X 0.8 nozzle,Flashforge PLA Sparkle @FF AD5X 0.8 nozzle,inside,Pass,3.85,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,Flashforge PLA Pro @FF AD5X 0.8 nozzle,Flashforge PLA Silk @FF AD5X 0.8 nozzle,Flashforge PLA Sparkle @FF AD5X 0.8 nozzle,Generic HS PLA @Flashforge,standard,Pass,9.13,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,Flashforge PLA Pro @FF AD5X 0.8 nozzle,Flashforge PLA Silk @FF AD5X 0.8 nozzle,Flashforge PLA Sparkle @FF AD5X 0.8 nozzle,Generic HS PLA @Flashforge,off,Pass,3.85,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,Flashforge PLA Pro @FF AD5X 0.8 nozzle,Flashforge PLA Silk @FF AD5X 0.8 nozzle,Flashforge PLA Sparkle @FF AD5X 0.8 nozzle,Generic HS PLA @Flashforge,inside,Pass,3.85,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,Flashforge PLA Silk @FF AD5X 0.8 nozzle,Flashforge PLA Sparkle @FF AD5X 0.8 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,standard,Pass,9.15,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,Flashforge PLA Silk @FF AD5X 0.8 nozzle,Flashforge PLA Sparkle @FF AD5X 0.8 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,off,Pass,3.87,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,Flashforge PLA Silk @FF AD5X 0.8 nozzle,Flashforge PLA Sparkle @FF AD5X 0.8 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,inside,Pass,3.87,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,Flashforge PLA Sparkle @FF AD5X 0.8 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,standard,Pass,9.20,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,Flashforge PLA Sparkle @FF AD5X 0.8 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,off,Pass,3.92,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,Flashforge PLA Sparkle @FF AD5X 0.8 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,inside,Pass,3.92,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,standard,Pass,9.32,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,off,Pass,3.98,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,inside,Pass,3.98,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,standard,Pass,9.32,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,off,Pass,4.00,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,inside,Pass,4.00,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,standard,Pass,9.36,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,off,Pass,4.01,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,inside,Pass,4.01,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,standard,Pass,9.31,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,off,Pass,4.01,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,inside,Pass,4.01,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,standard,Pass,9.00,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,off,Pass,3.87,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,inside,Pass,3.87,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,standard,Pass,9.03,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,off,Pass,3.85,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,inside,Pass,3.85,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.8 nozzle,standard,Pass,8.90,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.8 nozzle,off,Pass,3.82,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.8 nozzle,inside,Pass,3.82,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.8 nozzle,Flashforge PLA Basic @FF AD5X 0.8 nozzle,standard,Pass,8.91,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.8 nozzle,Flashforge PLA Basic @FF AD5X 0.8 nozzle,off,Pass,3.79,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.8 nozzle,Flashforge PLA Basic @FF AD5X 0.8 nozzle,inside,Pass,3.79,39
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.8 nozzle,Flashforge PLA Basic @FF AD5X 0.8 nozzle,Flashforge PLA Color Change @FF AD5X 0.8 nozzle,standard,Pass,12.00,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.8 nozzle,Flashforge PLA Basic @FF AD5X 0.8 nozzle,Flashforge PLA Color Change @FF AD5X 0.8 nozzle,off,Pass,3.41,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.8 nozzle,Flashforge PLA Basic @FF AD5X 0.8 nozzle,Flashforge PLA Color Change @FF AD5X 0.8 nozzle,inside,Pass,3.41,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,Flashforge HS PLA @FF AD5X 0.8 nozzle,Flashforge PLA Basic @FF AD5X 0.8 nozzle,Flashforge PLA Color Change @FF AD5X 0.8 nozzle,Flashforge PLA Galaxy @FF AD5X 0.8 nozzle,standard,Pass,12.00,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,Flashforge HS PLA @FF AD5X 0.8 nozzle,Flashforge PLA Basic @FF AD5X 0.8 nozzle,Flashforge PLA Color Change @FF AD5X 0.8 nozzle,Flashforge PLA Galaxy @FF AD5X 0.8 nozzle,off,Pass,3.41,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,Flashforge HS PLA @FF AD5X 0.8 nozzle,Flashforge PLA Basic @FF AD5X 0.8 nozzle,Flashforge PLA Color Change @FF AD5X 0.8 nozzle,Flashforge PLA Galaxy @FF AD5X 0.8 nozzle,inside,Pass,3.41,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,Flashforge PLA Basic @FF AD5X 0.8 nozzle,Flashforge PLA Color Change @FF AD5X 0.8 nozzle,Flashforge PLA Galaxy @FF AD5X 0.8 nozzle,Flashforge PLA Luminous @FF AD5X 0.8 nozzle,standard,Pass,12.00,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,Flashforge PLA Basic @FF AD5X 0.8 nozzle,Flashforge PLA Color Change @FF AD5X 0.8 nozzle,Flashforge PLA Galaxy @FF AD5X 0.8 nozzle,Flashforge PLA Luminous @FF AD5X 0.8 nozzle,off,Pass,3.41,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,Flashforge PLA Basic @FF AD5X 0.8 nozzle,Flashforge PLA Color Change @FF AD5X 0.8 nozzle,Flashforge PLA Galaxy @FF AD5X 0.8 nozzle,Flashforge PLA Luminous @FF AD5X 0.8 nozzle,inside,Pass,3.41,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,Flashforge PLA Color Change @FF AD5X 0.8 nozzle,Flashforge PLA Galaxy @FF AD5X 0.8 nozzle,Flashforge PLA Luminous @FF AD5X 0.8 nozzle,Flashforge PLA Matte @FF AD5X 0.8 nozzle,standard,Pass,12.00,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,Flashforge PLA Color Change @FF AD5X 0.8 nozzle,Flashforge PLA Galaxy @FF AD5X 0.8 nozzle,Flashforge PLA Luminous @FF AD5X 0.8 nozzle,Flashforge PLA Matte @FF AD5X 0.8 nozzle,off,Pass,3.41,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,Flashforge PLA Color Change @FF AD5X 0.8 nozzle,Flashforge PLA Galaxy @FF AD5X 0.8 nozzle,Flashforge PLA Luminous @FF AD5X 0.8 nozzle,Flashforge PLA Matte @FF AD5X 0.8 nozzle,inside,Pass,3.41,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,Flashforge PLA Galaxy @FF AD5X 0.8 nozzle,Flashforge PLA Luminous @FF AD5X 0.8 nozzle,Flashforge PLA Matte @FF AD5X 0.8 nozzle,Flashforge PLA Metal @FF AD5X 0.8 nozzle,standard,Pass,12.00,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,Flashforge PLA Galaxy @FF AD5X 0.8 nozzle,Flashforge PLA Luminous @FF AD5X 0.8 nozzle,Flashforge PLA Matte @FF AD5X 0.8 nozzle,Flashforge PLA Metal @FF AD5X 0.8 nozzle,off,Pass,3.41,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,Flashforge PLA Galaxy @FF AD5X 0.8 nozzle,Flashforge PLA Luminous @FF AD5X 0.8 nozzle,Flashforge PLA Matte @FF AD5X 0.8 nozzle,Flashforge PLA Metal @FF AD5X 0.8 nozzle,inside,Pass,3.41,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,Flashforge PLA Luminous @FF AD5X 0.8 nozzle,Flashforge PLA Matte @FF AD5X 0.8 nozzle,Flashforge PLA Metal @FF AD5X 0.8 nozzle,Flashforge PLA Pro @FF AD5X 0.8 nozzle,standard,Pass,12.00,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,Flashforge PLA Luminous @FF AD5X 0.8 nozzle,Flashforge PLA Matte @FF AD5X 0.8 nozzle,Flashforge PLA Metal @FF AD5X 0.8 nozzle,Flashforge PLA Pro @FF AD5X 0.8 nozzle,off,Pass,3.41,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,Flashforge PLA Luminous @FF AD5X 0.8 nozzle,Flashforge PLA Matte @FF AD5X 0.8 nozzle,Flashforge PLA Metal @FF AD5X 0.8 nozzle,Flashforge PLA Pro @FF AD5X 0.8 nozzle,inside,Pass,3.41,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,Flashforge PLA Matte @FF AD5X 0.8 nozzle,Flashforge PLA Metal @FF AD5X 0.8 nozzle,Flashforge PLA Pro @FF AD5X 0.8 nozzle,Flashforge PLA Silk @FF AD5X 0.8 nozzle,standard,Pass,11.99,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,Flashforge PLA Matte @FF AD5X 0.8 nozzle,Flashforge PLA Metal @FF AD5X 0.8 nozzle,Flashforge PLA Pro @FF AD5X 0.8 nozzle,Flashforge PLA Silk @FF AD5X 0.8 nozzle,off,Pass,3.40,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,Flashforge PLA Matte @FF AD5X 0.8 nozzle,Flashforge PLA Metal @FF AD5X 0.8 nozzle,Flashforge PLA Pro @FF AD5X 0.8 nozzle,Flashforge PLA Silk @FF AD5X 0.8 nozzle,inside,Pass,3.40,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,Flashforge PLA Metal @FF AD5X 0.8 nozzle,Flashforge PLA Pro @FF AD5X 0.8 nozzle,Flashforge PLA Silk @FF AD5X 0.8 nozzle,Flashforge PLA Sparkle @FF AD5X 0.8 nozzle,standard,Pass,11.99,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,Flashforge PLA Metal @FF AD5X 0.8 nozzle,Flashforge PLA Pro @FF AD5X 0.8 nozzle,Flashforge PLA Silk @FF AD5X 0.8 nozzle,Flashforge PLA Sparkle @FF AD5X 0.8 nozzle,off,Pass,3.40,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,Flashforge PLA Metal @FF AD5X 0.8 nozzle,Flashforge PLA Pro @FF AD5X 0.8 nozzle,Flashforge PLA Silk @FF AD5X 0.8 nozzle,Flashforge PLA Sparkle @FF AD5X 0.8 nozzle,inside,Pass,3.40,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,Flashforge PLA Pro @FF AD5X 0.8 nozzle,Flashforge PLA Silk @FF AD5X 0.8 nozzle,Flashforge PLA Sparkle @FF AD5X 0.8 nozzle,Generic HS PLA @Flashforge,standard,Pass,11.99,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,Flashforge PLA Pro @FF AD5X 0.8 nozzle,Flashforge PLA Silk @FF AD5X 0.8 nozzle,Flashforge PLA Sparkle @FF AD5X 0.8 nozzle,Generic HS PLA @Flashforge,off,Pass,3.40,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,Flashforge PLA Pro @FF AD5X 0.8 nozzle,Flashforge PLA Silk @FF AD5X 0.8 nozzle,Flashforge PLA Sparkle @FF AD5X 0.8 nozzle,Generic HS PLA @Flashforge,inside,Pass,3.40,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,Flashforge PLA Silk @FF AD5X 0.8 nozzle,Flashforge PLA Sparkle @FF AD5X 0.8 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,standard,Pass,12.00,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,Flashforge PLA Silk @FF AD5X 0.8 nozzle,Flashforge PLA Sparkle @FF AD5X 0.8 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,off,Pass,3.41,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,Flashforge PLA Silk @FF AD5X 0.8 nozzle,Flashforge PLA Sparkle @FF AD5X 0.8 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,inside,Pass,3.41,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,Flashforge PLA Sparkle @FF AD5X 0.8 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,standard,Pass,12.05,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,Flashforge PLA Sparkle @FF AD5X 0.8 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,off,Pass,3.45,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,Flashforge PLA Sparkle @FF AD5X 0.8 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,inside,Pass,3.45,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,standard,Pass,12.18,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,off,Pass,3.51,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,inside,Pass,3.51,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,standard,Pass,12.18,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,off,Pass,3.53,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,inside,Pass,3.53,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,standard,Pass,12.27,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,off,Pass,3.54,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,inside,Pass,3.54,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,standard,Pass,12.16,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,off,Pass,3.54,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,inside,Pass,3.54,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,standard,Pass,11.78,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,off,Pass,3.41,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,inside,Pass,3.41,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,standard,Pass,11.83,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,off,Pass,3.40,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,inside,Pass,3.40,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.8 nozzle,standard,Pass,11.60,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.8 nozzle,off,Pass,3.37,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.8 nozzle,inside,Pass,3.37,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.8 nozzle,Flashforge PLA Basic @FF AD5X 0.8 nozzle,standard,Pass,11.66,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.8 nozzle,Flashforge PLA Basic @FF AD5X 0.8 nozzle,off,Pass,3.34,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.8 nozzle,Flashforge PLA Basic @FF AD5X 0.8 nozzle,inside,Pass,3.34,60
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.8 nozzle,Flashforge PLA Basic @FF AD5X 0.8 nozzle,Flashforge PLA Color Change @FF AD5X 0.8 nozzle,standard,Pass,7.99,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.8 nozzle,Flashforge PLA Basic @FF AD5X 0.8 nozzle,Flashforge PLA Color Change @FF AD5X 0.8 nozzle,off,Pass,4.01,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.8 nozzle,Flashforge PLA Basic @FF AD5X 0.8 nozzle,Flashforge PLA Color Change @FF AD5X 0.8 nozzle,inside,Pass,4.01,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,Flashforge HS PLA @FF AD5X 0.8 nozzle,Flashforge PLA Basic @FF AD5X 0.8 nozzle,Flashforge PLA Color Change @FF AD5X 0.8 nozzle,Flashforge PLA Galaxy @FF AD5X 0.8 nozzle,standard,Pass,7.99,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,Flashforge HS PLA @FF AD5X 0.8 nozzle,Flashforge PLA Basic @FF AD5X 0.8 nozzle,Flashforge PLA Color Change @FF AD5X 0.8 nozzle,Flashforge PLA Galaxy @FF AD5X 0.8 nozzle,off,Pass,4.01,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,Flashforge HS PLA @FF AD5X 0.8 nozzle,Flashforge PLA Basic @FF AD5X 0.8 nozzle,Flashforge PLA Color Change @FF AD5X 0.8 nozzle,Flashforge PLA Galaxy @FF AD5X 0.8 nozzle,inside,Pass,4.01,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,Flashforge PLA Basic @FF AD5X 0.8 nozzle,Flashforge PLA Color Change @FF AD5X 0.8 nozzle,Flashforge PLA Galaxy @FF AD5X 0.8 nozzle,Flashforge PLA Luminous @FF AD5X 0.8 nozzle,standard,Pass,7.99,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,Flashforge PLA Basic @FF AD5X 0.8 nozzle,Flashforge PLA Color Change @FF AD5X 0.8 nozzle,Flashforge PLA Galaxy @FF AD5X 0.8 nozzle,Flashforge PLA Luminous @FF AD5X 0.8 nozzle,off,Pass,4.01,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,Flashforge PLA Basic @FF AD5X 0.8 nozzle,Flashforge PLA Color Change @FF AD5X 0.8 nozzle,Flashforge PLA Galaxy @FF AD5X 0.8 nozzle,Flashforge PLA Luminous @FF AD5X 0.8 nozzle,inside,Pass,4.01,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,Flashforge PLA Color Change @FF AD5X 0.8 nozzle,Flashforge PLA Galaxy @FF AD5X 0.8 nozzle,Flashforge PLA Luminous @FF AD5X 0.8 nozzle,Flashforge PLA Matte @FF AD5X 0.8 nozzle,standard,Pass,7.99,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,Flashforge PLA Color Change @FF AD5X 0.8 nozzle,Flashforge PLA Galaxy @FF AD5X 0.8 nozzle,Flashforge PLA Luminous @FF AD5X 0.8 nozzle,Flashforge PLA Matte @FF AD5X 0.8 nozzle,off,Pass,4.01,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,Flashforge PLA Color Change @FF AD5X 0.8 nozzle,Flashforge PLA Galaxy @FF AD5X 0.8 nozzle,Flashforge PLA Luminous @FF AD5X 0.8 nozzle,Flashforge PLA Matte @FF AD5X 0.8 nozzle,inside,Pass,4.01,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,Flashforge PLA Galaxy @FF AD5X 0.8 nozzle,Flashforge PLA Luminous @FF AD5X 0.8 nozzle,Flashforge PLA Matte @FF AD5X 0.8 nozzle,Flashforge PLA Metal @FF AD5X 0.8 nozzle,standard,Pass,7.99,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,Flashforge PLA Galaxy @FF AD5X 0.8 nozzle,Flashforge PLA Luminous @FF AD5X 0.8 nozzle,Flashforge PLA Matte @FF AD5X 0.8 nozzle,Flashforge PLA Metal @FF AD5X 0.8 nozzle,off,Pass,4.01,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,Flashforge PLA Galaxy @FF AD5X 0.8 nozzle,Flashforge PLA Luminous @FF AD5X 0.8 nozzle,Flashforge PLA Matte @FF AD5X 0.8 nozzle,Flashforge PLA Metal @FF AD5X 0.8 nozzle,inside,Pass,4.01,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,Flashforge PLA Luminous @FF AD5X 0.8 nozzle,Flashforge PLA Matte @FF AD5X 0.8 nozzle,Flashforge PLA Metal @FF AD5X 0.8 nozzle,Flashforge PLA Pro @FF AD5X 0.8 nozzle,standard,Pass,7.99,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,Flashforge PLA Luminous @FF AD5X 0.8 nozzle,Flashforge PLA Matte @FF AD5X 0.8 nozzle,Flashforge PLA Metal @FF AD5X 0.8 nozzle,Flashforge PLA Pro @FF AD5X 0.8 nozzle,off,Pass,4.01,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,Flashforge PLA Luminous @FF AD5X 0.8 nozzle,Flashforge PLA Matte @FF AD5X 0.8 nozzle,Flashforge PLA Metal @FF AD5X 0.8 nozzle,Flashforge PLA Pro @FF AD5X 0.8 nozzle,inside,Pass,4.01,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,Flashforge PLA Matte @FF AD5X 0.8 nozzle,Flashforge PLA Metal @FF AD5X 0.8 nozzle,Flashforge PLA Pro @FF AD5X 0.8 nozzle,Flashforge PLA Silk @FF AD5X 0.8 nozzle,standard,Pass,7.97,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,Flashforge PLA Matte @FF AD5X 0.8 nozzle,Flashforge PLA Metal @FF AD5X 0.8 nozzle,Flashforge PLA Pro @FF AD5X 0.8 nozzle,Flashforge PLA Silk @FF AD5X 0.8 nozzle,off,Pass,3.99,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,Flashforge PLA Matte @FF AD5X 0.8 nozzle,Flashforge PLA Metal @FF AD5X 0.8 nozzle,Flashforge PLA Pro @FF AD5X 0.8 nozzle,Flashforge PLA Silk @FF AD5X 0.8 nozzle,inside,Pass,3.99,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,Flashforge PLA Metal @FF AD5X 0.8 nozzle,Flashforge PLA Pro @FF AD5X 0.8 nozzle,Flashforge PLA Silk @FF AD5X 0.8 nozzle,Flashforge PLA Sparkle @FF AD5X 0.8 nozzle,standard,Pass,7.97,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,Flashforge PLA Metal @FF AD5X 0.8 nozzle,Flashforge PLA Pro @FF AD5X 0.8 nozzle,Flashforge PLA Silk @FF AD5X 0.8 nozzle,Flashforge PLA Sparkle @FF AD5X 0.8 nozzle,off,Pass,3.99,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,Flashforge PLA Metal @FF AD5X 0.8 nozzle,Flashforge PLA Pro @FF AD5X 0.8 nozzle,Flashforge PLA Silk @FF AD5X 0.8 nozzle,Flashforge PLA Sparkle @FF AD5X 0.8 nozzle,inside,Pass,3.99,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,Flashforge PLA Pro @FF AD5X 0.8 nozzle,Flashforge PLA Silk @FF AD5X 0.8 nozzle,Flashforge PLA Sparkle @FF AD5X 0.8 nozzle,Generic HS PLA @Flashforge,standard,Pass,7.97,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,Flashforge PLA Pro @FF AD5X 0.8 nozzle,Flashforge PLA Silk @FF AD5X 0.8 nozzle,Flashforge PLA Sparkle @FF AD5X 0.8 nozzle,Generic HS PLA @Flashforge,off,Pass,3.99,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,Flashforge PLA Pro @FF AD5X 0.8 nozzle,Flashforge PLA Silk @FF AD5X 0.8 nozzle,Flashforge PLA Sparkle @FF AD5X 0.8 nozzle,Generic HS PLA @Flashforge,inside,Pass,3.99,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,Flashforge PLA Silk @FF AD5X 0.8 nozzle,Flashforge PLA Sparkle @FF AD5X 0.8 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,standard,Pass,7.99,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,Flashforge PLA Silk @FF AD5X 0.8 nozzle,Flashforge PLA Sparkle @FF AD5X 0.8 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,off,Pass,4.01,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,Flashforge PLA Silk @FF AD5X 0.8 nozzle,Flashforge PLA Sparkle @FF AD5X 0.8 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,inside,Pass,4.01,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,Flashforge PLA Sparkle @FF AD5X 0.8 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,standard,Pass,8.04,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,Flashforge PLA Sparkle @FF AD5X 0.8 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,off,Pass,4.05,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,Flashforge PLA Sparkle @FF AD5X 0.8 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,inside,Pass,4.05,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,standard,Pass,8.14,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,off,Pass,4.12,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,Generic HS PLA @Flashforge,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,inside,Pass,4.12,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,standard,Pass,8.15,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,off,Pass,4.14,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,Generic PLA-Silk @Flashforge,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,inside,Pass,4.14,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,standard,Pass,8.19,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,off,Pass,4.15,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,SUNLU PLA Marble @FF AD5M,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,inside,Pass,4.15,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,standard,Pass,8.14,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,off,Pass,4.15,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,SUNLU PLA Matte @FF AD5M,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,inside,Pass,4.15,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,standard,Pass,7.88,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,off,Pass,4.01,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,SUNLU PLA+ 2.0 @FF AD5M,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,inside,Pass,4.01,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,standard,Pass,7.90,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,off,Pass,3.99,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,SUNLU PLA+ @FF AD5M,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,inside,Pass,3.99,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.8 nozzle,standard,Pass,7.76,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.8 nozzle,off,Pass,3.96,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,SUNLU Silk PLA+ @FF AD5M,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.8 nozzle,inside,Pass,3.96,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.8 nozzle,Flashforge PLA Basic @FF AD5X 0.8 nozzle,standard,Pass,7.80,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.8 nozzle,Flashforge PLA Basic @FF AD5X 0.8 nozzle,off,Pass,3.92,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,SUNLU Wood PLA @FF AD5M,Generic PLA @Flashforge,Flashforge HS PLA @FF AD5X 0.8 nozzle,Flashforge PLA Basic @FF AD5X 0.8 nozzle,inside,Pass,3.92,27

@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "name": "Thread fit - 12 mm x 2 PLA",
+  "items": [
+    {
+      "type": "Hex",
+      "name": "Hex nut",
+      "w": 23,
+      "d": 23,
+      "h": 10,
+      "x": -16,
+      "y": 0,
+      "z": 0,
+      "rx": 0,
+      "ry": 0,
+      "rz": 0,
+      "r": 0,
+      "bore": 8,
+      "path": "",
+      "cut": false
+    },
+    {
+      "type": "Hole",
+      "name": "Threaded bore",
+      "w": 12,
+      "d": 12,
+      "h": 12,
+      "x": -16,
+      "y": 0,
+      "z": -1,
+      "rx": 0,
+      "ry": 0,
+      "rz": 0,
+      "r": 0,
+      "bore": 8,
+      "path": "",
+      "cut": true,
+      "thread": {
+        "original": 12,
+        "gap": 0.2,
+        "pitch": 2,
+        "hand": "right"
+      }
+    },
+    {
+      "type": "Hex",
+      "name": "Screw head",
+      "w": 21,
+      "d": 21,
+      "h": 5,
+      "x": 16,
+      "y": 0,
+      "z": 0,
+      "rx": 0,
+      "ry": 0,
+      "rz": 0,
+      "r": 0,
+      "bore": 8,
+      "path": "",
+      "cut": false
+    },
+    {
+      "type": "Cylinder",
+      "name": "Threaded shaft",
+      "w": 12,
+      "d": 12,
+      "h": 18.2,
+      "x": 16,
+      "y": 0,
+      "z": 4.8,
+      "rx": 0,
+      "ry": 0,
+      "rz": 0,
+      "r": 0,
+      "bore": 8,
+      "path": "",
+      "cut": false,
+      "thread": {
+        "original": 12,
+        "gap": 0,
+        "pitch": 2,
+        "hand": "right"
+      }
+    }
+  ],
+  "settings": {
+    "layer": 0.2,
+    "walls": 4,
+    "infill": 20,
+    "bed": 55,
+    "nozzle": 215,
+    "first": 220,
+    "top": 5,
+    "bottom": 5,
+    "outer": 60,
+    "inner": 100,
+    "pattern": "gyroid",
+    "brim": false,
+    "support": false,
+    "tree": true
+  }
+}

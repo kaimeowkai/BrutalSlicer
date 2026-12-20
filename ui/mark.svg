@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 128 128" fill="none" stroke="currentColor" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round">
+<title>Brutal Game Studios</title>
+<circle cx="64" cy="64" r="60.5"/>
+<g id="left">
+ <path d="M26 40A45 45 0 0 1 58 18M28 88l-5 4M44 103Q52 110 59 110" stroke-width="3"/>
+ <path d="M35 45Q21 39 16 57C8 81 15 88 24 79L31 72L39 74"/>
+ <path d="M20 56H31M25.5 50.5V61.5" stroke-width="4.3"/>
+ <path d="M41 79L31 87C23 95 34 106 42 98L48 91M36 84L44 93" stroke-width="3.4"/>
+</g>
+<path d="M102 40A45 45 0 0 0 70 18M100 88l5 4M84 103Q76 110 69 110" stroke-width="3"/>
+<path d="M93 45Q107 39 112 57C120 81 113 88 104 79L97 72L89 74"/>
+<path d="M102 50h.2M108 56h.2M96 56h.2M102 62h.2" stroke-width="4.6"/>
+<path d="M87 79L97 87C105 95 94 106 86 98L80 91M92 84L84 93" stroke-width="3.4"/>
+<path d="M64 26C44 26 35 40 37 56L40 67Q36 76 50 78L52 90Q64 97 76 90L78 78Q92 76 88 67L91 56C93 40 84 26 64 26Z" stroke-width="4.2"/>
+<path d="M44 54Q52 55 60 62C52 72 44 66 44 54ZM84 54Q76 55 68 62C76 72 84 66 84 54Z" stroke-width="3.5"/>
+<path d="M60 77L64 70L68 77M58 84V91M64 84V93M70 84V91" stroke-width="3.4"/>
+<path d="M43 46L55 35L64 41L73 35L85 46M64 41V51" stroke-width="2.2"/>
+</svg>

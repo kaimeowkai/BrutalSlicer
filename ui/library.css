@@ -1,0 +1,66 @@
+#library .well{border:1px solid var(--line);border-radius:15px;background:var(--tile);padding:18px;min-width:0}
+#catalogLayout{display:grid;grid-template-columns:minmax(245px,28%) minmax(0,1fr);gap:18px;align-items:start}
+#catalogLayout aside{display:grid;gap:12px;position:sticky;top:86px}
+#library .title{margin-bottom:17px}#library input:not([type=checkbox]),#library select{width:100%;min-width:0;margin:0;min-height:34px;padding:5px 9px;font-size:13px}
+#catalogLayout label{margin:0;font-size:13px;color:var(--grey)}
+#catalogLayout aside .row{gap:14px}#catalogLayout input[type=checkbox]{min-height:auto;vertical-align:middle}
+#modelRows{max-height:max(220px,calc(100vh - 385px));overflow:auto;scrollbar-gutter:stable;padding-right:4px}
+#library .pRow{width:100%;display:block;white-space:normal;text-align:left;padding:10px;border:1px solid transparent;margin-bottom:4px;background:transparent;line-height:1.25}
+#library .pRow.chosen,#library .pRow:hover{background:color-mix(in srgb,var(--a) 9%,var(--tile));border-color:var(--a)}
+#library .pRow span{display:block;font-size:12px;color:var(--grey);margin-top:4px;font-weight:400}
+.profileBody{display:grid;gap:16px;min-width:0}
+.profileGrid{display:grid;grid-template-columns:1fr 1fr;gap:10px 16px;margin:14px 0}
+.profileGrid label{min-width:0;display:grid;gap:5px}
+#library #limits{font-size:13px;color:var(--good);font-weight:600}#connection,#planText,#library p{color:var(--grey);font-size:13px;margin:8px 0;line-height:1.5}
+#recipe>.row{margin:12px 0}#recipe>.row>select{max-width:55%}#recipe>.row.recipes>select{max-width:none}
+#library button:not(.pRow),#materialBadge button,#palette button{font-size:13px;min-height:33px;padding:5px 10px}
+#controlRows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 18px}
+#controlRows label{display:grid;grid-template-columns:minmax(0,1fr) minmax(88px,38%);align-items:center;gap:7px;color:var(--ink);padding:9px 0;border-top:1px solid var(--line);overflow-wrap:anywhere}
+#controlRows small{display:block;background:none;padding:0;color:var(--grey);font-size:11px;font-weight:400}
+#controlRows .changed :is(input,select){border-color:var(--a)}
+#materialBadge{display:flex;gap:6px;margin:6px 0;flex-wrap:wrap}
+#palette{width:min(650px,90vw)}#channels{margin:14px 0;max-height:45vh;overflow:auto}
+.colorRow{display:grid;grid-template-columns:26px 42px 1fr 1fr 60px 85px;align-items:center;gap:8px;padding:6px;border-top:1px solid var(--line)}
+.colorRow select,.colorRow input{width:100%;margin:0;padding:3px;min-height:32px}.colorRow input{cursor:pointer}
+#profileLink{min-height:28px;height:30px;font-size:12px;margin-bottom:6px}
+#profileLink,.chooseProfile{width:100%}.chooseProfile{font-size:12px;padding:4px}
+#library .ledits{flex-wrap:wrap}#library .ledits button{font-size:12px}
+[hidden]{display:none!important}
+@media(max-width:1300px){header nav{gap:1px}header nav button{padding:0 5px;font-size:13px}header{padding:0 1.4%}header nav svg{display:none}.brand span{display:none}}
+@media(max-width:1120px){#controlRows{grid-template-columns:1fr}#library h1{font-size:25px}.brand{font-size:14px}header>.row button{padding:0 5px}#library .well{padding:12px}#catalogLayout{gap:12px}}
+
+#viewMode{width:100%;margin:9px 0;padding:7px;font-size:13px}#colorKey{display:flex;flex-wrap:wrap;font-size:12px;gap:5px 10px;color:var(--grey)}#colorKey i{display:inline-block;width:11px;height:11px;border-radius:50%;vertical-align:middle}#colorKey .ramp{width:100%;height:7px;background:linear-gradient(90deg,#1fa6e0,#ff4c21);border-radius:4px}#colorKey .stat{width:100%}#colorKey small{padding:4px;background:transparent}
+
+#profileStatus button{width:100%;margin-top:8px}#profileStatus p{line-height:1.4;margin:6px 0;color:var(--grey)}
+.hostsTitle{margin:20px 0 8px}.hostsTitle h2{font-size:17px}#otherHosts{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}.observed{display:grid;padding:14px 16px;background:var(--tile);border:1px solid var(--line);border-radius:12px;gap:8px}.observed .stat:nth-child(2){color:var(--a)}
+.remaining .row label{min-width:0;flex:1}.remaining .row input{max-width:100%;min-width:0;padding:5px}.remaining p{font-size:13px}
+
+#paintTools{padding:10px;border:1px solid var(--line);background:var(--tile);font-size:12px;border-radius:10px;line-height:1.45}
+#paintTools .paints,#paintTools label{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:5px;margin:4px 0}
+#paintTools select,#paintTools input{min-width:0;width:100%;margin:0;padding:5px;font-size:12px}
+#paintTools button{margin-top:6px}
+
+#eco,#routeBox{margin:9px 0 14px}#routeBox input{width:auto!important;min-height:0!important}
+#comparison{width:min(570px,92vw);padding:22px;background:var(--tile);color:var(--ink);border:1px solid var(--line);border-radius:18px}
+#comparison .stat{padding:12px 0;gap:12px;border-bottom:1px solid var(--line)}
+#towerSummary{color:var(--a);font-weight:650}
+
+.auditCard{font-size:12px;line-height:1.45;border:1px solid var(--line);border-radius:10px;padding:10px;margin:8px 0;background:var(--tile);overflow-wrap:anywhere}
+.auditCard summary{cursor:pointer;font-weight:650;font-size:14px;color:var(--a)}
+.auditCard[open] summary{margin-bottom:10px}
+.auditCard p,.auditCard small{font-size:12px;color:var(--grey)}
+.auditCard label,.auditRow{display:flex;align-items:center;justify-content:space-between;margin:5px 0;gap:5px}
+.auditCard input[type=number]{min-width:0;width:82px;padding:5px;font-size:12px}
+.auditRow button,.auditCard button{padding:5px 9px;font-size:12px}
+.auditRow label{font-size:11px;flex-wrap:wrap}
+.auditCard input[type=checkbox]{margin:0;width:14px;height:14px}
+#showTravel{accent-color:#55d6ff}#showRetract{accent-color:#ff626c}#showSeams{accent-color:#5cffb0}
+#moveSeek{width:100%}
+#swapStats,#swapMath,#moveStats,#flowTable,#wasteTotals{white-space:pre-line;font-variant-numeric:tabular-nums;margin:8px 0}
+#flowTable{color:var(--grey)}#swapMath,#moveStats{color:var(--a)}
+
+#towerRows small{display:block;margin-top:5px;color:var(--grey);font-weight:400}
+#comparison label{display:flex;align-items:center;justify-content:space-between;margin:14px 0}
+#extraWaste{width:105px}
+#ecoWarn{color:var(--a);font-size:13px}#towerMode{margin-bottom:8px!important}
+#comparison{max-height:92vh;overflow:auto}

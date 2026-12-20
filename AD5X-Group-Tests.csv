@@ -1,0 +1,325 @@
+﻿ID,Nozzle mm,Process,Colors,Layout,Strategy,Result,Sliced grams,Switches,Layers,G-code SHA256
+1,0.4,0.20mm Standard @FF AD5X,2,One flat,standard,Pass,2.60,20,20,0b28f88f7b4e6d614a3073be12ebfdb025e0a5dac1f158d274f1bfb1e7a5cfe1
+2,0.4,0.20mm Standard @FF AD5X,2,One flat,off,Pass,1.43,20,20,77c0a635e1303f5ac0a9d1e0718ca0e0e206c9b103d26ab9567f92e44f8c063f
+3,0.4,0.20mm Standard @FF AD5X,2,One flat,inside,Pass,1.43,20,20,623d9f5e6c0ac2c2cd83fb80ee73056ba0ad30545995f340245a2486859f4b6f
+4,0.4,0.20mm Standard @FF AD5X,2,Four flat,standard,Pass,6.75,20,20,8cb9a05a44220a58d2a67187b2ad43b242bad376d323ef5168662d3856ebaa76
+5,0.4,0.20mm Standard @FF AD5X,2,Four flat,off,Pass,5.58,20,20,f7277d0a641ebb3761fb47cd421319487c03197caf4e677b2661e6e9c9878345
+6,0.4,0.20mm Standard @FF AD5X,2,Four flat,inside,Pass,5.58,20,20,b6a649565808d9dc436d08a5279445cd69cfc1a8ffad4bd77ff81fd74189b55c
+7,0.4,0.20mm Standard @FF AD5X,2,Four on edge,standard,Pass,6.63,1,120,899705ab75a601f6fa522307ec88f70997be73cd154f8149c3e8386d02a8134d
+8,0.4,0.20mm Standard @FF AD5X,2,Four on edge,off,Pass,5.30,1,120,01d4fbc851e6ffb2ee251b4a072be3d721ba2fe86b9ec6f4c903b093bbef36da
+9,0.4,0.20mm Standard @FF AD5X,2,Four on edge,inside,Pass,5.30,1,120,dc1e3de990e8d231e9e40ce0967d251d8dfd83e5a62b4a6772a912005fcd2ee3
+10,0.4,0.20mm Standard @FF AD5X,3,One flat,standard,Pass,4.55,40,20,3976570d82803e6e78f6a2bdf6833bd32cbae03ce4523418c8dcf2b5f77fb3c6
+11,0.4,0.20mm Standard @FF AD5X,3,One flat,off,Pass,2.15,40,20,d019c6c7f05c0357680d5ff3440baf3134ad663f7545abbd34aa09290c49b970
+12,0.4,0.20mm Standard @FF AD5X,3,One flat,inside,Pass,2.15,40,20,12f9ce7079004234d7cb24d641d891b3870c29ba72ef46dec1178782333f7056
+13,0.4,0.20mm Standard @FF AD5X,3,Four flat,standard,Pass,10.78,40,20,c56c4f53ce2a4aa9fb06a56f395752dc662ac64107049eb1dd32b34426df0c61
+14,0.4,0.20mm Standard @FF AD5X,3,Four flat,off,Pass,8.38,40,20,3292c417ada6c877c688acf72d4e66629df01e6a819629b626dbdf1840000a0c
+15,0.4,0.20mm Standard @FF AD5X,3,Four flat,inside,Pass,8.38,40,20,2334e80d11562300680ec2066397b6352df9ae410b4964f24348a017c6569f41
+16,0.4,0.20mm Standard @FF AD5X,3,Four on edge,standard,Pass,10.32,2,180,43b2c8b49e0ffa569aa444294bb70fa2f941b1710b2aae7682ac8b8914bdc2e4
+17,0.4,0.20mm Standard @FF AD5X,3,Four on edge,off,Pass,7.81,2,180,2e2872695937f09b695a3ac72b2fa3a4e2371c1cd59338754080adbef9d3a3f8
+18,0.4,0.20mm Standard @FF AD5X,3,Four on edge,inside,Pass,7.81,2,180,00e1e1209e614b7911e43229a36e61fdad2dfeb9db3e4014b5ca1a20466d6667
+19,0.4,0.20mm Standard @FF AD5X,4,One flat,standard,Pass,6.37,60,20,f95afeaeb7bb27e83f4fba5a76b05dda34d23b2eeb77b6e9da6be9f68fe43567
+20,0.4,0.20mm Standard @FF AD5X,4,One flat,off,Pass,2.82,60,20,be6913d9c68fb329b970c22a46c46acc1ab13a346b1faf39b6da2de27df47219
+21,0.4,0.20mm Standard @FF AD5X,4,One flat,inside,Pass,2.82,60,20,916df798305efec77c7aaa513adf99649c33b5a68a3910ea53c75b35ec455cac
+22,0.4,0.20mm Standard @FF AD5X,4,Four flat,standard,Pass,14.66,60,20,aaf991641fd286ff37c6e6f1871f1d9adf0ebcab4ba1fc30a749fedab73cae6f
+23,0.4,0.20mm Standard @FF AD5X,4,Four flat,off,Pass,11.11,60,20,0fb03ce878037703b4f7dea0eb6a8afc4dd227201f94da22cc87938343bb9c3d
+24,0.4,0.20mm Standard @FF AD5X,4,Four flat,inside,Pass,11.11,60,20,4f78eb79349e652708cb4e45d429170de4760b5e79f2173dc1b689d41387b17e
+25,0.4,0.20mm Standard @FF AD5X,4,Four on edge,standard,Pass,14.01,3,240,311c17cdad25f7d34c5f9e895a5ae6c5c6cdab37c36f1a474a5287d9f50e7917
+26,0.4,0.20mm Standard @FF AD5X,4,Four on edge,off,Pass,10.31,3,240,946700ea6187a2b11ad10fec46a18da5bc7a6a90dd6a1984a42fa62b6119c97c
+27,0.4,0.20mm Standard @FF AD5X,4,Four on edge,inside,Pass,10.31,3,240,29791f8a15b5be38b1756a3dd2238319a9716382630320e9bc90aacf2ea41656
+28,0.4,0.16mm Standard @FF AD5X,2,One flat,standard,Pass,2.90,25,25,5382dd3e37d4e0758e7aa25ab7b1eeea4c162461c11a388db06baf5be222da59
+29,0.4,0.16mm Standard @FF AD5X,2,One flat,off,Pass,1.46,25,25,30851dd38b51432eb4975ddb1777257eec80a947ce2f6f511110892b780bcbe3
+30,0.4,0.16mm Standard @FF AD5X,2,One flat,inside,Pass,1.46,25,25,b817e792a768dd7e2ba0b9236a92a22d1970408a3809271158832e7224d70003
+31,0.4,0.16mm Standard @FF AD5X,2,Four flat,standard,Pass,7.11,25,25,49944024f99e80d74539726f7a7e8c3eee7873c337cff3dcc4d087604acd3c94
+32,0.4,0.16mm Standard @FF AD5X,2,Four flat,off,Pass,5.67,25,25,83d7a2d69cd1b6cfeaae5933bce867feb62c50a8fda593a9c65b79f537ccdd9a
+33,0.4,0.16mm Standard @FF AD5X,2,Four flat,inside,Pass,5.67,25,25,a76b911d920cf70007a43ef904d934e3ceb5517bbff9a094318fff6251d80f86
+34,0.4,0.16mm Standard @FF AD5X,2,Four on edge,standard,Pass,6.91,1,150,00523e9fbde5efacfe91751a27daae635534732e6c838a8b6e8778c1f8548ea8
+35,0.4,0.16mm Standard @FF AD5X,2,Four on edge,off,Pass,5.43,1,150,4c1cc99c888a04d46a68b9d3ede5e3c0bb685a9bbb5a964e1e143670246c970f
+36,0.4,0.16mm Standard @FF AD5X,2,Four on edge,inside,Pass,5.43,1,150,b01f83cd489c992565e2fa58993de1efbaa0fb310771e2b811e536be96de55b6
+37,0.4,0.16mm Standard @FF AD5X,3,One flat,standard,Pass,5.14,50,25,f4f45d5e70adb6ff63e23d8e8a172b8fa3d4f933f942a7d513af0608e983c656
+38,0.4,0.16mm Standard @FF AD5X,3,One flat,off,Pass,2.17,50,25,7414066d364385fae1dacb097a3c11f10094e22e98e579b8a43af8b7cf4264dc
+39,0.4,0.16mm Standard @FF AD5X,3,One flat,inside,Pass,2.17,50,25,e223f43a0551518b75b7cda7a950d579a24cb49df1667ab91d912b4faf61b858
+40,0.4,0.16mm Standard @FF AD5X,3,Four flat,standard,Pass,11.48,50,25,e554156325c4f814669338fa07aec16e1b9e7330d2af5c712c2f407efa2a331e
+41,0.4,0.16mm Standard @FF AD5X,3,Four flat,off,Pass,8.51,50,25,9d324d14b1f3b34cf658297264e5d098411e510a1f4395b75083408aac6373e5
+42,0.4,0.16mm Standard @FF AD5X,3,Four flat,inside,Pass,8.51,50,25,b3f448053f7dac84610be2272a3be1496d7f0ac62d0aa1e09612794af973d486
+43,0.4,0.16mm Standard @FF AD5X,3,Four on edge,standard,Pass,10.84,2,225,71c13af14cae576658e4456f4c131ef2853137aea52a4cb45442290dcdab2c45
+44,0.4,0.16mm Standard @FF AD5X,3,Four on edge,off,Pass,8.01,2,225,2cd4b20df6f198d802a0bd26310512641468220f1c769ad6fc8b6e2e7da81319
+45,0.4,0.16mm Standard @FF AD5X,3,Four on edge,inside,Pass,8.01,2,225,6c91158abe72f1eb03ee3dfbee3c093546e48de7d3b112c63085dce764bebc70
+46,0.4,0.16mm Standard @FF AD5X,4,One flat,standard,Pass,7.40,75,25,133dccf30f7d80331f0f66bbbd120fd22adee26bf60feddd61c2967228648eee
+47,0.4,0.16mm Standard @FF AD5X,4,One flat,off,Pass,2.86,75,25,38952183ecbfcd9739043c86c53a01dcae1140a74f14a9322a588521c18b33d1
+48,0.4,0.16mm Standard @FF AD5X,4,One flat,inside,Pass,2.86,75,25,1a9418278194572aa5b497ccaa6564a7cad1e3a26bdd4ae16876b5862efb062f
+49,0.4,0.16mm Standard @FF AD5X,4,Four flat,standard,Pass,15.83,75,25,a72d40510c2e9d3ffee00669199787b57060fc6bc8e7e0db05eee6b88b7540bc
+50,0.4,0.16mm Standard @FF AD5X,4,Four flat,off,Pass,11.29,75,25,ceabcc33d506b32850d6d5374b5cc0d585e8edb2c9ea2ebed605897cd4704ece
+51,0.4,0.16mm Standard @FF AD5X,4,Four flat,inside,Pass,11.29,75,25,31fc1e8bc7a5630cf91931eec24fc464866b4f8cda62a59c877113a25d642c48
+52,0.4,0.16mm Standard @FF AD5X,4,Four on edge,standard,Pass,14.77,3,300,32ae5c11df7b22d9a234fc1c0f12f5d001f75f02cafffcc29ce274cae050921b
+53,0.4,0.16mm Standard @FF AD5X,4,Four on edge,off,Pass,10.59,3,300,71ebb3c276365f85de8091b6996bc6ed5dd3bf0160825833238d7bc0587a87cf
+54,0.4,0.16mm Standard @FF AD5X,4,Four on edge,inside,Pass,10.59,3,300,c77785dc63e64d2b9c7e8301f8b9209e0c4835ac594ce9a08ef3bf2db2781174
+55,0.4,0.24mm Draft @FF AD5X,2,One flat,standard,Pass,2.47,17,17,7f0e62ceff120f0156cf90f2df84f5106029ba7604dbedc967a5f326faa08bc1
+56,0.4,0.24mm Draft @FF AD5X,2,One flat,off,Pass,1.51,17,17,c30f3a362c0e39cbc9cc49c9861961b1311ee7897b340a67a7ea9a3ce2bc77eb
+57,0.4,0.24mm Draft @FF AD5X,2,One flat,inside,Pass,1.51,17,17,1ea124c4662a72331e6a29bc2621c6058b0df56f8b5c8054ab9293922e008341
+58,0.4,0.24mm Draft @FF AD5X,2,Four flat,standard,Pass,6.86,17,17,a53c5bed660013061417e00907254f4e07b3e3442ecedf99a47ac8007cb279eb
+59,0.4,0.24mm Draft @FF AD5X,2,Four flat,off,Pass,5.90,17,17,ca32ccb2147b055d1805424d81911ae8187d51af595c3c356034127a90775d99
+60,0.4,0.24mm Draft @FF AD5X,2,Four flat,inside,Pass,5.90,17,17,c48a618f0a02c6db17db6963bf7b96ebe9191209cf09a7a785c7cfd50008e25c
+61,0.4,0.24mm Draft @FF AD5X,2,Four on edge,standard,Pass,6.36,1,100,78441e52d630256aaf1651ff9a032fc7c5fca9f5f0bd938d8d4d79e6ba293bcd
+62,0.4,0.24mm Draft @FF AD5X,2,Four on edge,off,Pass,5.20,1,100,eeea5e5be10f411b37accd92ef41dc06d0a9f73e7e189b0384791cf703bf3194
+63,0.4,0.24mm Draft @FF AD5X,2,Four on edge,inside,Pass,5.20,1,100,ebfc2e489e4b38f3c856bd7295ff81876ce0fa6bde9b43f615ea53baa24cd179
+64,0.4,0.24mm Draft @FF AD5X,3,One flat,standard,Pass,4.29,34,17,3bbd81db68170d4e8c742d7970e84522d87fdb1ac03a00cbe29359dd512e897f
+65,0.4,0.24mm Draft @FF AD5X,3,One flat,off,Pass,2.26,34,17,24de836adf4815cc41ebfde143e1515ba87c51c347c9fcd22a0e773b50632276
+66,0.4,0.24mm Draft @FF AD5X,3,One flat,inside,Pass,2.26,34,17,0b5314709766ed011d6b7ff002d4c9d32ff5aa7be07ac676e01380f325fe7a2a
+67,0.4,0.24mm Draft @FF AD5X,3,Four flat,standard,Pass,10.89,34,17,caa81cdfff9ff59d935ee6e0f66da6dc9a79b0ed62059f048a3948a892de38e9
+68,0.4,0.24mm Draft @FF AD5X,3,Four flat,off,Pass,8.86,34,17,d2768a02de560e3af3c87aeae901ad898f573a4d68ffef8ffbc1f9af78088356
+69,0.4,0.24mm Draft @FF AD5X,3,Four flat,inside,Pass,8.86,34,17,6d705a14c5fedfc07aa6fcb14b44a825d73712c018942aa1e47455aec91337c6
+70,0.4,0.24mm Draft @FF AD5X,3,Four on edge,standard,Pass,9.84,2,150,e201e1ff1de8d458190210638f2fbabb319571445ad02985c699413d21bc0a2d
+71,0.4,0.24mm Draft @FF AD5X,3,Four on edge,off,Pass,7.64,2,150,c5e55a8b19fb2793360a6fc160a7b1a35cb59a7b955e6228195932ad93809abd
+72,0.4,0.24mm Draft @FF AD5X,3,Four on edge,inside,Pass,7.64,2,150,7d65b8f8db4b5a650043a2c0823c420ef573d8f307f72ca091863b7e2e996fdd
+73,0.4,0.24mm Draft @FF AD5X,4,One flat,standard,Pass,6.01,51,17,418d90bfec024973f665614f3bd87ce18fe7d92983e6e63896f3e68465913ab4
+74,0.4,0.24mm Draft @FF AD5X,4,One flat,off,Pass,2.97,51,17,a060495de28924f65f907f7821de9e4e6e2ac3beefc0111bf70e88f80094403b
+75,0.4,0.24mm Draft @FF AD5X,4,One flat,inside,Pass,2.97,51,17,7316546943edad1f640842dd6e41c3cab1a519ba76f37ef99deac417a83562ae
+76,0.4,0.24mm Draft @FF AD5X,4,Four flat,standard,Pass,14.79,51,17,36fd9e2a0db64cbcc935a29523b6744abcf202f732509c24f230625050cb61e6
+77,0.4,0.24mm Draft @FF AD5X,4,Four flat,off,Pass,11.75,51,17,d72a4d8b7a5b19078a57eb9ce49abd930888304b3513cb71bacfa4a7c73a9687
+78,0.4,0.24mm Draft @FF AD5X,4,Four flat,inside,Pass,11.75,51,17,66aa30db022461aa7ac6673d2cda740dbbbaf27130f4fcd7f6cf2b37e71a0cf8
+79,0.4,0.24mm Draft @FF AD5X,4,Four on edge,standard,Pass,13.32,3,200,bef011175e3d924626b32b4773104f3d4e371a76f798757db9e64ffa6e38c117
+80,0.4,0.24mm Draft @FF AD5X,4,Four on edge,off,Pass,10.09,3,200,17e639628005c6dc808d2fc533350c2228ce1e31ffb541bfd54c937e7874226a
+81,0.4,0.24mm Draft @FF AD5X,4,Four on edge,inside,Pass,10.09,3,200,ce945ebccf8dec7edff79eed20c3277c058aeff0472c8b3b702a6d3fb6f4fa20
+82,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,2,One flat,standard,Pass,3.17,33,33,73378ecfbd01b8c335eb46756cae14ee7640a9c2902d36958e391ddbb3805e66
+83,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,2,One flat,off,Pass,1.25,33,33,db20ea4be18f8ff8fe6fafe2c3a383c783d7a9a90e7ac7ba3bfdac434fe727d1
+84,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,2,One flat,inside,Pass,1.25,33,33,a893e9968cf5fbd3018000fcf72af9768596c17371a7a230cda68d9392b131f1
+85,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,2,Four flat,standard,Pass,6.84,33,33,bba05364f4fc42ebb8c363c8ebf31fed9ff857444e68c6556ac4bd2b71c7fa45
+86,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,2,Four flat,off,Pass,4.92,33,33,a38bb2697e58afd53a2c7d7b93bdf848759a2b776721e4aa3544547e4fb05501
+87,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,2,Four flat,inside,Pass,4.92,33,33,bc3e33c7d710af2c94a2b3c97f1e13581f5057fdf7aa616c8a09531bdba59c92
+88,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,2,Four on edge,standard,Pass,6.25,1,200,ae2feb99e8cc1e792c4894994734858b08e70540ecc6d5a4b9c5848ffac6e518
+89,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,2,Four on edge,off,Pass,5.11,1,200,246fb1e96afbd19cfaad6fcfd08b782b68862379dd3114d74f05de91a558d0e7
+90,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,2,Four on edge,inside,Pass,5.11,1,200,fa628826736266c7eafc7bb36962317fad8050b9ea7bc9dea53b213ac447dd07
+91,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,3,One flat,standard,Pass,5.71,66,33,ca0b58ddbfdb6ab2237b420a84883e7d141262e55068bab7f47f28f869008d8a
+92,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,3,One flat,off,Pass,1.87,66,33,77bbe2cc4c85c9073a9b50aadad8c203a0ef58fa5eab75fc85087699015dbe02
+93,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,3,One flat,inside,Pass,1.87,66,33,77ccc03e970a0d8c366fa2f37b3000349d92828160837c6d1f286b7c90be375c
+94,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,3,Four flat,standard,Pass,11.22,66,33,b61cc843b228030d9bd530abcc51bbbac669697b2718db6c9dd3982a8dff69e7
+95,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,3,Four flat,off,Pass,7.37,66,33,5487410c8929db9be58830a6e4089bcde7b9a98a8d581bf1f135082761ab1986
+96,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,3,Four flat,inside,Pass,7.37,66,33,8ec2f6c24ab5d342f51e7ef281548d861051470a05e74a78590c209449e70f51
+97,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,3,Four on edge,standard,Pass,9.70,2,300,62fd20a49faefff137449dd48f493c9a01ec535a95e6a5a40b7451a8d7e5485c
+98,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,3,Four on edge,off,Pass,7.54,2,300,9ada63be552d2a70bf9bd9acbffd9a87f1c4841977cad15dc397748589351f03
+99,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,3,Four on edge,inside,Pass,7.54,2,300,a85751d0acba8cacea26fde82626c01f50d480bec762ee7727f6944f0511d432
+100,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,4,One flat,standard,Pass,8.25,99,33,2a38a1668aeaa2f65b3b660ef538dd432d85d66a07e087ac4b90af20491efe04
+101,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,4,One flat,off,Pass,2.48,99,33,6d6de1758c56ca285e4acb5f5a46493be8c723ce38067fb44b8d5f0e753de2a8
+102,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,4,One flat,inside,Pass,2.48,99,33,fe34ddf60b1f56d9054b7bbb39c8a53865ddc0523cf9dddba91c27b6cae16bf2
+103,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,4,Four flat,standard,Pass,15.58,99,33,faccac89c90fd3ce49993c6c82ce2258f4016b792679eb1a1529750bf368c965
+104,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,4,Four flat,off,Pass,9.82,99,33,ed02d0c05d352772b42ab94511fe8bc6956fade8544fa0f8f5b8ad83a9969c71
+105,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,4,Four flat,inside,Pass,9.82,99,33,90961b2886831d3eec2379d8bcababdee492a8335be08842bddbcc5e3d5dcd98
+106,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,4,Four on edge,standard,Pass,13.14,3,400,045d2016dbb7728d27b43799072a0a81e5027f86b5d93adad8fe5d78ffddc2d3
+107,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,4,Four on edge,off,Pass,9.97,3,400,344e97e7757bfef1401220922f352bed59309b6aee7b7a7f5ee856c9d5c9055a
+108,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,4,Four on edge,inside,Pass,9.97,3,400,ea6a2ab0c9c7ac441f1c10c50a8e5d9182ab89d05d8a8915fd4be20dce6214e5
+109,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,2,One flat,standard,Pass,3.49,39,39,65edd89bb1130334fcb9b97d871cbf7968c2a7a45ac2a0033487162e8188026b
+110,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,2,One flat,off,Pass,1.23,39,39,a013a87d5aae1c52b4a9554c3856824f17fc9c5da4976e7790f7a518cb46b31d
+111,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,2,One flat,inside,Pass,1.23,39,39,c5d97aa8357568cc3831081898146cd0bdf93726b2a235e3252ee5428dc4aa83
+112,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,2,Four flat,standard,Pass,7.06,39,39,68ba8fcc446e0fc7085c842ac31d46948fb0576f9d2f4be7c64508c516767947
+113,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,2,Four flat,off,Pass,4.80,39,39,fbd6a5f85568608cbe8957ccde0f13775118b8562f574ba43af72c8e09d4825c
+114,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,2,Four flat,inside,Pass,4.80,39,39,e14227717403f218e2d82b1ab8149bb7ad6a441ec6068f505f2201ddd43e2d93
+115,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,2,Four on edge,standard,Pass,6.43,1,239,442a75ef5dd336db8aa8acb54b1fbf6368d1e2da650d77fbc8c69c780de90019
+116,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,2,Four on edge,off,Pass,5.17,1,239,5092cde9c3f24533510b9b685f781f20299c43fb2ac00c11cd7c3872cf715e8c
+117,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,2,Four on edge,inside,Pass,5.17,1,239,5abb047c23fd967608bc61d8c112dd1488d28274378254d22852060fdf2d9dbf
+118,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,3,One flat,standard,Pass,6.37,78,39,3c0975d59c9a91758cbf170a93d8729752ac64a6c4831f5f28bf58ee93b3170e
+119,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,3,One flat,off,Pass,1.82,78,39,efff508da9355337a27d4b4fcdd6143c31d4284413587036719c720235c106d9
+120,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,3,One flat,inside,Pass,1.82,78,39,7554198a1fb834d42fa616ffd0403511c63acf80a95c671737a0f33efab3286f
+121,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,3,Four flat,standard,Pass,11.75,78,39,1847d3ddf0b5399533fcb88d7f0c6507aee8bae6be9d825238c078608e772c4e
+122,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,3,Four flat,off,Pass,7.20,78,39,dc6e28347d8a8511ec4faefec4ae6556c2587aae2d89c7e19b6c6f0f038af1b4
+123,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,3,Four flat,inside,Pass,7.20,78,39,b6633906698a2576acde974ad88d2fe92c501dd58825e8f30d05df6f09d75b99
+124,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,3,Four on edge,standard,Pass,10.02,2,359,10e205cb7d3d7fbc599c8dc7cde1c0eaa5de23be4238a35f6b1c351c3d4928e8
+125,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,3,Four on edge,off,Pass,7.65,2,359,2445df4428336749d8bf444286eb98bf5f1f20b3593b39d1914b982ce85815ea
+126,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,3,Four on edge,inside,Pass,7.65,2,359,9dc0a6984f6d263c797750d662981d1f5ba03074ae687621569f883176dfde9b
+127,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,4,One flat,standard,Pass,9.27,117,39,b758a46de80509f16bbaf73848581b4481eb8f7005f9d395996e33aa66302e32
+128,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,4,One flat,off,Pass,2.42,117,39,3480c43e1db8f13eb07836b718b5d15bce2aea95090725d0c1bfb7d02b1c6e98
+129,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,4,One flat,inside,Pass,2.42,117,39,5b5b43e6cbf7d63ba392784bc26f440be6ff4a22e12779509994cd89c18c1075
+130,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,4,Four flat,standard,Pass,16.43,117,39,5f683a4714d04daf48de6ba0fbf22f7e0439e5f34503a5ae38b847381d36cbed
+131,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,4,Four flat,off,Pass,9.59,117,39,63930a9b771a816bbe2f495b88550aaf21736d17f11db0bc509aca8e2dc03a33
+132,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,4,Four flat,inside,Pass,9.59,117,39,e97d922e738d9ce4470c6a312bf5670fe8247fe31b1d9ae1502a2b75998d18a6
+133,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,4,Four on edge,standard,Pass,13.61,3,479,99422b9f92cd459356f3c1d2e340653a7f9979dd91a0037a36a931d75a0ab093
+134,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,4,Four on edge,off,Pass,10.13,3,479,dc7c9fb7048f3ddf34fba2bbc5b7edee4511e9e79db54c36ff1ab8e797deb338
+135,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,4,Four on edge,inside,Pass,10.13,3,479,4973053790764ac044e4247ae98a9816ebd78a8a41ade8481caa45ffd0c997c5
+136,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,2,One flat,standard,Pass,2.92,28,28,7c74b08f0d10d58693fdc17b77b24bf168b80ced1c456f319e3b72782f7f5917
+137,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,2,One flat,off,Pass,1.30,28,28,f767bf384c000c6a780976cd657927b43fbeaa00e07fcb1a67e102b39f036d59
+138,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,2,One flat,inside,Pass,1.30,28,28,ef7b401d9fee05121b32e80bd4849b295916ea1d0ad61415f6c62e65f28c02a6
+139,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,2,Four flat,standard,Pass,6.72,28,28,656f2d3fd495880da5df80ef57e0cd73974ced5ac21db843d16f6e131771ca77
+140,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,2,Four flat,off,Pass,5.10,28,28,52f3a601815f787a487e641fc15db844a6e850f147697958c420542094e75208
+141,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,2,Four flat,inside,Pass,5.10,28,28,bd49cee7cd0cf5de18709650c7805d1500cb554903ed00aef59c61df76e1b777
+142,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,2,Four on edge,standard,Pass,6.09,1,171,7c2162e8ef3b123d81f84d871b33f838c94d35152d0093c71cd6ec9e9e07078e
+143,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,2,Four on edge,off,Pass,5.04,1,171,fb4b44f10f176c2573fa1a093e72deed53da3d8f32099fe24f307a7cb7cc3113
+144,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,2,Four on edge,inside,Pass,5.04,1,171,afd72ae86d50fc5169d7b9f8c67fdf1fc4ab4c19a66df317f529d1c5cba0a635
+145,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,3,One flat,standard,Pass,5.17,56,28,15f77fd07c0f82648d8c508b3950d4f0c0e4eda1afab82b5e98b6175a8ec9c94
+146,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,3,One flat,off,Pass,1.93,56,28,e3d7daabd263c88a22d42c65b559ac2044eb26d707b2717f20246c3d4c04fc73
+147,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,3,One flat,inside,Pass,1.93,56,28,4d2c269fa4a937f2c0a2d29a1b939fe451754ca4c8d73770bbbe068383c4a114
+148,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,3,Four flat,standard,Pass,10.87,56,28,ae8a3aeec8ae6196e204858bdc16e7e391fd4c4993e8e6c6c857e67c9313a6cc
+149,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,3,Four flat,off,Pass,7.64,56,28,2750fa9745baefd4c39203c848afe6cbb92f163122da39e1d8740b39a020f105
+150,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,3,Four flat,inside,Pass,7.64,56,28,875460d3e9c6c2ad87e372d30cffcf63c9de9ab07439affb4de7abcf0d294645
+151,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,3,Four on edge,standard,Pass,9.42,2,257,b37bba130f5d5a0d42f12b7899b6d6e2d237a92d9df72d42a5d1540ba97999ff
+152,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,3,Four on edge,off,Pass,7.44,2,257,f6b7d95a2992a371cdf3598644d9fa126c4edae4341dc8b5035697f292249531
+153,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,3,Four on edge,inside,Pass,7.44,2,257,9d4fe077aa52cd7373fbe5d1623ef61adc18bf0cf769ff451ad68c07ca1ef544
+154,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,4,One flat,standard,Pass,7.50,84,28,6567de1f3cb5d4660d819fa69945fc1ac23b34c673e4965320d1bab5cf06c2bf
+155,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,4,One flat,off,Pass,2.57,84,28,78e52bc27fb5112586262da4692f768348041d463652022687b61dfded790718
+156,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,4,One flat,inside,Pass,2.57,84,28,dd11f5fd30b113e14e7389cf13a6d8da7cb82cadba7fb44aec14389439b6c0e2
+157,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,4,Four flat,standard,Pass,15.12,84,28,9580f25692b001cc5cdd0d9332b3c8f8789f9044d27aed4df9b359b926c5704c
+158,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,4,Four flat,off,Pass,10.18,84,28,99b408cc3c517d5af74b988a1b053a8330f75dbf5cbf0e1b967b3a45bf35953a
+159,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,4,Four flat,inside,Pass,10.18,84,28,34edfe53783fb267f1ff3a82906d482724c5f868c8306f0835d785ae6038dae1
+160,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,4,Four on edge,standard,Pass,12.75,3,343,8144c569998eb0008e4fa8a373f708335095706761baa660034fda900c0056fc
+161,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,4,Four on edge,off,Pass,9.84,3,343,931bda0513575957e73ac0347a1964a246490a65014ca9d56f21d0fafb5382ff
+162,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,4,Four on edge,inside,Pass,9.84,3,343,308b72da7b5671682cfacd8bac4fe0f95b1df82d08a433fa3d39324f31360bb0
+163,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,2,One flat,standard,Pass,2.36,13,13,497ceab4123174e43a8590aadc9d1bb677fa6054ab193ea768cb73c6dd7b5e8b
+164,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,2,One flat,off,Pass,1.72,13,13,2db9ea2b185d29f8ef716b412191853e991d656973d478d84f73d292a8438a0d
+165,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,2,One flat,inside,Pass,1.72,13,13,df32d62d0823a5d4f20601bf9fa2b2c9d3467e8ceec3e7be9971d7c2dba57615
+166,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,2,Four flat,standard,Pass,7.33,13,13,bb1723bb78e50f2b86d6ede409b9934ce6da06a1662599884b3e132deb0f9076
+167,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,2,Four flat,off,Pass,6.69,13,13,6ff541241cbb24fc448078efc44174afcc620416673d54daad95ed4539458c1d
+168,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,2,Four flat,inside,Pass,6.69,13,13,ac9f3fab56dbfb34e6a57a2f6ccfc8d3f3cf77719084146118f0e9a70d6d1458
+169,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,2,Four on edge,standard,Pass,7.84,1,80,79161987d16219df9a98f6c5758d6a9b00b56b7866358a5b3e7acc60f3c43eec
+170,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,2,Four on edge,off,Pass,6.62,1,80,80b5a739a32630e3dc844be59e95a0c618ece9ef0854c917954a9ecbdc253aef
+171,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,2,Four on edge,inside,Pass,6.62,1,80,08bed93de53bbb88515aa08c8b616f96cd492317bdcfc1feb835586f97b9c269
+172,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,3,One flat,standard,Pass,4.03,26,13,12e6c428c934da35a0fe32555e5b538ac2c396dab06c7e31841640a0cff28c0e
+173,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,3,One flat,off,Pass,2.54,26,13,155fd3ad9378e4a7017d1ea7f76638db710760fb4ab8b3b63d72215b343bd5ef
+174,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,3,One flat,inside,Pass,2.54,26,13,68a3874d364496920ca59456de081faba53293e6b3a0f9c08bd437122f7b1da2
+175,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,3,Four flat,standard,Pass,11.51,26,13,6875e2184300ecd1f5c5d94f438f1a63919482ce11d1a8396163ebb9b0021d67
+176,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,3,Four flat,off,Pass,10.01,26,13,5e47703d0acfa65e90f3553d5fe8da6fe01078ca565b713b59292261a35dba38
+177,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,3,Four flat,inside,Pass,10.01,26,13,3856b403bb7af4bb8fc20e1bff0fb0536e5af92d48eb7191c18d97adc2e3c384
+178,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,3,Four on edge,standard,Pass,12.16,2,120,674a550dde646e4b9fbe7113c585fd837982e1d4b911268272d4603b820e1167
+179,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,3,Four on edge,off,Pass,9.82,2,120,ee57345b7dc4ca0b5f462e16d7ff9b83fca89b102b25d3703bc2f1440c255ed5
+180,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,3,Four on edge,inside,Pass,9.82,2,120,82880cf9c7b7086c573e558fdf21ed1803efffebf4c996904f284ed8f046934b
+181,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,4,One flat,standard,Pass,5.66,39,13,6119e1102f9521322fd11882e7fdbff4a5b9391b6c3231f523212f6943d1a021
+182,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,4,One flat,off,Pass,3.37,39,13,aeee872253cb3c353274d829f84d1d384ffbfc9fe43de33fe95bd6f2db9d1569
+183,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,4,One flat,inside,Pass,3.37,39,13,13679463167d2382b5930bb6c11696b1de69f004504e6082964d4c5fa2ec11e4
+184,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,4,Four flat,standard,Pass,15.61,39,13,6840bdd19e68f322d4dfdb92095b9abb1b5ebb71e3902dfece00695f1d5d78b6
+185,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,4,Four flat,off,Pass,13.33,39,13,b361646288745b21e7d0ef3875ff3888f946b59e9b3c59b584815100490e77c3
+186,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,4,Four flat,inside,Pass,13.33,39,13,b0b44f980526ca42eae431a67d6c6ca480b294deff1b609e21060ae2ca767dc3
+187,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,4,Four on edge,standard,Pass,16.48,3,160,223fa37a55279f9c877802f6eba6baaafdc421b180918e36714d86caf909e7ee
+188,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,4,Four on edge,off,Pass,13.03,3,160,0db6453b590faad064e4ce8be9be4b7961422b25b8eae7793ae660dea0cfb495
+189,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,4,Four on edge,inside,Pass,13.03,3,160,237b833b8b006dccfceed53f8df517584cb9a6b5a12b517aa2c549819b4d136d
+190,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,2,One flat,standard,Pass,2.93,22,22,0e306ae36259c9e7dc257637de27ab1119f321a08c9310d3e53a7427ee90a50a
+191,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,2,One flat,off,Pass,1.61,22,22,5fd27fde8b634191d1e11747f584da8d144906142aa510a22e71d61ba0398c36
+192,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,2,One flat,inside,Pass,1.61,22,22,353558b101a79b13e5245b054df169fc74b66d1e0f3e1e98a7af0a575b8aa5f5
+193,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,2,Four flat,standard,Pass,7.65,22,22,9524c5a4bbaeeddbfbf521b48155c6326b2426d4b20153d69bb3d8f245ca6414
+194,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,2,Four flat,off,Pass,6.34,22,22,797854429295dc39bbe6255490fd921ec58da1d3043715f0f2451702f9a98031
+195,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,2,Four flat,inside,Pass,6.34,22,22,473eda1a47c1c9c4a72a73289f744b6324da187204d368699c283d31048f28a2
+196,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,2,Four on edge,standard,Pass,8.84,1,133,d5aed5f96c64add1dceb183bb32317d7a0d64403f1e692c79a98364a1df67300
+197,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,2,Four on edge,off,Pass,6.98,1,133,5947f55119c52182a37129e8f2e0d48a180864f7790cf8fd01a7388880964720
+198,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,2,Four on edge,inside,Pass,6.98,1,133,b1ce0962030b32920f00fe5fa4b6871e16694efbf34391af221d3fc7027449de
+199,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,3,One flat,standard,Pass,5.23,44,22,fd07563032839db3dcbb2e448c0342f6c7de4d3b6084557a0420d5be3b27c8da
+200,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,3,One flat,off,Pass,2.40,44,22,6785c24b1dc20b34f84491bab6dafd60542447f4fb3cafa4b4e2f457e95cc9d6
+201,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,3,One flat,inside,Pass,2.40,44,22,6f741d5f92e91f8924026c3f764dba8ac56a44785790a12703e4b8756d4dab27
+202,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,3,Four flat,standard,Pass,12.31,44,22,4eb5fc36af6421efa6bbd8de2b45b19fab3639c86d99dc120856661a39e646a1
+203,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,3,Four flat,off,Pass,9.48,44,22,fe0dd8ec532624946caf5d3de560d1bfc8f1552464169118717fc82f01ae6400
+204,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,3,Four flat,inside,Pass,9.48,44,22,f527535171c81ceefc35dd3083036280037c9141f9437f3955504c92df770a0c
+205,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,3,Four on edge,standard,Pass,13.86,2,199,a383d2880a7e25506c33da90973348f803adffaee303a92c743fd145b248b57d
+206,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,3,Four on edge,off,Pass,10.36,2,199,036f27fc774cdc2c6819f574d0ba6f88de1e758106584c02d1610ebd9a07a253
+207,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,3,Four on edge,inside,Pass,10.36,2,199,417d38639e7c1f275abdc1e592419b38df3de7fa38cd7cefef38d84d9dbf369f
+208,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,4,One flat,standard,Pass,7.44,66,22,39c18267b5a10532ada93b54f1d826dde207bbcaf298f597017dedef1ab0f8e6
+209,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,4,One flat,off,Pass,3.17,66,22,51d35ed93506153826c99c59dad936b5b21c7cf25375bfe8634c4126078affc3
+210,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,4,One flat,inside,Pass,3.17,66,22,df87b8bb5a3361391adf4b660deea17deadb20ddf3e35d7b057b409a7e03443c
+211,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,4,Four flat,standard,Pass,16.89,66,22,37e45e934cc02ceb7ef08b8ff8a923561a6ffec87c50b16f1438eebdb4fc45bc
+212,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,4,Four flat,off,Pass,12.63,66,22,d3309afe964a0c0aeec316924cc120bfdf0782e570dfd2a86411b8cb52c4fd05
+213,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,4,Four flat,inside,Pass,12.63,66,22,b35030bfcb236fdb254b715c99dbf92363040dea2154beffeb6059465709078f
+214,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,4,Four on edge,standard,Pass,18.91,3,266,5b3db858c674e4eba94f7b3f95d5552834900d565218b31333dbcbde9c984f14
+215,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,4,Four on edge,off,Pass,13.79,3,266,b5504d76a60b495f1d402d231c273d3088804f8fe3b75639a584add68b6a9a4d
+216,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,4,Four on edge,inside,Pass,13.79,3,266,604a316c71370ee6adfbbc789d1ae58df5a9cf8c9751d39a0f3c6e8991af3424
+217,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,2,One flat,standard,Pass,2.41,9,9,be609ecb43eb91d6c6a04b05994ab7819aa16fe5af9b57b1c41fe194bf819427
+218,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,2,One flat,off,Pass,1.92,9,9,10fc5e5686a1cf15b2bcf1b1e8b85f1a9803656023aa69cd34bb76ab79392916
+219,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,2,One flat,inside,Pass,1.92,9,9,fe5a4a33e8e401cb3e70c097af5a034e0a1c4c0005dbc92165427e25dec0ff3c
+220,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,2,Four flat,standard,Pass,8.02,9,9,628ba3624008ad9fe98c31576105924592dab3fd39ba3236651c7114b12cd31a
+221,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,2,Four flat,off,Pass,7.53,9,9,0adaa81053c933f19f435378c6db11d5689b033227903904263189d1ec7823ed
+222,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,2,Four flat,inside,Pass,7.53,9,9,dfabb5418449c743d52478eed962536182a0809612d4b573f771d298fe50734d
+223,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,2,Four on edge,standard,Pass,7.26,1,57,f65992bbe6839407e7a02c46740dbcfa250d69b45e5141a8d190a450e7824a46
+224,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,2,Four on edge,off,Pass,6.26,1,57,efa8e052040b0c6e1b7c4e1ecaef373e5d31ca448a903e5544e463842d0a9d8f
+225,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,2,Four on edge,inside,Pass,6.26,1,57,c2b38db011b72c19166cdab7240bb1eb930188483ffafcdec80cf254b809894a
+226,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,3,One flat,standard,Pass,4.06,18,9,8dcfd18ce94340f2a5c039c05240964062fa874b66b72d0b0a5a1d87973d6a74
+227,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,3,One flat,off,Pass,2.86,18,9,13da8bd213f9fc95bfb542071d4ba7cd5ddfa916f7a61d534abd27a0cbe1e503
+228,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,3,One flat,inside,Pass,2.86,18,9,b8dbc1998629357848c317b9af8d9d8c8953e30d79199cfb444f8d750fa94062
+229,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,3,Four flat,standard,Pass,12.48,18,9,853433633762f377da0e6e33192dfa16b5b4af3018bab38c8824e1f795f33560
+230,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,3,Four flat,off,Pass,11.28,18,9,79519823f7447a17ba6bf15bd6b004672f519fea2f7f8ed304bba66da6614a17
+231,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,3,Four flat,inside,Pass,11.28,18,9,c403566fafd0b72f679b1868c5ff6df64052efdc77b6fbbb6cc579cc8f1a823b
+232,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,3,Four on edge,standard,Pass,11.06,2,86,f120322b1f067e5a39cf7ef4e8da2ffcb31385fa4f042231dae59324443d24f0
+233,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,3,Four on edge,off,Pass,9.29,2,86,7e44aa92a3b4c4e699bbd0c1de31a9ff1048085c23ab726aa21d729bc94ecab7
+234,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,3,Four on edge,inside,Pass,9.29,2,86,eab6f7ae253f1638db7750f56d9421c5a5e385614af6b2b858cdb917c99010e9
+235,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,4,One flat,standard,Pass,5.63,27,9,6288179a99ae9571ea18cab372a34cf4a50bdd521747c4411d983a0e04ee21c9
+236,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,4,One flat,off,Pass,3.80,27,9,76190ff575d54a834c2319caf00361e3246a05e0c52bfa5b1dd4802ca1051efe
+237,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,4,One flat,inside,Pass,3.80,27,9,1d17ebb7bce4d0c4ee82ea231cd4259cde9a87f684608f0766580ded069b17bb
+238,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,4,Four flat,standard,Pass,16.86,27,9,559b9f5c717bb2b57ff71d9fbde5d32c00b95187c84fcde8551f5fe0faf7443c
+239,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,4,Four flat,off,Pass,15.02,27,9,f667f2c8eb2f320c9be4a931247e44fe942ac8d1364f50a685a16318d1b4e783
+240,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,4,Four flat,inside,Pass,15.02,27,9,3d44df5ea8fa3c34c917ead1cf962073fe02b982d3fc9a87229b2ec570c0bf89
+241,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,4,Four on edge,standard,Pass,14.91,3,114,0e0831b810c8dfdac21f17da7fd7e7c0333efcfa0a95ed508a388868f2d067cc
+242,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,4,Four on edge,off,Pass,12.21,3,114,91bd570729ecb650600d2175a1d5584a2568338b25e7b7ddcb2815a43b8c5708
+243,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,4,Four on edge,inside,Pass,12.21,3,114,f7b815c082996d0f4809468cc91c2fab3a70bd6862151589e37f159d0b9c8524
+244,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,2,One flat,standard,Pass,3.01,10,10,4aabdc9590eabb29a1699d81263a6046fb694b3c2ac8c775389e7d36712d89f3
+245,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,2,One flat,off,Pass,1.83,10,10,75511a14d7d90458473f5febfa8de977f3b88de735e53901f024266acab22a3f
+246,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,2,One flat,inside,Pass,1.83,10,10,0e5352aa2db4a9157456ec47ab854522eeca6f65aad6033b836cc2325e6fe526
+247,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,2,Four flat,standard,Pass,8.32,10,10,0f9dc665901fd71f050a539bafb7c7f1d73ffacb078d7bc9e046fbf45c5f94d3
+248,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,2,Four flat,off,Pass,7.14,10,10,bcfa115e3e96199b2a1743fb1a1c29f6ef23a2bae535eaee53539071417f89ad
+249,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,2,Four flat,inside,Pass,7.14,10,10,16739e9da9dc56f92c3f62747000f461e0bc074fa64d9de8f11413a681aed445
+250,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,2,Four on edge,standard,Pass,10.08,1,60,cb2c5757f9c32213a027e70325f2ea48a3c62a8c2769a768cd4dcc68827bc103
+251,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,2,Four on edge,off,Pass,7.83,1,60,8993f2d5bf6ff22a7b841c9685a6f82af1c17c076a5e3d05e8bde43f5ade33f2
+252,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,2,Four on edge,inside,Pass,7.83,1,60,cd0e186983bafb6530692d34b5833ff57d7b885fc05cb8d4e48b7091f1550ad3
+253,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,3,One flat,standard,Pass,5.29,20,10,da2be831b2e5ba30aa5ca14b54501134d186a8e7ebf48366a321fe2c71a62655
+254,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,3,One flat,off,Pass,2.71,20,10,a577674be194003e5243bd47fdef4e880e10c5f201d4da6886b2e9446a42b792
+255,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,3,One flat,inside,Pass,2.71,20,10,36b9332bf1a537b03e658c823300a1d204bb125a56e749490b2ad17db42a8d08
+256,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,3,Four flat,standard,Pass,13.27,20,10,340b4912a60aa350043f881460f59ae4a28d88213048767c899c9d59cea42b80
+257,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,3,Four flat,off,Pass,10.69,20,10,430df59b016fed5afd77042a074260c51d64b7dce646cb7c58e00668545ed2e5
+258,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,3,Four flat,inside,Pass,10.69,20,10,5c4b61262b77c26446c6f5af90b45c01059d8d47ee64d8d40633403f61ebbe99
+259,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,3,Four on edge,standard,Pass,16.05,2,90,f7d9dd3133cc81962473a7d1b3ecbd25522f56f73f2fbc0218200a343d48aff7
+260,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,3,Four on edge,off,Pass,11.72,2,90,e6a2328e32faf1f5bae0330ee6d4dfb4c799c0998d567d74abc933117f88b9dc
+261,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,3,Four on edge,inside,Pass,11.72,2,90,3ae99cc904fa1c80288fd3955851d4206bac2b30be3df4a9f1fefb2e3490f939
+262,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,4,One flat,standard,Pass,7.68,30,10,5a332ec5dc6111d350f45fa4982f5b680d79a82bb97ef920097978ab8141f38b
+263,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,4,One flat,off,Pass,3.60,30,10,a42fd649ad37661b09960cb7d1f16806e63bfaad7d6867c12453885cd5d1bca3
+264,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,4,One flat,inside,Pass,3.60,30,10,cd647e189e8053e9b0b3f49929e08ef636f175503244a50f5b51caa8da9db58a
+265,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,4,Four flat,standard,Pass,18.33,30,10,20dc6faba5fad802c455cf4a04864233abc5ae489ddc4acdc543561dccd20479
+266,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,4,Four flat,off,Pass,14.25,30,10,63a5476641247cd98f593561d36f46fa217e187cf15c0eb080f5cc9e69679662
+267,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,4,Four flat,inside,Pass,14.25,30,10,df1dff6c4d16255abf21073266bf7a1e5422265622ebb84dd12d9cef55829f8f
+268,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,4,Four on edge,standard,Pass,22.02,3,120,1b009d7c43584c7c3ee9b03bc7dc6528b0a9ec267b931abc437e2ea2708f7411
+269,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,4,Four on edge,off,Pass,15.62,3,120,c76432eb6256ac6cfe6ba21c969c25f8220e8ac16e24f68a2d28f466bccd6487
+270,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,4,Four on edge,inside,Pass,15.62,3,120,c769ead0895233fb02565d061dc48f4c6c52a3cbcf003171301820acd0364e2c
+271,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,2,One flat,standard,Pass,4.00,16,16,3b3da4668dd39bb01c157e34203bb22cbb068592dc84614a0e07280014a549f3
+272,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,2,One flat,off,Pass,1.63,16,16,48ca52024f5f0b42a6bec01cb9864528a4c96a33e803144173073ff6eaaca05b
+273,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,2,One flat,inside,Pass,1.63,16,16,8b76b53c6965a7a7af16f69175df23cad4f352635677241fe447e36170c87da6
+274,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,2,Four flat,standard,Pass,8.68,16,16,0a947db5ffc5fb1c21b702eeb926a8553d8498730a7448be5eb42e81aad71805
+275,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,2,Four flat,off,Pass,6.31,16,16,d6d33b232aa05a29a2eac2b0bde9785f762aa8ae8b72ae81b08223fd766267b4
+276,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,2,Four flat,inside,Pass,6.31,16,16,192479b0392ebc808ad8f99ec4c659c8ab20b764ab0af404694de43889361797
+277,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,2,Four on edge,standard,Pass,11.74,1,99,5dee71305d117c6e538b96486ad089cd06a343cca2a5851408c885b1d397cc2a
+278,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,2,Four on edge,off,Pass,8.08,1,99,5ace89c46469d5355d3a60f9f13ca8720137533d8b585f6f76c13c50c7936095
+279,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,2,Four on edge,inside,Pass,8.08,1,99,2fc1a6a559df194a32205f7a3869834c921b86b6f46a78a7c080b110167574b3
+280,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,3,One flat,standard,Pass,7.14,32,16,2e45dfc461a26ec5c68f204e6ce01412023771ab34bd4d34057495328aa75b02
+281,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,3,One flat,off,Pass,2.39,32,16,b3964f93a4102c7af7fa36515fcc65471e5a1e34e68c2d3579cde59be869e0e0
+282,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,3,One flat,inside,Pass,2.39,32,16,d456539c8bbf83e0fb85237172b556b3f9e655c2b2c94e1ab1e702dc5175cc82
+283,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,3,Four flat,standard,Pass,14.25,32,16,21140d36ab1fb206e35bb10eaf4774797c77af503b6f7bc7e3876521663e47e4
+284,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,3,Four flat,off,Pass,9.49,32,16,05f16cf759f6b2a0d318453305dc3a9df4dcd17cb39d64cf626c8582da5312fb
+285,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,3,Four flat,inside,Pass,9.49,32,16,04e51228461e63f5786d1a2d684b1c23beb1d879ba5c118c25cb055b60a4d2ad
+286,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,3,Four on edge,standard,Pass,18.92,2,149,4a014fca70ab02547f2034923a79d82fff9e871e5225a77a3e18b71b0a699b70
+287,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,3,Four on edge,off,Pass,12.10,2,149,9fb2963f5e8c15039d105329d907e1bc7fe9883c7aa1693d2a392a66031a1c64
+288,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,3,Four on edge,inside,Pass,12.10,2,149,85de24e30999cbe310712db84fd5bd01fbe3efe0abd16a64c479f9da694c5c94
+289,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,4,One flat,standard,Pass,10.25,48,16,185d350f4b3e0144b072aa8163178a213ca3f0460e1fd6c0420ac935aa1efdc0
+290,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,4,One flat,off,Pass,3.21,48,16,e84ece2b839f7bb14901729e7c7365104d1ec14b9b106c0ec7165c6bcc458a7a
+291,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,4,One flat,inside,Pass,3.21,48,16,9372b877470b1a6c1f4119559b3bbb870432fcd6bfc90b63d970a0a3a40cc2be
+292,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,4,Four flat,standard,Pass,19.60,48,16,b964a8b34beeb1b12fa73592b0301b57b06cfbe6d15adaeba6a072b7800c5c7d
+293,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,4,Four flat,off,Pass,12.56,48,16,700be8d72c9a7d9a56d34e6f954b6d82bab2193582d8e40f00432aba280e0793
+294,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,4,Four flat,inside,Pass,12.56,48,16,457f55e25c38c9668a7b2bd0437f9f47cb13f6a31c6d900de017d304183f2dfa
+295,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,4,Four on edge,standard,Pass,26.10,3,199,a4a04014ec90e079137aa4857315f98c4ec7c5b5122a8bb1d694149d06a22dc5
+296,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,4,Four on edge,off,Pass,16.12,3,199,ef1dadac85bafe4e2f2000ea90c36f8e856be479ab3c13f1a801daf960cafbbd
+297,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,4,Four on edge,inside,Pass,16.12,3,199,c23af108d2ca02131e21707d464bac487b3681c43d0aa0d4a9b7eb35781118b2
+298,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,2,One flat,standard,Pass,2.84,7,7,3c2b227cd39d2518bef894f167ec6d7b0c09d6780bde83c74097d2fb6c2a053c
+299,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,2,One flat,off,Pass,1.93,7,7,02dba87fbe84696293550e909e075513e66a7abcc65b200ac8e2e48dbe04b85c
+300,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,2,One flat,inside,Pass,1.93,7,7,7da6582a2c97d611eca66b377a4c8c6ca70b845525f531f48f33f2f98f3783c9
+301,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,2,Four flat,standard,Pass,8.45,7,7,d521effca3c82514d3f854d98456b6e7a45e9bfc6d07eb671e97fb650ce4c63d
+302,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,2,Four flat,off,Pass,7.54,7,7,af0ff38ffa7ba4d4a2028a8b22f0e1635885eff31cc390c5bcd32b7f2d8e3970
+303,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,2,Four flat,inside,Pass,7.54,7,7,3d4e6484e551be55e5082fcac7d47db634da0a5d81374ff5b3b60c9508fd0745
+304,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,2,Four on edge,standard,Pass,9.54,1,43,bd8a9bdfeeedf1fd113ea07bbe0d3ccfc95c100812fabd17228ea69fc02d366d
+305,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,2,Four on edge,off,Pass,7.64,1,43,fa37453931aff3507190f92cade1436a74204be4fca02d90de0fa438b495a8a4
+306,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,2,Four on edge,inside,Pass,7.64,1,43,2bc6fac13a3446fb1c2e743bf3888e49523e95be17cefffcf970e2c6d610bb13
+307,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,3,One flat,standard,Pass,4.87,14,7,2f67c6b53e9d53486f1802ca93ef70803615759594f79c91738be468d792f461
+308,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,3,One flat,off,Pass,2.86,14,7,3e2d6b188c45c4068ced454cf050fbe204606c1c4d9b48838f860ffb08616342
+309,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,3,One flat,inside,Pass,2.86,14,7,0ebb347385a50510338879efe9a624cc17ec8b4a4dc181c206fa79be1f080a84
+310,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,3,Four flat,standard,Pass,13.31,14,7,a883d7b104b8c83f698d9988b27f8506b4d1c9a6ee335821e02b2bbe1468a653
+311,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,3,Four flat,off,Pass,11.29,14,7,7329f4e62fe4003b314893d229d5a037da08c4075efd297f742198aa7d4b9674
+312,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,3,Four flat,inside,Pass,11.29,14,7,04fbaa1118eb78a59cf60ca023566524af92615a9e28204946b26f48943e8970
+313,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,3,Four on edge,standard,Pass,14.77,2,64,727ac1fc82023d80940926da0373e84c333013f09a7109f4ee53864b5b772408
+314,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,3,Four on edge,off,Pass,11.34,2,64,e19fbb276220dd201778a4a6149dc9c05f59c72e443e84cdd33789e59f86f1e0
+315,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,3,Four on edge,inside,Pass,11.34,2,64,c13a03da9ef5a06c96782f104fbce5c34e6224f9859c4f5d08a27ada532c558e
+316,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,4,One flat,standard,Pass,6.97,21,7,ab9802f1351b594b11efb95faf2cb281a3e3b4cda0c9c59fd1150cafcf5b6e23
+317,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,4,One flat,off,Pass,3.80,21,7,9414caf07a44ae8260ac4caef39b82ac98d719efaba635299cb5fe13523693e6
+318,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,4,One flat,inside,Pass,3.80,21,7,d1517bd07b5064bcbab8d13b83675f2c87df023e0068d6d849e0da3a71e56ff6
+319,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,4,Four flat,standard,Pass,18.21,21,7,eab08dcb868ca70c32309bd6270bcf0b51dd8d7f1a7e667163ece7717c7d60db
+320,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,4,Four flat,off,Pass,15.03,21,7,7ee5eb78194a0cecefa413ed912cfaa2bcb808bc21b6a173907ed28f98a6a29c
+321,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,4,Four flat,inside,Pass,15.03,21,7,257ed1dc8809578ef4dfa4bff7f72e00fb7fdde310f951656d918b3248b92162
+322,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,4,Four on edge,standard,Pass,20.16,3,86,1fa1649cce0d01f96ea5302db356dec8ae5a710f1a22f79425598d0740c8c795
+323,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,4,Four on edge,off,Pass,15.23,3,86,c06834a64e872103a15af11f50ec25d18b291e87dd0af6e780ccfd70f3a02240
+324,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,4,Four on edge,inside,Pass,15.23,3,86,bc694bcc4f8a206877d3fd602b0f4aa5e152230089c1cb2544e069b3451e1b5d

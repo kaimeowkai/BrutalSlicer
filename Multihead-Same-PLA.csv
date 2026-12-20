@@ -1,0 +1,337 @@
+﻿Model,Nozzle mm,Process,T0,T1,T2,T3,Tower strategy,Result,Sliced grams,Tool changes
+Bambu Lab A1,0.4,0.20mm Standard @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,standard,Pass,10.81,47
+Bambu Lab A1,0.4,0.08mm Extra Fine @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,standard,Pass,22.72,116
+Bambu Lab A1,0.4,0.08mm High Quality @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,standard,Pass,22.73,116
+Bambu Lab A1,0.4,0.12mm Fine @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,standard,Pass,15.99,77
+Bambu Lab A1,0.4,0.12mm High Quality @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,standard,Pass,15.99,77
+Bambu Lab A1,0.4,0.16mm High Quality @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,standard,Pass,13.17,59
+Bambu Lab A1,0.4,0.16mm Optimal @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,standard,Pass,13.16,59
+Bambu Lab A1,0.4,0.20mm Strength @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,standard,Pass,11.28,47
+Bambu Lab A1,0.4,0.24mm Draft @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,standard,Pass,9.89,41
+Bambu Lab A1,0.4,0.28mm Extra Draft @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,standard,Pass,8.74,35
+Bambu Lab A1,0.2,0.10mm Standard @BBL A1 0.2 nozzle,Bambu PLA Basic @BBL A1 0.2 nozzle,Bambu PLA Basic @BBL A1 0.2 nozzle,Bambu PLA Basic @BBL A1 0.2 nozzle,Bambu PLA Basic @BBL A1 0.2 nozzle,standard,Pass,18.54,95
+Bambu Lab A1,0.2,0.06mm Fine @BBL A1 0.2 nozzle,Bambu PLA Basic @BBL A1 0.2 nozzle,Bambu PLA Basic @BBL A1 0.2 nozzle,Bambu PLA Basic @BBL A1 0.2 nozzle,Bambu PLA Basic @BBL A1 0.2 nozzle,standard,Pass,29.04,158
+Bambu Lab A1,0.2,0.06mm High Quality @BBL A1 0.2 nozzle,Bambu PLA Basic @BBL A1 0.2 nozzle,Bambu PLA Basic @BBL A1 0.2 nozzle,Bambu PLA Basic @BBL A1 0.2 nozzle,Bambu PLA Basic @BBL A1 0.2 nozzle,standard,Pass,29.04,158
+Bambu Lab A1,0.2,0.08mm High Quality @BBL A1 0.2 nozzle,Bambu PLA Basic @BBL A1 0.2 nozzle,Bambu PLA Basic @BBL A1 0.2 nozzle,Bambu PLA Basic @BBL A1 0.2 nozzle,Bambu PLA Basic @BBL A1 0.2 nozzle,standard,Pass,22.45,119
+Bambu Lab A1,0.2,0.08mm Optimal @BBL A1 0.2 nozzle,Bambu PLA Basic @BBL A1 0.2 nozzle,Bambu PLA Basic @BBL A1 0.2 nozzle,Bambu PLA Basic @BBL A1 0.2 nozzle,Bambu PLA Basic @BBL A1 0.2 nozzle,standard,Pass,22.45,119
+Bambu Lab A1,0.2,0.10mm High Quality @BBL A1 0.2 nozzle,Bambu PLA Basic @BBL A1 0.2 nozzle,Bambu PLA Basic @BBL A1 0.2 nozzle,Bambu PLA Basic @BBL A1 0.2 nozzle,Bambu PLA Basic @BBL A1 0.2 nozzle,standard,Pass,18.54,95
+Bambu Lab A1,0.2,0.12mm Draft @BBL A1 0.2 nozzle,Bambu PLA Basic @BBL A1 0.2 nozzle,Bambu PLA Basic @BBL A1 0.2 nozzle,Bambu PLA Basic @BBL A1 0.2 nozzle,Bambu PLA Basic @BBL A1 0.2 nozzle,standard,Pass,15.73,80
+Bambu Lab A1,0.2,0.14mm Extra Draft @BBL A1 0.2 nozzle,Bambu PLA Basic @BBL A1 0.2 nozzle,Bambu PLA Basic @BBL A1 0.2 nozzle,Bambu PLA Basic @BBL A1 0.2 nozzle,Bambu PLA Basic @BBL A1 0.2 nozzle,standard,Pass,13.82,68
+Bambu Lab A1,0.6,0.30mm Strength @BBL A1 0.6 nozzle,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,standard,Pass,9.17,32
+Bambu Lab A1,0.6,0.30mm Standard @BBL A1 0.6 nozzle,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,standard,Pass,8.86,32
+Bambu Lab A1,0.6,0.18mm Fine @BBL A1 0.6 nozzle,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,standard,Pass,11.84,50
+Bambu Lab A1,0.6,0.24mm Optimal @BBL A1 0.6 nozzle,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,standard,Pass,9.69,38
+Bambu Lab A1,0.6,0.36mm Draft @BBL A1 0.6 nozzle,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,standard,Pass,7.71,26
+Bambu Lab A1,0.6,0.42mm Extra Draft @BBL A1 0.6 nozzle,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,standard,Pass,7.30,23
+Bambu Lab A1,0.8,0.40mm Standard @BBL A1 0.8 nozzle,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,standard,Pass,7.59,23
+Bambu Lab A1,0.8,0.24mm Fine @BBL A1 0.8 nozzle,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,standard,Pass,10.33,38
+Bambu Lab A1,0.8,0.32mm Optimal @BBL A1 0.8 nozzle,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,standard,Pass,8.84,29
+Bambu Lab A1,0.8,0.48mm Draft @BBL A1 0.8 nozzle,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,standard,Pass,7.41,20
+Bambu Lab A1,0.8,0.56mm Extra Draft @BBL A1 0.8 nozzle,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,Bambu PLA Basic @BBL A1,standard,Pass,6.63,17
+Bambu Lab A1 mini,0.4,0.20mm Standard @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,standard,Pass,10.82,47
+Bambu Lab A1 mini,0.4,0.08mm Extra Fine @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,standard,Pass,22.73,116
+Bambu Lab A1 mini,0.4,0.08mm High Quality @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,standard,Pass,22.73,116
+Bambu Lab A1 mini,0.4,0.12mm Fine @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,standard,Pass,16.00,77
+Bambu Lab A1 mini,0.4,0.12mm High Quality @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,standard,Pass,16.00,77
+Bambu Lab A1 mini,0.4,0.16mm High Quality @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,standard,Pass,13.17,59
+Bambu Lab A1 mini,0.4,0.16mm Optimal @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,standard,Pass,13.17,59
+Bambu Lab A1 mini,0.4,0.20mm Strength @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,standard,Pass,11.28,47
+Bambu Lab A1 mini,0.4,0.24mm Draft @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,standard,Pass,9.90,41
+Bambu Lab A1 mini,0.4,0.28mm Extra Draft @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,standard,Pass,8.75,35
+Bambu Lab A1 mini,0.2,0.10mm Standard @BBL A1M 0.2 nozzle,Bambu PLA Basic @BBL A1M 0.2 nozzle,Bambu PLA Basic @BBL A1M 0.2 nozzle,Bambu PLA Basic @BBL A1M 0.2 nozzle,Bambu PLA Basic @BBL A1M 0.2 nozzle,standard,Pass,18.54,95
+Bambu Lab A1 mini,0.2,0.06mm Fine @BBL A1M 0.2 nozzle,Bambu PLA Basic @BBL A1M 0.2 nozzle,Bambu PLA Basic @BBL A1M 0.2 nozzle,Bambu PLA Basic @BBL A1M 0.2 nozzle,Bambu PLA Basic @BBL A1M 0.2 nozzle,standard,Pass,29.04,158
+Bambu Lab A1 mini,0.2,0.06mm High Quality @BBL A1M 0.2 nozzle,Bambu PLA Basic @BBL A1M 0.2 nozzle,Bambu PLA Basic @BBL A1M 0.2 nozzle,Bambu PLA Basic @BBL A1M 0.2 nozzle,Bambu PLA Basic @BBL A1M 0.2 nozzle,standard,Pass,29.05,158
+Bambu Lab A1 mini,0.2,0.08mm High Quality @BBL A1M 0.2 nozzle,Bambu PLA Basic @BBL A1M 0.2 nozzle,Bambu PLA Basic @BBL A1M 0.2 nozzle,Bambu PLA Basic @BBL A1M 0.2 nozzle,Bambu PLA Basic @BBL A1M 0.2 nozzle,standard,Pass,22.45,119
+Bambu Lab A1 mini,0.2,0.08mm Optimal @BBL A1M 0.2 nozzle,Bambu PLA Basic @BBL A1M 0.2 nozzle,Bambu PLA Basic @BBL A1M 0.2 nozzle,Bambu PLA Basic @BBL A1M 0.2 nozzle,Bambu PLA Basic @BBL A1M 0.2 nozzle,standard,Pass,22.45,119
+Bambu Lab A1 mini,0.2,0.10mm High Quality @BBL A1M 0.2 nozzle,Bambu PLA Basic @BBL A1M 0.2 nozzle,Bambu PLA Basic @BBL A1M 0.2 nozzle,Bambu PLA Basic @BBL A1M 0.2 nozzle,Bambu PLA Basic @BBL A1M 0.2 nozzle,standard,Pass,18.54,95
+Bambu Lab A1 mini,0.2,0.12mm Draft @BBL A1M 0.2 nozzle,Bambu PLA Basic @BBL A1M 0.2 nozzle,Bambu PLA Basic @BBL A1M 0.2 nozzle,Bambu PLA Basic @BBL A1M 0.2 nozzle,Bambu PLA Basic @BBL A1M 0.2 nozzle,standard,Pass,15.74,80
+Bambu Lab A1 mini,0.2,0.14mm Extra Draft @BBL A1M 0.2 nozzle,Bambu PLA Basic @BBL A1M 0.2 nozzle,Bambu PLA Basic @BBL A1M 0.2 nozzle,Bambu PLA Basic @BBL A1M 0.2 nozzle,Bambu PLA Basic @BBL A1M 0.2 nozzle,standard,Pass,13.82,68
+Bambu Lab A1 mini,0.6,0.30mm Standard @BBL A1M 0.6 nozzle,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,standard,Pass,8.87,32
+Bambu Lab A1 mini,0.6,0.18mm Fine @BBL A1M 0.6 nozzle,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,standard,Pass,11.85,50
+Bambu Lab A1 mini,0.6,0.24mm Optimal @BBL A1M 0.6 nozzle,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,standard,Pass,9.70,38
+Bambu Lab A1 mini,0.6,0.30mm Strength @BBL A1M 0.6 nozzle,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,standard,Pass,8.87,32
+Bambu Lab A1 mini,0.6,0.36mm Draft @BBL A1M 0.6 nozzle,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,standard,Pass,7.72,26
+Bambu Lab A1 mini,0.6,0.42mm Extra Draft @BBL A1M 0.6 nozzle,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,standard,Pass,7.31,23
+Bambu Lab A1 mini,0.8,0.40mm Standard @BBL A1M 0.8 nozzle,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,standard,Pass,7.61,23
+Bambu Lab A1 mini,0.8,0.24mm Fine @BBL A1M 0.8 nozzle,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,standard,Pass,10.34,38
+Bambu Lab A1 mini,0.8,0.32mm Optimal @BBL A1M 0.8 nozzle,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,standard,Pass,8.85,29
+Bambu Lab A1 mini,0.8,0.48mm Draft @BBL A1M 0.8 nozzle,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,standard,Pass,7.42,20
+Bambu Lab A1 mini,0.8,0.56mm Extra Draft @BBL A1M 0.8 nozzle,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,Bambu PLA Basic @BBL A1M,standard,Pass,6.64,17
+Bambu Lab A2L,0.4,0.20mm Standard @BBL A2L,Bambu PLA Basic @BBL A2L 0.4 nozzle,Bambu PLA Basic @BBL A2L 0.4 nozzle,Bambu PLA Basic @BBL A2L 0.4 nozzle,Bambu PLA Basic @BBL A2L 0.4 nozzle,standard,Pass,10.42,47
+Bambu Lab A2L,0.4,0.16mm Standard @BBL A2L,Bambu PLA Basic @BBL A2L 0.4 nozzle,Bambu PLA Basic @BBL A2L 0.4 nozzle,Bambu PLA Basic @BBL A2L 0.4 nozzle,Bambu PLA Basic @BBL A2L 0.4 nozzle,standard,Pass,12.79,59
+Bambu Lab A2L,0.4,0.24mm Standard @BBL A2L,Bambu PLA Basic @BBL A2L 0.4 nozzle,Bambu PLA Basic @BBL A2L 0.4 nozzle,Bambu PLA Basic @BBL A2L 0.4 nozzle,Bambu PLA Basic @BBL A2L 0.4 nozzle,standard,Pass,9.73,41
+Bambu Lab A2L,0.4,0.08mm High Quality @BBL A2L,Bambu PLA Basic @BBL A2L 0.4 nozzle,Bambu PLA Basic @BBL A2L 0.4 nozzle,Bambu PLA Basic @BBL A2L 0.4 nozzle,Bambu PLA Basic @BBL A2L 0.4 nozzle,standard,Pass,22.38,116
+Bambu Lab A2L,0.4,0.12mm High Quality @BBL A2L,Bambu PLA Basic @BBL A2L 0.4 nozzle,Bambu PLA Basic @BBL A2L 0.4 nozzle,Bambu PLA Basic @BBL A2L 0.4 nozzle,Bambu PLA Basic @BBL A2L 0.4 nozzle,standard,Pass,15.63,77
+Bambu Lab A2L,0.4,0.16mm High Quality @BBL A2L,Bambu PLA Basic @BBL A2L 0.4 nozzle,Bambu PLA Basic @BBL A2L 0.4 nozzle,Bambu PLA Basic @BBL A2L 0.4 nozzle,Bambu PLA Basic @BBL A2L 0.4 nozzle,standard,Pass,12.79,59
+Bambu Lab A2L,0.4,0.20mm High Quality @BBL A2L,Bambu PLA Basic @BBL A2L 0.4 nozzle,Bambu PLA Basic @BBL A2L 0.4 nozzle,Bambu PLA Basic @BBL A2L 0.4 nozzle,Bambu PLA Basic @BBL A2L 0.4 nozzle,standard,Pass,10.89,47
+Bambu Lab A2L,0.4,0.20mm Steady @BBL A2L,Bambu PLA Basic @BBL A2L 0.4 nozzle,Bambu PLA Basic @BBL A2L 0.4 nozzle,Bambu PLA Basic @BBL A2L 0.4 nozzle,Bambu PLA Basic @BBL A2L 0.4 nozzle,standard,Pass,10.42,47
+Bambu Lab A2L,0.2,0.10mm Standard @BBL A2L 0.2 nozzle,Bambu PLA Basic @BBL A2L 0.2 nozzle,Bambu PLA Basic @BBL A2L 0.2 nozzle,Bambu PLA Basic @BBL A2L 0.2 nozzle,Bambu PLA Basic @BBL A2L 0.2 nozzle,standard,Pass,18.04,95
+Bambu Lab A2L,0.2,0.08mm High Quality @BBL A2L 0.2 nozzle,Bambu PLA Basic @BBL A2L 0.2 nozzle,Bambu PLA Basic @BBL A2L 0.2 nozzle,Bambu PLA Basic @BBL A2L 0.2 nozzle,Bambu PLA Basic @BBL A2L 0.2 nozzle,standard,Pass,22.02,119
+Bambu Lab A2L,0.2,0.12mm Balanced Quality @BBL A2L 0.2 nozzle,Bambu PLA Basic @BBL A2L 0.2 nozzle,Bambu PLA Basic @BBL A2L 0.2 nozzle,Bambu PLA Basic @BBL A2L 0.2 nozzle,Bambu PLA Basic @BBL A2L 0.2 nozzle,standard,Pass,15.60,80
+Bambu Lab A2L,0.6,0.30mm Standard @BBL A2L 0.6 nozzle,Bambu PLA Basic @BBL A2L 0.6 nozzle,Bambu PLA Basic @BBL A2L 0.6 nozzle,Bambu PLA Basic @BBL A2L 0.6 nozzle,Bambu PLA Basic @BBL A2L 0.6 nozzle,standard,Pass,8.49,32
+Bambu Lab A2L,0.6,0.18mm Balanced Quality @BBL A2L 0.6 nozzle,Bambu PLA Basic @BBL A2L 0.6 nozzle,Bambu PLA Basic @BBL A2L 0.6 nozzle,Bambu PLA Basic @BBL A2L 0.6 nozzle,Bambu PLA Basic @BBL A2L 0.6 nozzle,standard,Pass,11.49,50
+Bambu Lab A2L,0.6,0.24mm Balanced Quality @BBL A2L 0.6 nozzle,Bambu PLA Basic @BBL A2L 0.6 nozzle,Bambu PLA Basic @BBL A2L 0.6 nozzle,Bambu PLA Basic @BBL A2L 0.6 nozzle,Bambu PLA Basic @BBL A2L 0.6 nozzle,standard,Pass,9.33,38
+Bambu Lab A2L,0.8,0.40mm Standard @BBL A2L 0.8 nozzle,Bambu PLA Basic @BBL A2L 0.8 nozzle,Bambu PLA Basic @BBL A2L 0.8 nozzle,Bambu PLA Basic @BBL A2L 0.8 nozzle,Bambu PLA Basic @BBL A2L 0.8 nozzle,standard,Pass,7.23,23
+Bambu Lab A2L,0.8,0.24mm Balanced Quality @BBL A2L 0.8 nozzle,Bambu PLA Basic @BBL A2L 0.8 nozzle,Bambu PLA Basic @BBL A2L 0.8 nozzle,Bambu PLA Basic @BBL A2L 0.8 nozzle,Bambu PLA Basic @BBL A2L 0.8 nozzle,standard,Pass,9.97,38
+Bambu Lab A2L,0.8,0.32mm Balanced Quality @BBL A2L 0.8 nozzle,Bambu PLA Basic @BBL A2L 0.8 nozzle,Bambu PLA Basic @BBL A2L 0.8 nozzle,Bambu PLA Basic @BBL A2L 0.8 nozzle,Bambu PLA Basic @BBL A2L 0.8 nozzle,standard,Pass,8.47,29
+Bambu Lab H2C,0.4,0.20mm Standard @BBL H2C,Bambu PLA Basic @BBL H2C,Bambu PLA Basic @BBL H2C,Bambu PLA Basic @BBL H2C,Bambu PLA Basic @BBL H2C,standard,Pass,5.34,48
+Bambu Lab H2C,0.4,0.16mm Standard @BBL H2C,Bambu PLA Basic @BBL H2C,Bambu PLA Basic @BBL H2C,Bambu PLA Basic @BBL H2C,Bambu PLA Basic @BBL H2C,standard,Pass,6.12,60
+Bambu Lab H2C,0.4,0.24mm Standard @BBL H2C,Bambu PLA Basic @BBL H2C,Bambu PLA Basic @BBL H2C,Bambu PLA Basic @BBL H2C,Bambu PLA Basic @BBL H2C,standard,Pass,5.25,42
+Bambu Lab H2C,0.4,0.08mm High Quality @BBL H2C,Bambu PLA Basic @BBL H2C,Bambu PLA Basic @BBL H2C,Bambu PLA Basic @BBL H2C,Bambu PLA Basic @BBL H2C,standard,Pass,9.83,117
+Bambu Lab H2C,0.4,0.12mm High Quality @BBL H2C,Bambu PLA Basic @BBL H2C,Bambu PLA Basic @BBL H2C,Bambu PLA Basic @BBL H2C,Bambu PLA Basic @BBL H2C,standard,Pass,7.66,78
+Bambu Lab H2C,0.4,0.16mm High Quality @BBL H2C,Bambu PLA Basic @BBL H2C,Bambu PLA Basic @BBL H2C,Bambu PLA Basic @BBL H2C,Bambu PLA Basic @BBL H2C,standard,Pass,6.12,60
+Bambu Lab H2C,0.4,0.20mm High Quality @BBL H2C,Bambu PLA Basic @BBL H2C,Bambu PLA Basic @BBL H2C,Bambu PLA Basic @BBL H2C,Bambu PLA Basic @BBL H2C,standard,Pass,5.60,48
+Bambu Lab H2C,0.2,0.10mm Standard @BBL H2C 0.2 nozzle,Bambu PLA Basic @BBL H2C 0.2 nozzle,Bambu PLA Basic @BBL H2C 0.2 nozzle,Bambu PLA Basic @BBL H2C 0.2 nozzle,Bambu PLA Basic @BBL H2C 0.2 nozzle,standard,Pass,7.18,96
+Bambu Lab H2C,0.2,0.08mm High Quality @BBL H2C 0.2 nozzle,Bambu PLA Basic @BBL H2C 0.2 nozzle,Bambu PLA Basic @BBL H2C 0.2 nozzle,Bambu PLA Basic @BBL H2C 0.2 nozzle,Bambu PLA Basic @BBL H2C 0.2 nozzle,standard,Pass,8.30,120
+Bambu Lab H2C,0.2,0.12mm Balanced Quality @BBL H2C 0.2 nozzle,Bambu PLA Basic @BBL H2C 0.2 nozzle,Bambu PLA Basic @BBL H2C 0.2 nozzle,Bambu PLA Basic @BBL H2C 0.2 nozzle,Bambu PLA Basic @BBL H2C 0.2 nozzle,standard,Pass,6.46,81
+Bambu Lab H2C,0.6,0.30mm Standard @BBL H2C 0.6 nozzle,Bambu PLA Basic @BBL H2C 0.6 nozzle,Bambu PLA Basic @BBL H2C 0.6 nozzle,Bambu PLA Basic @BBL H2C 0.6 nozzle,Bambu PLA Basic @BBL H2C 0.6 nozzle,standard,Pass,4.83,33
+Bambu Lab H2C,0.6,0.18mm Balanced Quality @BBL H2C 0.6 nozzle,Bambu PLA Basic @BBL H2C 0.6 nozzle,Bambu PLA Basic @BBL H2C 0.6 nozzle,Bambu PLA Basic @BBL H2C 0.6 nozzle,Bambu PLA Basic @BBL H2C 0.6 nozzle,standard,Pass,6.26,51
+Bambu Lab H2C,0.6,0.24mm Balanced Quality @BBL H2C 0.6 nozzle,Bambu PLA Basic @BBL H2C 0.6 nozzle,Bambu PLA Basic @BBL H2C 0.6 nozzle,Bambu PLA Basic @BBL H2C 0.6 nozzle,Bambu PLA Basic @BBL H2C 0.6 nozzle,standard,Pass,5.63,39
+Bambu Lab H2C,0.6,0.24mm Balanced Strength @BBL H2C 0.6 nozzle,Bambu PLA Basic @BBL H2C 0.6 nozzle,Bambu PLA Basic @BBL H2C 0.6 nozzle,Bambu PLA Basic @BBL H2C 0.6 nozzle,Bambu PLA Basic @BBL H2C 0.6 nozzle,standard,Pass,5.63,39
+Bambu Lab H2C,0.8,0.40mm Standard @BBL H2C 0.8 nozzle,Bambu PLA Basic @BBL H2C 0.8 nozzle,Bambu PLA Basic @BBL H2C 0.8 nozzle,Bambu PLA Basic @BBL H2C 0.8 nozzle,Bambu PLA Basic @BBL H2C 0.8 nozzle,standard,Pass,5.08,24
+Bambu Lab H2C,0.8,0.24mm Balanced Quality @BBL H2C 0.8 nozzle,Bambu PLA Basic @BBL H2C 0.8 nozzle,Bambu PLA Basic @BBL H2C 0.8 nozzle,Bambu PLA Basic @BBL H2C 0.8 nozzle,Bambu PLA Basic @BBL H2C 0.8 nozzle,standard,Pass,5.61,39
+Bambu Lab H2C,0.8,0.32mm Balanced Quality @BBL H2C 0.8 nozzle,Bambu PLA Basic @BBL H2C 0.8 nozzle,Bambu PLA Basic @BBL H2C 0.8 nozzle,Bambu PLA Basic @BBL H2C 0.8 nozzle,Bambu PLA Basic @BBL H2C 0.8 nozzle,standard,Pass,5.30,30
+Bambu Lab H2C,0.8,0.32mm Balanced Strength @BBL H2C 0.8 nozzle,Bambu PLA Basic @BBL H2C 0.8 nozzle,Bambu PLA Basic @BBL H2C 0.8 nozzle,Bambu PLA Basic @BBL H2C 0.8 nozzle,Bambu PLA Basic @BBL H2C 0.8 nozzle,standard,Pass,5.30,30
+Bambu Lab H2D,0.4,0.20mm Standard @BBL H2D,Bambu PLA Basic @BBL H2D,Bambu PLA Basic @BBL H2D,Bambu PLA Basic @BBL H2D,Bambu PLA Basic @BBL H2D,standard,Pass,19.28,48
+Bambu Lab H2D,0.4,0.16mm Standard @BBL H2D,Bambu PLA Basic @BBL H2D,Bambu PLA Basic @BBL H2D,Bambu PLA Basic @BBL H2D,Bambu PLA Basic @BBL H2D,standard,Pass,23.85,60
+Bambu Lab H2D,0.4,0.24mm Standard @BBL H2D,Bambu PLA Basic @BBL H2D,Bambu PLA Basic @BBL H2D,Bambu PLA Basic @BBL H2D,Bambu PLA Basic @BBL H2D,standard,Pass,17.57,42
+Bambu Lab H2D,0.4,0.08mm Extra Fine @BBL H2D,Bambu PLA Basic @BBL H2D,Bambu PLA Basic @BBL H2D,Bambu PLA Basic @BBL H2D,Bambu PLA Basic @BBL H2D,standard,Pass,44.26,117
+Bambu Lab H2D,0.4,0.12mm Fine @BBL H2D,Bambu PLA Basic @BBL H2D,Bambu PLA Basic @BBL H2D,Bambu PLA Basic @BBL H2D,Bambu PLA Basic @BBL H2D,standard,Pass,30.45,78
+Bambu Lab H2D,0.4,0.16mm Balanced Quality @BBL H2D,Bambu PLA Basic @BBL H2D,Bambu PLA Basic @BBL H2D,Bambu PLA Basic @BBL H2D,Bambu PLA Basic @BBL H2D,standard,Pass,23.85,60
+Bambu Lab H2D,0.4,0.20mm Balanced Strength @BBL H2D,Bambu PLA Basic @BBL H2D,Bambu PLA Basic @BBL H2D,Bambu PLA Basic @BBL H2D,Bambu PLA Basic @BBL H2D,standard,Pass,19.52,48
+Bambu Lab H2D,0.2,0.10mm Standard @BBL H2D 0.2 nozzle,Bambu PLA Basic @BBL H2D 0.2 nozzle,Bambu PLA Basic @BBL H2D 0.2 nozzle,Bambu PLA Basic @BBL H2D 0.2 nozzle,Bambu PLA Basic @BBL H2D 0.2 nozzle,standard,Pass,35.70,96
+Bambu Lab H2D,0.2,0.08mm Extra Fine @BBL H2D 0.2 nozzle,Bambu PLA Basic @BBL H2D 0.2 nozzle,Bambu PLA Basic @BBL H2D 0.2 nozzle,Bambu PLA Basic @BBL H2D 0.2 nozzle,Bambu PLA Basic @BBL H2D 0.2 nozzle,standard,Pass,44.06,120
+Bambu Lab H2D,0.2,0.12mm Balanced Quality @BBL H2D 0.2 nozzle,Bambu PLA Basic @BBL H2D 0.2 nozzle,Bambu PLA Basic @BBL H2D 0.2 nozzle,Bambu PLA Basic @BBL H2D 0.2 nozzle,Bambu PLA Basic @BBL H2D 0.2 nozzle,standard,Pass,30.60,81
+Bambu Lab H2D,0.6,0.30mm Standard @BBL H2D 0.6 nozzle,Bambu PLA Basic @BBL H2D 0.6 nozzle,Bambu PLA Basic @BBL H2D 0.6 nozzle,Bambu PLA Basic @BBL H2D 0.6 nozzle,Bambu PLA Basic @BBL H2D 0.6 nozzle,standard,Pass,14.75,33
+Bambu Lab H2D,0.6,0.18mm Balanced Quality @BBL H2D 0.6 nozzle,Bambu PLA Basic @BBL H2D 0.6 nozzle,Bambu PLA Basic @BBL H2D 0.6 nozzle,Bambu PLA Basic @BBL H2D 0.6 nozzle,Bambu PLA Basic @BBL H2D 0.6 nozzle,standard,Pass,21.10,51
+Bambu Lab H2D,0.6,0.24mm Balanced Strength @BBL H2D 0.6 nozzle,Bambu PLA Basic @BBL H2D 0.6 nozzle,Bambu PLA Basic @BBL H2D 0.6 nozzle,Bambu PLA Basic @BBL H2D 0.6 nozzle,Bambu PLA Basic @BBL H2D 0.6 nozzle,standard,Pass,16.52,39
+Bambu Lab H2D,0.8,0.40mm Standard @BBL H2D 0.8 nozzle,Bambu PLA Basic @BBL H2D 0.8 nozzle,Bambu PLA Basic @BBL H2D 0.8 nozzle,Bambu PLA Basic @BBL H2D 0.8 nozzle,Bambu PLA Basic @BBL H2D 0.8 nozzle,standard,Pass,12.07,24
+Bambu Lab H2D,0.8,0.24mm Balanced Quality @BBL H2D 0.8 nozzle,Bambu PLA Basic @BBL H2D 0.8 nozzle,Bambu PLA Basic @BBL H2D 0.8 nozzle,Bambu PLA Basic @BBL H2D 0.8 nozzle,Bambu PLA Basic @BBL H2D 0.8 nozzle,standard,Pass,17.34,39
+Bambu Lab H2D,0.8,0.32mm Balanced Strength @BBL H2D 0.8 nozzle,Bambu PLA Basic @BBL H2D 0.8 nozzle,Bambu PLA Basic @BBL H2D 0.8 nozzle,Bambu PLA Basic @BBL H2D 0.8 nozzle,Bambu PLA Basic @BBL H2D 0.8 nozzle,standard,Pass,13.82,30
+Bambu Lab H2D Pro,0.4,0.20mm Standard @BBL H2DP,Bambu PLA Basic @BBL H2DP,Bambu PLA Basic @BBL H2DP,Bambu PLA Basic @BBL H2DP,Bambu PLA Basic @BBL H2DP,standard,Pass,19.27,48
+Bambu Lab H2D Pro,0.4,0.16mm Standard @BBL H2DP,Bambu PLA Basic @BBL H2DP,Bambu PLA Basic @BBL H2DP,Bambu PLA Basic @BBL H2DP,Bambu PLA Basic @BBL H2DP,standard,Pass,23.99,60
+Bambu Lab H2D Pro,0.4,0.24mm Standard @BBL H2DP,Bambu PLA Basic @BBL H2DP,Bambu PLA Basic @BBL H2DP,Bambu PLA Basic @BBL H2DP,Bambu PLA Basic @BBL H2DP,standard,Pass,17.55,42
+Bambu Lab H2D Pro,0.4,0.08mm Extra Fine @BBL H2DP,Bambu PLA Basic @BBL H2DP,Bambu PLA Basic @BBL H2DP,Bambu PLA Basic @BBL H2DP,Bambu PLA Basic @BBL H2DP,standard,Pass,44.45,117
+Bambu Lab H2D Pro,0.4,0.12mm Fine @BBL H2DP,Bambu PLA Basic @BBL H2DP,Bambu PLA Basic @BBL H2DP,Bambu PLA Basic @BBL H2DP,Bambu PLA Basic @BBL H2DP,standard,Pass,30.45,78
+Bambu Lab H2D Pro,0.4,0.16mm Balanced Quality @BBL H2DP,Bambu PLA Basic @BBL H2DP,Bambu PLA Basic @BBL H2DP,Bambu PLA Basic @BBL H2DP,Bambu PLA Basic @BBL H2DP,standard,Pass,23.99,60
+Bambu Lab H2D Pro,0.4,0.20mm Balanced Strength @BBL H2DP,Bambu PLA Basic @BBL H2DP,Bambu PLA Basic @BBL H2DP,Bambu PLA Basic @BBL H2DP,Bambu PLA Basic @BBL H2DP,standard,Pass,19.52,48
+Bambu Lab H2D Pro,0.2,0.10mm Standard @BBL H2DP 0.2 nozzle,Bambu PLA Basic @BBL H2DP 0.2 nozzle,Bambu PLA Basic @BBL H2DP 0.2 nozzle,Bambu PLA Basic @BBL H2DP 0.2 nozzle,Bambu PLA Basic @BBL H2DP 0.2 nozzle,standard,Pass,35.89,96
+Bambu Lab H2D Pro,0.2,0.08mm Extra Fine @BBL H2DP 0.2 nozzle,Bambu PLA Basic @BBL H2DP 0.2 nozzle,Bambu PLA Basic @BBL H2DP 0.2 nozzle,Bambu PLA Basic @BBL H2DP 0.2 nozzle,Bambu PLA Basic @BBL H2DP 0.2 nozzle,standard,Pass,44.21,120
+Bambu Lab H2D Pro,0.2,0.12mm Balanced Quality @BBL H2DP 0.2 nozzle,Bambu PLA Basic @BBL H2DP 0.2 nozzle,Bambu PLA Basic @BBL H2DP 0.2 nozzle,Bambu PLA Basic @BBL H2DP 0.2 nozzle,Bambu PLA Basic @BBL H2DP 0.2 nozzle,standard,Pass,30.66,81
+Bambu Lab H2D Pro,0.6,0.30mm Standard @BBL H2DP 0.6 nozzle,Bambu PLA Basic @BBL H2DP 0.6 nozzle,Bambu PLA Basic @BBL H2DP 0.6 nozzle,Bambu PLA Basic @BBL H2DP 0.6 nozzle,Bambu PLA Basic @BBL H2DP 0.6 nozzle,standard,Pass,14.75,33
+Bambu Lab H2D Pro,0.6,0.18mm Balanced Quality @BBL H2DP 0.6 nozzle,Bambu PLA Basic @BBL H2DP 0.6 nozzle,Bambu PLA Basic @BBL H2DP 0.6 nozzle,Bambu PLA Basic @BBL H2DP 0.6 nozzle,Bambu PLA Basic @BBL H2DP 0.6 nozzle,standard,Pass,21.09,51
+Bambu Lab H2D Pro,0.6,0.24mm Balanced Strength @BBL H2DP 0.6 nozzle,Bambu PLA Basic @BBL H2DP 0.6 nozzle,Bambu PLA Basic @BBL H2DP 0.6 nozzle,Bambu PLA Basic @BBL H2DP 0.6 nozzle,Bambu PLA Basic @BBL H2DP 0.6 nozzle,standard,Pass,16.52,39
+Bambu Lab H2D Pro,0.8,0.40mm Standard @BBL H2DP 0.8 nozzle,Bambu PLA Basic @BBL H2DP 0.8 nozzle,Bambu PLA Basic @BBL H2DP 0.8 nozzle,Bambu PLA Basic @BBL H2DP 0.8 nozzle,Bambu PLA Basic @BBL H2DP 0.8 nozzle,standard,Pass,12.07,24
+Bambu Lab H2D Pro,0.8,0.24mm Balanced Quality @BBL H2DP 0.8 nozzle,Bambu PLA Basic @BBL H2DP 0.8 nozzle,Bambu PLA Basic @BBL H2DP 0.8 nozzle,Bambu PLA Basic @BBL H2DP 0.8 nozzle,Bambu PLA Basic @BBL H2DP 0.8 nozzle,standard,Pass,17.34,39
+Bambu Lab H2D Pro,0.8,0.32mm Balanced Strength @BBL H2DP 0.8 nozzle,Bambu PLA Basic @BBL H2DP 0.8 nozzle,Bambu PLA Basic @BBL H2DP 0.8 nozzle,Bambu PLA Basic @BBL H2DP 0.8 nozzle,Bambu PLA Basic @BBL H2DP 0.8 nozzle,standard,Pass,13.96,30
+Bambu Lab H2S,0.4,0.20mm Standard @BBL H2S,Bambu PLA Basic @BBL H2S,Bambu PLA Basic @BBL H2S,Bambu PLA Basic @BBL H2S,Bambu PLA Basic @BBL H2S,standard,Pass,12.13,48
+Bambu Lab H2S,0.4,0.16mm Standard @BBL H2S,Bambu PLA Basic @BBL H2S,Bambu PLA Basic @BBL H2S,Bambu PLA Basic @BBL H2S,Bambu PLA Basic @BBL H2S,standard,Pass,14.46,60
+Bambu Lab H2S,0.4,0.24mm Standard @BBL H2S,Bambu PLA Basic @BBL H2S,Bambu PLA Basic @BBL H2S,Bambu PLA Basic @BBL H2S,Bambu PLA Basic @BBL H2S,standard,Pass,10.81,42
+Bambu Lab H2S,0.4,0.08mm High Quality @BBL H2S,Bambu PLA Basic @BBL H2S,Bambu PLA Basic @BBL H2S,Bambu PLA Basic @BBL H2S,Bambu PLA Basic @BBL H2S,standard,Pass,25.81,117
+Bambu Lab H2S,0.4,0.12mm High Quality @BBL H2S,Bambu PLA Basic @BBL H2S,Bambu PLA Basic @BBL H2S,Bambu PLA Basic @BBL H2S,Bambu PLA Basic @BBL H2S,standard,Pass,17.73,78
+Bambu Lab H2S,0.4,0.16mm High Quality @BBL H2S,Bambu PLA Basic @BBL H2S,Bambu PLA Basic @BBL H2S,Bambu PLA Basic @BBL H2S,Bambu PLA Basic @BBL H2S,standard,Pass,14.46,60
+Bambu Lab H2S,0.4,0.20mm High Quality @BBL H2S,Bambu PLA Basic @BBL H2S,Bambu PLA Basic @BBL H2S,Bambu PLA Basic @BBL H2S,Bambu PLA Basic @BBL H2S,standard,Pass,11.81,48
+Bambu Lab H2S,0.2,0.10mm Standard @BBL H2S 0.2 nozzle,Bambu PLA Basic @BBL H2S 0.2 nozzle,Bambu PLA Basic @BBL H2S 0.2 nozzle,Bambu PLA Basic @BBL H2S 0.2 nozzle,Bambu PLA Basic @BBL H2S 0.2 nozzle,standard,Pass,21.12,96
+Bambu Lab H2S,0.2,0.08mm High Quality @BBL H2S 0.2 nozzle,Bambu PLA Basic @BBL H2S 0.2 nozzle,Bambu PLA Basic @BBL H2S 0.2 nozzle,Bambu PLA Basic @BBL H2S 0.2 nozzle,Bambu PLA Basic @BBL H2S 0.2 nozzle,standard,Pass,25.33,120
+Bambu Lab H2S,0.2,0.12mm Balanced Quality @BBL H2S 0.2 nozzle,Bambu PLA Basic @BBL H2S 0.2 nozzle,Bambu PLA Basic @BBL H2S 0.2 nozzle,Bambu PLA Basic @BBL H2S 0.2 nozzle,Bambu PLA Basic @BBL H2S 0.2 nozzle,standard,Pass,17.83,81
+Bambu Lab H2S,0.6,0.30mm Standard @BBL H2S 0.6 nozzle,Bambu PLA Basic @BBL H2S 0.6 nozzle,Bambu PLA Basic @BBL H2S 0.6 nozzle,Bambu PLA Basic @BBL H2S 0.6 nozzle,Bambu PLA Basic @BBL H2S 0.6 nozzle,standard,Pass,9.69,33
+Bambu Lab H2S,0.6,0.18mm Balanced Quality @BBL H2S 0.6 nozzle,Bambu PLA Basic @BBL H2S 0.6 nozzle,Bambu PLA Basic @BBL H2S 0.6 nozzle,Bambu PLA Basic @BBL H2S 0.6 nozzle,Bambu PLA Basic @BBL H2S 0.6 nozzle,standard,Pass,12.90,51
+Bambu Lab H2S,0.6,0.24mm Balanced Quality @BBL H2S 0.6 nozzle,Bambu PLA Basic @BBL H2S 0.6 nozzle,Bambu PLA Basic @BBL H2S 0.6 nozzle,Bambu PLA Basic @BBL H2S 0.6 nozzle,Bambu PLA Basic @BBL H2S 0.6 nozzle,standard,Pass,10.53,39
+Bambu Lab H2S,0.8,0.40mm Standard @BBL H2S 0.8 nozzle,Bambu PLA Basic @BBL H2S 0.8 nozzle,Bambu PLA Basic @BBL H2S 0.8 nozzle,Bambu PLA Basic @BBL H2S 0.8 nozzle,Bambu PLA Basic @BBL H2S 0.8 nozzle,standard,Pass,8.55,24
+Bambu Lab H2S,0.8,0.24mm Balanced Quality @BBL H2S 0.8 nozzle,Bambu PLA Basic @BBL H2S 0.8 nozzle,Bambu PLA Basic @BBL H2S 0.8 nozzle,Bambu PLA Basic @BBL H2S 0.8 nozzle,Bambu PLA Basic @BBL H2S 0.8 nozzle,standard,Pass,10.98,39
+Bambu Lab H2S,0.8,0.32mm Balanced Quality @BBL H2S 0.8 nozzle,Bambu PLA Basic @BBL H2S 0.8 nozzle,Bambu PLA Basic @BBL H2S 0.8 nozzle,Bambu PLA Basic @BBL H2S 0.8 nozzle,Bambu PLA Basic @BBL H2S 0.8 nozzle,standard,Pass,9.28,30
+Bambu Lab P1P,0.4,0.20mm Standard @BBL P1P,Bambu PLA Basic @BBL P1P,Bambu PLA Basic @BBL P1P,Bambu PLA Basic @BBL P1P,Bambu PLA Basic @BBL P1P,standard,Pass,11.72,47
+Bambu Lab P1P,0.4,0.08mm Extra Fine @BBL P1P,Bambu PLA Basic @BBL P1P,Bambu PLA Basic @BBL P1P,Bambu PLA Basic @BBL P1P,Bambu PLA Basic @BBL P1P,standard,Pass,24.85,116
+Bambu Lab P1P,0.4,0.08mm High Quality @BBL P1P,Bambu PLA Basic @BBL P1P,Bambu PLA Basic @BBL P1P,Bambu PLA Basic @BBL P1P,Bambu PLA Basic @BBL P1P,standard,Pass,24.86,116
+Bambu Lab P1P,0.4,0.12mm Fine @BBL P1P,Bambu PLA Basic @BBL P1P,Bambu PLA Basic @BBL P1P,Bambu PLA Basic @BBL P1P,Bambu PLA Basic @BBL P1P,standard,Pass,17.45,77
+Bambu Lab P1P,0.4,0.12mm High Quality @BBL P1P,Bambu PLA Basic @BBL P1P,Bambu PLA Basic @BBL P1P,Bambu PLA Basic @BBL P1P,Bambu PLA Basic @BBL P1P,standard,Pass,17.45,77
+Bambu Lab P1P,0.4,0.16mm High Quality @BBL P1P,Bambu PLA Basic @BBL P1P,Bambu PLA Basic @BBL P1P,Bambu PLA Basic @BBL P1P,Bambu PLA Basic @BBL P1P,standard,Pass,14.30,59
+Bambu Lab P1P,0.4,0.16mm Optimal @BBL P1P,Bambu PLA Basic @BBL P1P,Bambu PLA Basic @BBL P1P,Bambu PLA Basic @BBL P1P,Bambu PLA Basic @BBL P1P,standard,Pass,14.30,59
+Bambu Lab P1P,0.4,0.20mm Strength @BBL P1P,Bambu PLA Basic @BBL P1P,Bambu PLA Basic @BBL P1P,Bambu PLA Basic @BBL P1P,Bambu PLA Basic @BBL P1P,standard,Pass,12.19,47
+Bambu Lab P1P,0.4,0.24mm Draft @BBL P1P,Bambu PLA Basic @BBL P1P,Bambu PLA Basic @BBL P1P,Bambu PLA Basic @BBL P1P,Bambu PLA Basic @BBL P1P,standard,Pass,10.70,41
+Bambu Lab P1P,0.4,0.28mm Extra Draft @BBL P1P,Bambu PLA Basic @BBL P1P,Bambu PLA Basic @BBL P1P,Bambu PLA Basic @BBL P1P,Bambu PLA Basic @BBL P1P,standard,Pass,9.44,35
+Bambu Lab P1P,0.2,0.10mm Standard @BBL P1P 0.2 nozzle,Bambu PLA Basic @BBL P1P 0.2 nozzle,Bambu PLA Basic @BBL P1P 0.2 nozzle,Bambu PLA Basic @BBL P1P 0.2 nozzle,Bambu PLA Basic @BBL P1P 0.2 nozzle,standard,Pass,20.32,95
+Bambu Lab P1P,0.2,0.06mm Fine @BBL P1P 0.2 nozzle,Bambu PLA Basic @BBL P1P 0.2 nozzle,Bambu PLA Basic @BBL P1P 0.2 nozzle,Bambu PLA Basic @BBL P1P 0.2 nozzle,Bambu PLA Basic @BBL P1P 0.2 nozzle,standard,Pass,31.93,158
+Bambu Lab P1P,0.2,0.06mm High Quality @BBL P1P 0.2 nozzle,Bambu PLA Basic @BBL P1P 0.2 nozzle,Bambu PLA Basic @BBL P1P 0.2 nozzle,Bambu PLA Basic @BBL P1P 0.2 nozzle,Bambu PLA Basic @BBL P1P 0.2 nozzle,standard,Pass,31.93,158
+Bambu Lab P1P,0.2,0.08mm High Quality @BBL P1P 0.2 nozzle,Bambu PLA Basic @BBL P1P 0.2 nozzle,Bambu PLA Basic @BBL P1P 0.2 nozzle,Bambu PLA Basic @BBL P1P 0.2 nozzle,Bambu PLA Basic @BBL P1P 0.2 nozzle,standard,Pass,24.66,119
+Bambu Lab P1P,0.2,0.08mm Optimal @BBL P1P 0.2 nozzle,Bambu PLA Basic @BBL P1P 0.2 nozzle,Bambu PLA Basic @BBL P1P 0.2 nozzle,Bambu PLA Basic @BBL P1P 0.2 nozzle,Bambu PLA Basic @BBL P1P 0.2 nozzle,standard,Pass,24.66,119
+Bambu Lab P1P,0.2,0.10mm High Quality @BBL P1P 0.2 nozzle,Bambu PLA Basic @BBL P1P 0.2 nozzle,Bambu PLA Basic @BBL P1P 0.2 nozzle,Bambu PLA Basic @BBL P1P 0.2 nozzle,Bambu PLA Basic @BBL P1P 0.2 nozzle,standard,Pass,20.32,95
+Bambu Lab P1P,0.2,0.12mm Draft @BBL P1P 0.2 nozzle,Bambu PLA Basic @BBL P1P 0.2 nozzle,Bambu PLA Basic @BBL P1P 0.2 nozzle,Bambu PLA Basic @BBL P1P 0.2 nozzle,Bambu PLA Basic @BBL P1P 0.2 nozzle,standard,Pass,17.22,80
+Bambu Lab P1P,0.2,0.14mm Extra Draft @BBL P1P 0.2 nozzle,Bambu PLA Basic @BBL P1P 0.2 nozzle,Bambu PLA Basic @BBL P1P 0.2 nozzle,Bambu PLA Basic @BBL P1P 0.2 nozzle,Bambu PLA Basic @BBL P1P 0.2 nozzle,standard,Pass,15.09,68
+Bambu Lab P1P,0.6,0.30mm Standard @BBL P1P 0.6 nozzle,Bambu PLA Basic @BBL P1P 0.6 nozzle,Bambu PLA Basic @BBL P1P 0.6 nozzle,Bambu PLA Basic @BBL P1P 0.6 nozzle,Bambu PLA Basic @BBL P1P 0.6 nozzle,standard,Pass,9.55,32
+Bambu Lab P1P,0.6,0.18mm Fine @BBL P1P 0.6 nozzle,Bambu PLA Basic @BBL P1P 0.6 nozzle,Bambu PLA Basic @BBL P1P 0.6 nozzle,Bambu PLA Basic @BBL P1P 0.6 nozzle,Bambu PLA Basic @BBL P1P 0.6 nozzle,standard,Pass,12.85,50
+Bambu Lab P1P,0.6,0.24mm Optimal @BBL P1P 0.6 nozzle,Bambu PLA Basic @BBL P1P 0.6 nozzle,Bambu PLA Basic @BBL P1P 0.6 nozzle,Bambu PLA Basic @BBL P1P 0.6 nozzle,Bambu PLA Basic @BBL P1P 0.6 nozzle,standard,Pass,10.48,38
+Bambu Lab P1P,0.6,0.30mm Strength @BBL P1P 0.6 nozzle,Bambu PLA Basic @BBL P1P 0.6 nozzle,Bambu PLA Basic @BBL P1P 0.6 nozzle,Bambu PLA Basic @BBL P1P 0.6 nozzle,Bambu PLA Basic @BBL P1P 0.6 nozzle,standard,Pass,9.86,32
+Bambu Lab P1P,0.6,0.36mm Draft @BBL P1P 0.6 nozzle,Bambu PLA Basic @BBL P1P 0.6 nozzle,Bambu PLA Basic @BBL P1P 0.6 nozzle,Bambu PLA Basic @BBL P1P 0.6 nozzle,Bambu PLA Basic @BBL P1P 0.6 nozzle,standard,Pass,8.29,26
+Bambu Lab P1P,0.6,0.42mm Extra Draft @BBL P1P 0.6 nozzle,Bambu PLA Basic @BBL P1P 0.6 nozzle,Bambu PLA Basic @BBL P1P 0.6 nozzle,Bambu PLA Basic @BBL P1P 0.6 nozzle,Bambu PLA Basic @BBL P1P 0.6 nozzle,standard,Pass,7.85,23
+Bambu Lab P1P,0.8,0.40mm Standard @BBL P1P 0.8 nozzle,Bambu PLA Basic @BBL P1P,Bambu PLA Basic @BBL P1P,Bambu PLA Basic @BBL P1P,Bambu PLA Basic @BBL P1P,standard,Pass,8.17,23
+Bambu Lab P1P,0.8,0.24mm Fine @BBL P1P 0.8 nozzle,Bambu PLA Basic @BBL P1P,Bambu PLA Basic @BBL P1P,Bambu PLA Basic @BBL P1P,Bambu PLA Basic @BBL P1P,standard,Pass,11.16,38
+Bambu Lab P1P,0.8,0.32mm Optimal @BBL P1P 0.8 nozzle,Bambu PLA Basic @BBL P1P,Bambu PLA Basic @BBL P1P,Bambu PLA Basic @BBL P1P,Bambu PLA Basic @BBL P1P,standard,Pass,9.53,29
+Bambu Lab P1P,0.8,0.48mm Draft @BBL P1P 0.8 nozzle,Bambu PLA Basic @BBL P1P,Bambu PLA Basic @BBL P1P,Bambu PLA Basic @BBL P1P,Bambu PLA Basic @BBL P1P,standard,Pass,7.91,20
+Bambu Lab P1P,0.8,0.56mm Extra Draft @BBL P1P 0.8 nozzle,Bambu PLA Basic @BBL P1P,Bambu PLA Basic @BBL P1P,Bambu PLA Basic @BBL P1P,Bambu PLA Basic @BBL P1P,standard,Pass,7.10,17
+Bambu Lab P1S,0.4,0.20mm Standard @BBL X1C,Bambu PLA Basic @BBL P1S 0.4 nozzle,Bambu PLA Basic @BBL P1S 0.4 nozzle,Bambu PLA Basic @BBL P1S 0.4 nozzle,Bambu PLA Basic @BBL P1S 0.4 nozzle,standard,Pass,11.72,47
+Bambu Lab P1S,0.4,0.08mm Extra Fine @BBL X1C,Bambu PLA Basic @BBL P1S 0.4 nozzle,Bambu PLA Basic @BBL P1S 0.4 nozzle,Bambu PLA Basic @BBL P1S 0.4 nozzle,Bambu PLA Basic @BBL P1S 0.4 nozzle,standard,Pass,24.85,116
+Bambu Lab P1S,0.4,0.08mm High Quality @BBL X1C,Bambu PLA Basic @BBL P1S 0.4 nozzle,Bambu PLA Basic @BBL P1S 0.4 nozzle,Bambu PLA Basic @BBL P1S 0.4 nozzle,Bambu PLA Basic @BBL P1S 0.4 nozzle,standard,Pass,24.86,116
+Bambu Lab P1S,0.4,0.12mm Fine @BBL X1C,Bambu PLA Basic @BBL P1S 0.4 nozzle,Bambu PLA Basic @BBL P1S 0.4 nozzle,Bambu PLA Basic @BBL P1S 0.4 nozzle,Bambu PLA Basic @BBL P1S 0.4 nozzle,standard,Pass,17.45,77
+Bambu Lab P1S,0.4,0.12mm High Quality @BBL X1C,Bambu PLA Basic @BBL P1S 0.4 nozzle,Bambu PLA Basic @BBL P1S 0.4 nozzle,Bambu PLA Basic @BBL P1S 0.4 nozzle,Bambu PLA Basic @BBL P1S 0.4 nozzle,standard,Pass,17.45,77
+Bambu Lab P1S,0.4,0.16mm High Quality @BBL X1C,Bambu PLA Basic @BBL P1S 0.4 nozzle,Bambu PLA Basic @BBL P1S 0.4 nozzle,Bambu PLA Basic @BBL P1S 0.4 nozzle,Bambu PLA Basic @BBL P1S 0.4 nozzle,standard,Pass,14.30,59
+Bambu Lab P1S,0.4,0.16mm Optimal @BBL X1C,Bambu PLA Basic @BBL P1S 0.4 nozzle,Bambu PLA Basic @BBL P1S 0.4 nozzle,Bambu PLA Basic @BBL P1S 0.4 nozzle,Bambu PLA Basic @BBL P1S 0.4 nozzle,standard,Pass,14.30,59
+Bambu Lab P1S,0.4,0.20mm Strength @BBL X1C,Bambu PLA Basic @BBL P1S 0.4 nozzle,Bambu PLA Basic @BBL P1S 0.4 nozzle,Bambu PLA Basic @BBL P1S 0.4 nozzle,Bambu PLA Basic @BBL P1S 0.4 nozzle,standard,Pass,12.19,47
+Bambu Lab P1S,0.4,0.24mm Draft @BBL X1C,Bambu PLA Basic @BBL P1S 0.4 nozzle,Bambu PLA Basic @BBL P1S 0.4 nozzle,Bambu PLA Basic @BBL P1S 0.4 nozzle,Bambu PLA Basic @BBL P1S 0.4 nozzle,standard,Pass,10.70,41
+Bambu Lab P1S,0.4,0.28mm Extra Draft @BBL X1C,Bambu PLA Basic @BBL P1S 0.4 nozzle,Bambu PLA Basic @BBL P1S 0.4 nozzle,Bambu PLA Basic @BBL P1S 0.4 nozzle,Bambu PLA Basic @BBL P1S 0.4 nozzle,standard,Pass,9.44,35
+Bambu Lab P1S,0.2,0.10mm Standard @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,standard,Pass,20.32,95
+Bambu Lab P1S,0.2,0.06mm Standard @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,standard,Pass,31.93,158
+Bambu Lab P1S,0.2,0.08mm Standard @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,standard,Pass,24.66,119
+Bambu Lab P1S,0.2,0.12mm Standard @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,standard,Pass,17.22,80
+Bambu Lab P1S,0.2,0.14mm Standard @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,standard,Pass,15.09,68
+Bambu Lab P1S,0.2,0.06mm High Quality @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,standard,Pass,31.93,158
+Bambu Lab P1S,0.2,0.08mm High Quality @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,standard,Pass,24.66,119
+Bambu Lab P1S,0.2,0.10mm High Quality @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,standard,Pass,20.32,95
+Bambu Lab P1S,0.6,0.30mm Standard @BBL X1C 0.6 nozzle,Bambu PLA Basic @BBL P1S 0.6 nozzle,Bambu PLA Basic @BBL P1S 0.6 nozzle,Bambu PLA Basic @BBL P1S 0.6 nozzle,Bambu PLA Basic @BBL P1S 0.6 nozzle,standard,Pass,9.55,32
+Bambu Lab P1S,0.6,0.18mm Standard @BBL X1C 0.6 nozzle,Bambu PLA Basic @BBL P1S 0.6 nozzle,Bambu PLA Basic @BBL P1S 0.6 nozzle,Bambu PLA Basic @BBL P1S 0.6 nozzle,Bambu PLA Basic @BBL P1S 0.6 nozzle,standard,Pass,12.85,50
+Bambu Lab P1S,0.6,0.24mm Standard @BBL X1C 0.6 nozzle,Bambu PLA Basic @BBL P1S 0.6 nozzle,Bambu PLA Basic @BBL P1S 0.6 nozzle,Bambu PLA Basic @BBL P1S 0.6 nozzle,Bambu PLA Basic @BBL P1S 0.6 nozzle,standard,Pass,10.48,38
+Bambu Lab P1S,0.6,0.36mm Standard @BBL X1C 0.6 nozzle,Bambu PLA Basic @BBL P1S 0.6 nozzle,Bambu PLA Basic @BBL P1S 0.6 nozzle,Bambu PLA Basic @BBL P1S 0.6 nozzle,Bambu PLA Basic @BBL P1S 0.6 nozzle,standard,Pass,8.29,26
+Bambu Lab P1S,0.6,0.42mm Standard @BBL X1C 0.6 nozzle,Bambu PLA Basic @BBL P1S 0.6 nozzle,Bambu PLA Basic @BBL P1S 0.6 nozzle,Bambu PLA Basic @BBL P1S 0.6 nozzle,Bambu PLA Basic @BBL P1S 0.6 nozzle,standard,Pass,7.85,23
+Bambu Lab P1S,0.6,0.30mm Strength @BBL X1C 0.6 nozzle,Bambu PLA Basic @BBL P1S 0.6 nozzle,Bambu PLA Basic @BBL P1S 0.6 nozzle,Bambu PLA Basic @BBL P1S 0.6 nozzle,Bambu PLA Basic @BBL P1S 0.6 nozzle,standard,Pass,9.86,32
+Bambu Lab P1S,0.8,0.40mm Standard @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,standard,Pass,8.17,23
+Bambu Lab P1S,0.8,0.24mm Standard @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,standard,Pass,11.16,38
+Bambu Lab P1S,0.8,0.32mm Standard @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,standard,Pass,9.53,29
+Bambu Lab P1S,0.8,0.48mm Standard @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,standard,Pass,7.91,20
+Bambu Lab P1S,0.8,0.56mm Standard @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,standard,Pass,7.10,17
+Bambu Lab P2S,0.4,0.20mm Standard @BBL P2S,Bambu PLA Basic @BBL P2S,Bambu PLA Basic @BBL P2S,Bambu PLA Basic @BBL P2S,Bambu PLA Basic @BBL P2S,standard,Pass,11.62,47
+Bambu Lab P2S,0.4,0.16mm Standard @BBL P2S,Bambu PLA Basic @BBL P2S,Bambu PLA Basic @BBL P2S,Bambu PLA Basic @BBL P2S,Bambu PLA Basic @BBL P2S,standard,Pass,13.89,59
+Bambu Lab P2S,0.4,0.24mm Standard @BBL P2S,Bambu PLA Basic @BBL P2S,Bambu PLA Basic @BBL P2S,Bambu PLA Basic @BBL P2S,Bambu PLA Basic @BBL P2S,standard,Pass,10.39,41
+Bambu Lab P2S,0.4,0.08mm High Quality @BBL P2S,Bambu PLA Basic @BBL P2S,Bambu PLA Basic @BBL P2S,Bambu PLA Basic @BBL P2S,Bambu PLA Basic @BBL P2S,standard,Pass,24.59,116
+Bambu Lab P2S,0.4,0.12mm High Quality @BBL P2S,Bambu PLA Basic @BBL P2S,Bambu PLA Basic @BBL P2S,Bambu PLA Basic @BBL P2S,Bambu PLA Basic @BBL P2S,standard,Pass,17.00,77
+Bambu Lab P2S,0.4,0.16mm High Quality @BBL P2S,Bambu PLA Basic @BBL P2S,Bambu PLA Basic @BBL P2S,Bambu PLA Basic @BBL P2S,Bambu PLA Basic @BBL P2S,standard,Pass,13.89,59
+Bambu Lab P2S,0.4,0.20mm High Quality @BBL P2S,Bambu PLA Basic @BBL P2S,Bambu PLA Basic @BBL P2S,Bambu PLA Basic @BBL P2S,Bambu PLA Basic @BBL P2S,standard,Pass,11.34,47
+Bambu Lab P2S,0.2,0.10mm Standard @BBL P2S 0.2 nozzle,Bambu PLA Basic @BBL P2S 0.2 nozzle,Bambu PLA Basic @BBL P2S 0.2 nozzle,Bambu PLA Basic @BBL P2S 0.2 nozzle,Bambu PLA Basic @BBL P2S 0.2 nozzle,standard,Pass,20.21,95
+Bambu Lab P2S,0.2,0.08mm High Quality @BBL P2S 0.2 nozzle,Bambu PLA Basic @BBL P2S 0.2 nozzle,Bambu PLA Basic @BBL P2S 0.2 nozzle,Bambu PLA Basic @BBL P2S 0.2 nozzle,Bambu PLA Basic @BBL P2S 0.2 nozzle,standard,Pass,24.29,119
+Bambu Lab P2S,0.2,0.12mm Balanced Quality @BBL P2S 0.2 nozzle,Bambu PLA Basic @BBL P2S 0.2 nozzle,Bambu PLA Basic @BBL P2S 0.2 nozzle,Bambu PLA Basic @BBL P2S 0.2 nozzle,Bambu PLA Basic @BBL P2S 0.2 nozzle,standard,Pass,17.12,80
+Bambu Lab P2S,0.6,0.30mm Standard @BBL P2S 0.6 nozzle,Bambu PLA Basic @BBL P2S 0.6 nozzle,Bambu PLA Basic @BBL P2S 0.6 nozzle,Bambu PLA Basic @BBL P2S 0.6 nozzle,Bambu PLA Basic @BBL P2S 0.6 nozzle,standard,Pass,9.39,32
+Bambu Lab P2S,0.6,0.18mm Balanced Quality @BBL P2S 0.6 nozzle,Bambu PLA Basic @BBL P2S 0.6 nozzle,Bambu PLA Basic @BBL P2S 0.6 nozzle,Bambu PLA Basic @BBL P2S 0.6 nozzle,Bambu PLA Basic @BBL P2S 0.6 nozzle,standard,Pass,12.45,50
+Bambu Lab P2S,0.6,0.24mm Balanced Quality @BBL P2S 0.6 nozzle,Bambu PLA Basic @BBL P2S 0.6 nozzle,Bambu PLA Basic @BBL P2S 0.6 nozzle,Bambu PLA Basic @BBL P2S 0.6 nozzle,Bambu PLA Basic @BBL P2S 0.6 nozzle,standard,Pass,10.19,38
+Bambu Lab P2S,0.8,0.40mm Standard @BBL P2S 0.8 nozzle,Bambu PLA Basic @BBL P2S 0.8 nozzle,Bambu PLA Basic @BBL P2S 0.8 nozzle,Bambu PLA Basic @BBL P2S 0.8 nozzle,Bambu PLA Basic @BBL P2S 0.8 nozzle,standard,Pass,7.97,23
+Bambu Lab P2S,0.8,0.24mm Balanced Quality @BBL P2S 0.8 nozzle,Bambu PLA Basic @BBL P2S 0.8 nozzle,Bambu PLA Basic @BBL P2S 0.8 nozzle,Bambu PLA Basic @BBL P2S 0.8 nozzle,Bambu PLA Basic @BBL P2S 0.8 nozzle,standard,Pass,10.64,38
+Bambu Lab P2S,0.8,0.32mm Balanced Quality @BBL P2S 0.8 nozzle,Bambu PLA Basic @BBL P2S 0.8 nozzle,Bambu PLA Basic @BBL P2S 0.8 nozzle,Bambu PLA Basic @BBL P2S 0.8 nozzle,Bambu PLA Basic @BBL P2S 0.8 nozzle,standard,Pass,9.02,29
+Bambu Lab X1,0.4,0.20mm Standard @BBL X1C,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,standard,Pass,11.96,47
+Bambu Lab X1,0.4,0.08mm Extra Fine @BBL X1C,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,standard,Pass,25.09,116
+Bambu Lab X1,0.4,0.08mm High Quality @BBL X1C,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,standard,Pass,25.10,116
+Bambu Lab X1,0.4,0.12mm Fine @BBL X1C,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,standard,Pass,17.69,77
+Bambu Lab X1,0.4,0.12mm High Quality @BBL X1C,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,standard,Pass,17.69,77
+Bambu Lab X1,0.4,0.16mm High Quality @BBL X1C,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,standard,Pass,14.53,59
+Bambu Lab X1,0.4,0.16mm Optimal @BBL X1C,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,standard,Pass,14.53,59
+Bambu Lab X1,0.4,0.20mm Strength @BBL X1C,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,standard,Pass,12.43,47
+Bambu Lab X1,0.4,0.24mm Draft @BBL X1C,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,standard,Pass,10.94,41
+Bambu Lab X1,0.4,0.28mm Extra Draft @BBL X1C,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,standard,Pass,9.68,35
+Bambu Lab X1,0.2,0.10mm Standard @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,standard,Pass,20.55,95
+Bambu Lab X1,0.2,0.06mm Standard @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,standard,Pass,32.16,158
+Bambu Lab X1,0.2,0.08mm Standard @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,standard,Pass,24.90,119
+Bambu Lab X1,0.2,0.12mm Standard @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,standard,Pass,17.46,80
+Bambu Lab X1,0.2,0.14mm Standard @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,standard,Pass,15.33,68
+Bambu Lab X1,0.2,0.06mm High Quality @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,standard,Pass,32.17,158
+Bambu Lab X1,0.2,0.08mm High Quality @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,standard,Pass,24.90,119
+Bambu Lab X1,0.2,0.10mm High Quality @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,standard,Pass,20.55,95
+Bambu Lab X1,0.6,0.30mm Standard @BBL X1 0.6 nozzle,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,standard,Pass,9.94,32
+Bambu Lab X1,0.6,0.18mm Standard @BBL X1C 0.6 nozzle,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,standard,Pass,13.23,50
+Bambu Lab X1,0.6,0.24mm Standard @BBL X1C 0.6 nozzle,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,standard,Pass,10.87,38
+Bambu Lab X1,0.6,0.36mm Standard @BBL X1C 0.6 nozzle,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,standard,Pass,8.67,26
+Bambu Lab X1,0.6,0.42mm Standard @BBL X1C 0.6 nozzle,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,standard,Pass,8.23,23
+Bambu Lab X1,0.6,0.30mm Strength @BBL X1C 0.6 nozzle,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,standard,Pass,10.24,32
+Bambu Lab X1,0.8,0.40mm Standard @BBL X1 0.8 nozzle,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,standard,Pass,8.60,23
+Bambu Lab X1,0.8,0.24mm Standard @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,standard,Pass,11.58,38
+Bambu Lab X1,0.8,0.32mm Standard @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,standard,Pass,9.95,29
+Bambu Lab X1,0.8,0.48mm Standard @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,standard,Pass,8.34,20
+Bambu Lab X1,0.8,0.56mm Standard @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,Bambu PLA Basic @BBL X1,standard,Pass,7.52,17
+Bambu Lab X1 Carbon,0.4,0.20mm Standard @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,standard,Pass,11.96,47
+Bambu Lab X1 Carbon,0.4,0.08mm Extra Fine @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,standard,Pass,25.09,116
+Bambu Lab X1 Carbon,0.4,0.08mm High Quality @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,standard,Pass,25.10,116
+Bambu Lab X1 Carbon,0.4,0.12mm Fine @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,standard,Pass,17.69,77
+Bambu Lab X1 Carbon,0.4,0.12mm High Quality @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,standard,Pass,17.69,77
+Bambu Lab X1 Carbon,0.4,0.16mm High Quality @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,standard,Pass,14.53,59
+Bambu Lab X1 Carbon,0.4,0.16mm Optimal @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,standard,Pass,14.53,59
+Bambu Lab X1 Carbon,0.4,0.20mm Strength @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,standard,Pass,12.43,47
+Bambu Lab X1 Carbon,0.4,0.24mm Draft @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,standard,Pass,10.94,41
+Bambu Lab X1 Carbon,0.4,0.28mm Extra Draft @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,standard,Pass,9.68,35
+Bambu Lab X1 Carbon,0.2,0.10mm Standard @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,standard,Pass,20.55,95
+Bambu Lab X1 Carbon,0.2,0.06mm Standard @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,standard,Pass,32.16,158
+Bambu Lab X1 Carbon,0.2,0.08mm Standard @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,standard,Pass,24.90,119
+Bambu Lab X1 Carbon,0.2,0.12mm Standard @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,standard,Pass,17.46,80
+Bambu Lab X1 Carbon,0.2,0.14mm Standard @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,standard,Pass,15.33,68
+Bambu Lab X1 Carbon,0.2,0.06mm High Quality @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,standard,Pass,32.17,158
+Bambu Lab X1 Carbon,0.2,0.08mm High Quality @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,standard,Pass,24.90,119
+Bambu Lab X1 Carbon,0.2,0.10mm High Quality @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,standard,Pass,20.55,95
+Bambu Lab X1 Carbon,0.6,0.30mm Standard @BBL X1C 0.6 nozzle,Bambu PLA Basic @BBL X1C 0.6 nozzle,Bambu PLA Basic @BBL X1C 0.6 nozzle,Bambu PLA Basic @BBL X1C 0.6 nozzle,Bambu PLA Basic @BBL X1C 0.6 nozzle,standard,Pass,9.94,32
+Bambu Lab X1 Carbon,0.6,0.18mm Standard @BBL X1C 0.6 nozzle,Bambu PLA Basic @BBL X1C 0.6 nozzle,Bambu PLA Basic @BBL X1C 0.6 nozzle,Bambu PLA Basic @BBL X1C 0.6 nozzle,Bambu PLA Basic @BBL X1C 0.6 nozzle,standard,Pass,13.23,50
+Bambu Lab X1 Carbon,0.6,0.24mm Standard @BBL X1C 0.6 nozzle,Bambu PLA Basic @BBL X1C 0.6 nozzle,Bambu PLA Basic @BBL X1C 0.6 nozzle,Bambu PLA Basic @BBL X1C 0.6 nozzle,Bambu PLA Basic @BBL X1C 0.6 nozzle,standard,Pass,10.87,38
+Bambu Lab X1 Carbon,0.6,0.36mm Standard @BBL X1C 0.6 nozzle,Bambu PLA Basic @BBL X1C 0.6 nozzle,Bambu PLA Basic @BBL X1C 0.6 nozzle,Bambu PLA Basic @BBL X1C 0.6 nozzle,Bambu PLA Basic @BBL X1C 0.6 nozzle,standard,Pass,8.67,26
+Bambu Lab X1 Carbon,0.6,0.42mm Standard @BBL X1C 0.6 nozzle,Bambu PLA Basic @BBL X1C 0.6 nozzle,Bambu PLA Basic @BBL X1C 0.6 nozzle,Bambu PLA Basic @BBL X1C 0.6 nozzle,Bambu PLA Basic @BBL X1C 0.6 nozzle,standard,Pass,8.23,23
+Bambu Lab X1 Carbon,0.6,0.30mm Strength @BBL X1C 0.6 nozzle,Bambu PLA Basic @BBL X1C 0.6 nozzle,Bambu PLA Basic @BBL X1C 0.6 nozzle,Bambu PLA Basic @BBL X1C 0.6 nozzle,Bambu PLA Basic @BBL X1C 0.6 nozzle,standard,Pass,10.24,32
+Bambu Lab X1 Carbon,0.8,0.40mm Standard @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,standard,Pass,8.60,23
+Bambu Lab X1 Carbon,0.8,0.24mm Standard @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,standard,Pass,11.58,38
+Bambu Lab X1 Carbon,0.8,0.32mm Standard @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,standard,Pass,9.95,29
+Bambu Lab X1 Carbon,0.8,0.48mm Standard @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,standard,Pass,8.34,20
+Bambu Lab X1 Carbon,0.8,0.56mm Standard @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,standard,Pass,7.52,17
+Bambu Lab X1E,0.4,0.20mm Standard @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,standard,Pass,12.23,47
+Bambu Lab X1E,0.4,0.08mm Extra Fine @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,standard,Pass,25.74,116
+Bambu Lab X1E,0.4,0.08mm High Quality @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,standard,Pass,25.75,116
+Bambu Lab X1E,0.4,0.12mm Fine @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,standard,Pass,18.12,77
+Bambu Lab X1E,0.4,0.12mm High Quality @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,standard,Pass,18.12,77
+Bambu Lab X1E,0.4,0.16mm High Quality @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,standard,Pass,14.87,59
+Bambu Lab X1E,0.4,0.16mm Optimal @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,standard,Pass,14.87,59
+Bambu Lab X1E,0.4,0.20mm Strength @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,standard,Pass,12.70,47
+Bambu Lab X1E,0.4,0.24mm Draft @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,standard,Pass,11.17,41
+Bambu Lab X1E,0.4,0.28mm Extra Draft @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,standard,Pass,9.88,35
+Bambu Lab X1E,0.2,0.10mm Standard @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,standard,Pass,21.11,95
+Bambu Lab X1E,0.2,0.06mm Standard @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,standard,Pass,33.07,158
+Bambu Lab X1E,0.2,0.08mm Standard @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,standard,Pass,25.59,119
+Bambu Lab X1E,0.2,0.12mm Standard @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,standard,Pass,17.94,80
+Bambu Lab X1E,0.2,0.14mm Standard @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,standard,Pass,15.74,68
+Bambu Lab X1E,0.2,0.06mm High Quality @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,standard,Pass,33.08,158
+Bambu Lab X1E,0.2,0.08mm High Quality @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,standard,Pass,25.59,119
+Bambu Lab X1E,0.2,0.10mm High Quality @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,Bambu PLA Basic @BBL X1C 0.2 nozzle,standard,Pass,21.12,95
+Bambu Lab X1E,0.6,0.30mm Standard @BBL X1C 0.6 nozzle,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,standard,Pass,10.15,32
+Bambu Lab X1E,0.6,0.18mm Standard @BBL X1C 0.6 nozzle,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,standard,Pass,13.55,50
+Bambu Lab X1E,0.6,0.24mm Standard @BBL X1C 0.6 nozzle,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,standard,Pass,11.11,38
+Bambu Lab X1E,0.6,0.36mm Standard @BBL X1C 0.6 nozzle,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,standard,Pass,8.85,26
+Bambu Lab X1E,0.6,0.42mm Standard @BBL X1C 0.6 nozzle,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,standard,Pass,8.40,23
+Bambu Lab X1E,0.6,0.30mm Strength @BBL X1C 0.6 nozzle,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,Bambu PLA Basic @BBL X1C,standard,Pass,10.46,32
+Bambu Lab X1E,0.8,0.40mm Standard @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,standard,Pass,8.76,23
+Bambu Lab X1E,0.8,0.24mm Standard @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,standard,Pass,11.83,38
+Bambu Lab X1E,0.8,0.32mm Standard @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,standard,Pass,10.15,29
+Bambu Lab X1E,0.8,0.48mm Standard @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,standard,Pass,8.49,20
+Bambu Lab X1E,0.8,0.56mm Standard @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,Bambu PLA Basic @BBL X1C 0.8 nozzle,standard,Pass,7.65,17
+Bambu Lab X2D,0.4,0.20mm Standard @BBL X2D,Bambu PLA Basic @BBL X2D 0.4 nozzle,Bambu PLA Basic @BBL X2D 0.4 nozzle,Bambu PLA Basic @BBL X2D 0.4 nozzle,Bambu PLA Basic @BBL X2D 0.4 nozzle,standard,Pass,9.03,47
+Bambu Lab X2D,0.4,0.16mm Standard @BBL X2D,Bambu PLA Basic @BBL X2D 0.4 nozzle,Bambu PLA Basic @BBL X2D 0.4 nozzle,Bambu PLA Basic @BBL X2D 0.4 nozzle,Bambu PLA Basic @BBL X2D 0.4 nozzle,standard,Pass,10.99,59
+Bambu Lab X2D,0.4,0.24mm Standard @BBL X2D,Bambu PLA Basic @BBL X2D 0.4 nozzle,Bambu PLA Basic @BBL X2D 0.4 nozzle,Bambu PLA Basic @BBL X2D 0.4 nozzle,Bambu PLA Basic @BBL X2D 0.4 nozzle,standard,Pass,8.40,41
+Bambu Lab X2D,0.4,0.08mm High Quality @BBL X2D,Bambu PLA Basic @BBL X2D 0.4 nozzle,Bambu PLA Basic @BBL X2D 0.4 nozzle,Bambu PLA Basic @BBL X2D 0.4 nozzle,Bambu PLA Basic @BBL X2D 0.4 nozzle,standard,Pass,18.91,116
+Bambu Lab X2D,0.4,0.12mm High Quality @BBL X2D,Bambu PLA Basic @BBL X2D 0.4 nozzle,Bambu PLA Basic @BBL X2D 0.4 nozzle,Bambu PLA Basic @BBL X2D 0.4 nozzle,Bambu PLA Basic @BBL X2D 0.4 nozzle,standard,Pass,13.09,77
+Bambu Lab X2D,0.4,0.16mm High Quality @BBL X2D,Bambu PLA Basic @BBL X2D 0.4 nozzle,Bambu PLA Basic @BBL X2D 0.4 nozzle,Bambu PLA Basic @BBL X2D 0.4 nozzle,Bambu PLA Basic @BBL X2D 0.4 nozzle,standard,Pass,10.99,59
+Bambu Lab X2D,0.4,0.20mm High Quality @BBL X2D,Bambu PLA Basic @BBL X2D 0.4 nozzle,Bambu PLA Basic @BBL X2D 0.4 nozzle,Bambu PLA Basic @BBL X2D 0.4 nozzle,Bambu PLA Basic @BBL X2D 0.4 nozzle,standard,Pass,8.88,47
+Bambu Lab X2D,0.2,0.10mm Standard @BBL X2D 0.2 nozzle,Bambu PLA Basic @BBL X2D 0.2 nozzle,Bambu PLA Basic @BBL X2D 0.2 nozzle,Bambu PLA Basic @BBL X2D 0.2 nozzle,Bambu PLA Basic @BBL X2D 0.2 nozzle,standard,Pass,14.99,95
+Bambu Lab X2D,0.2,0.08mm High Quality @BBL X2D 0.2 nozzle,Bambu PLA Basic @BBL X2D 0.2 nozzle,Bambu PLA Basic @BBL X2D 0.2 nozzle,Bambu PLA Basic @BBL X2D 0.2 nozzle,Bambu PLA Basic @BBL X2D 0.2 nozzle,standard,Pass,18.20,119
+Bambu Lab X2D,0.2,0.12mm Balanced Quality @BBL X2D 0.2 nozzle,Bambu PLA Basic @BBL X2D 0.2 nozzle,Bambu PLA Basic @BBL X2D 0.2 nozzle,Bambu PLA Basic @BBL X2D 0.2 nozzle,Bambu PLA Basic @BBL X2D 0.2 nozzle,standard,Pass,13.03,80
+Bambu Lab X2D,0.6,0.30mm Standard @BBL X2D 0.6 nozzle,Bambu PLA Basic @BBL X2D 0.6 nozzle,Bambu PLA Basic @BBL X2D 0.6 nozzle,Bambu PLA Basic @BBL X2D 0.6 nozzle,Bambu PLA Basic @BBL X2D 0.6 nozzle,standard,Pass,7.56,32
+Bambu Lab X2D,0.6,0.18mm Balanced Quality @BBL X2D 0.6 nozzle,Bambu PLA Basic @BBL X2D 0.6 nozzle,Bambu PLA Basic @BBL X2D 0.6 nozzle,Bambu PLA Basic @BBL X2D 0.6 nozzle,Bambu PLA Basic @BBL X2D 0.6 nozzle,standard,Pass,9.99,50
+Bambu Lab X2D,0.6,0.24mm Balanced Quality @BBL X2D 0.6 nozzle,Bambu PLA Basic @BBL X2D 0.6 nozzle,Bambu PLA Basic @BBL X2D 0.6 nozzle,Bambu PLA Basic @BBL X2D 0.6 nozzle,Bambu PLA Basic @BBL X2D 0.6 nozzle,standard,Pass,8.09,38
+Bambu Lab X2D,0.8,0.40mm Standard @BBL X2D 0.8 nozzle,Bambu PLA Basic @BBL X2D 0.8 nozzle,Bambu PLA Basic @BBL X2D 0.8 nozzle,Bambu PLA Basic @BBL X2D 0.8 nozzle,Bambu PLA Basic @BBL X2D 0.8 nozzle,standard,Pass,6.65,23
+Bambu Lab X2D,0.8,0.24mm Balanced Quality @BBL X2D 0.8 nozzle,Bambu PLA Basic @BBL X2D 0.8 nozzle,Bambu PLA Basic @BBL X2D 0.8 nozzle,Bambu PLA Basic @BBL X2D 0.8 nozzle,Bambu PLA Basic @BBL X2D 0.8 nozzle,standard,Pass,8.90,38
+Bambu Lab X2D,0.8,0.32mm Balanced Quality @BBL X2D 0.8 nozzle,Bambu PLA Basic @BBL X2D 0.8 nozzle,Bambu PLA Basic @BBL X2D 0.8 nozzle,Bambu PLA Basic @BBL X2D 0.8 nozzle,Bambu PLA Basic @BBL X2D 0.8 nozzle,standard,Pass,7.48,29
+Flashforge Creator 5,0.4,0.20mm Standard @FF C5,Flashforge PLA Basic @FF C5,Flashforge PLA Basic @FF C5,Flashforge PLA Basic @FF C5,Flashforge PLA Basic @FF C5,standard,Pass,5.07,48
+Flashforge Creator 5,0.4,0.12mm Standard @FF C5,Flashforge PLA Basic @FF C5,Flashforge PLA Basic @FF C5,Flashforge PLA Basic @FF C5,Flashforge PLA Basic @FF C5,standard,Pass,5.69,78
+Flashforge Creator 5,0.4,0.24mm Standard @FF C5,Flashforge PLA Basic @FF C5,Flashforge PLA Basic @FF C5,Flashforge PLA Basic @FF C5,Flashforge PLA Basic @FF C5,standard,Pass,4.87,39
+Flashforge Creator 5,0.6,0.30mm Standard @FF C5 0.6 nozzle,Flashforge PLA Basic @FF C5,Flashforge PLA Basic @FF C5,Flashforge PLA Basic @FF C5,Flashforge PLA Basic @FF C5,standard,Pass,4.95,33
+Flashforge Creator 5,0.6,0.18mm Standard @FF C5 0.6 nozzle,Flashforge PLA Basic @FF C5,Flashforge PLA Basic @FF C5,Flashforge PLA Basic @FF C5,Flashforge PLA Basic @FF C5,standard,Pass,5.96,51
+Flashforge Creator 5,0.6,0.42mm Standard @FF C5 0.6 nozzle,Flashforge PLA Basic @FF C5,Flashforge PLA Basic @FF C5,Flashforge PLA Basic @FF C5,Flashforge PLA Basic @FF C5,standard,Pass,4.41,24
+Flashforge Creator 5,0.8,0.4mm Standard @FF C5 0.8 nozzle,Flashforge PLA Basic @FF C5,Flashforge PLA Basic @FF C5,Flashforge PLA Basic @FF C5,Flashforge PLA Basic @FF C5,standard,Pass,5.24,24
+Flashforge Creator 5,0.8,0.32mm Standard @FF C5 0.8 nozzle,Flashforge PLA Basic @FF C5,Flashforge PLA Basic @FF C5,Flashforge PLA Basic @FF C5,Flashforge PLA Basic @FF C5,standard,Pass,5.71,30
+Flashforge Creator 5,0.8,0.48mm Standard @FF C5 0.8 nozzle,Flashforge PLA Basic @FF C5,Flashforge PLA Basic @FF C5,Flashforge PLA Basic @FF C5,Flashforge PLA Basic @FF C5,standard,Pass,5.08,21
+Flashforge Creator 5 Pro,0.4,0.20mm Standard @FF C5,Flashforge PLA Basic @FF C5P,Flashforge PLA Basic @FF C5P,Flashforge PLA Basic @FF C5P,Flashforge PLA Basic @FF C5P,standard,Pass,5.07,48
+Flashforge Creator 5 Pro,0.4,0.12mm Standard @FF C5,Flashforge PLA Basic @FF C5P,Flashforge PLA Basic @FF C5P,Flashforge PLA Basic @FF C5P,Flashforge PLA Basic @FF C5P,standard,Pass,5.70,78
+Flashforge Creator 5 Pro,0.4,0.24mm Standard @FF C5,Flashforge PLA Basic @FF C5P,Flashforge PLA Basic @FF C5P,Flashforge PLA Basic @FF C5P,Flashforge PLA Basic @FF C5P,standard,Pass,4.87,39
+Flashforge Creator 5 Pro,0.6,0.30mm Standard @FF C5 0.6 nozzle,Flashforge PLA Basic @FF C5P,Flashforge PLA Basic @FF C5P,Flashforge PLA Basic @FF C5P,Flashforge PLA Basic @FF C5P,standard,Pass,4.95,33
+Flashforge Creator 5 Pro,0.6,0.18mm Standard @FF C5 0.6 nozzle,Flashforge PLA Basic @FF C5P,Flashforge PLA Basic @FF C5P,Flashforge PLA Basic @FF C5P,Flashforge PLA Basic @FF C5P,standard,Pass,5.96,51
+Flashforge Creator 5 Pro,0.6,0.42mm Standard @FF C5 0.6 nozzle,Flashforge PLA Basic @FF C5P,Flashforge PLA Basic @FF C5P,Flashforge PLA Basic @FF C5P,Flashforge PLA Basic @FF C5P,standard,Pass,4.43,24
+Flashforge Creator 5 Pro,0.8,0.4mm Standard @FF C5 0.8 nozzle,Flashforge PLA Basic @FF C5P,Flashforge PLA Basic @FF C5P,Flashforge PLA Basic @FF C5P,Flashforge PLA Basic @FF C5P,standard,Pass,5.24,24
+Flashforge Creator 5 Pro,0.8,0.32mm Standard @FF C5 0.8 nozzle,Flashforge PLA Basic @FF C5P,Flashforge PLA Basic @FF C5P,Flashforge PLA Basic @FF C5P,Flashforge PLA Basic @FF C5P,standard,Pass,5.71,30
+Flashforge Creator 5 Pro,0.8,0.48mm Standard @FF C5 0.8 nozzle,Flashforge PLA Basic @FF C5P,Flashforge PLA Basic @FF C5P,Flashforge PLA Basic @FF C5P,Flashforge PLA Basic @FF C5P,standard,Pass,5.09,21

@@ -1,0 +1,649 @@
+ID,Nozzle mm,Process,Colors,Layout,Strategy,Hidden area,Changes,No room,Minimum room mm3,Example fits,Example fallback changes
+1,0.4,0.20mm Standard @FF AD5X,2,One flat,standard,Sparse,20,9,0,0,20
+1,0.4,0.20mm Standard @FF AD5X,2,One flat,standard,Include internal,20,3,0,6,14
+2,0.4,0.20mm Standard @FF AD5X,2,One flat,off,Sparse,20,9,0,0,20
+2,0.4,0.20mm Standard @FF AD5X,2,One flat,off,Include internal,20,3,0,6,14
+3,0.4,0.20mm Standard @FF AD5X,2,One flat,inside,Sparse,20,9,0,0,20
+3,0.4,0.20mm Standard @FF AD5X,2,One flat,inside,Include internal,20,3,0,6,14
+4,0.4,0.20mm Standard @FF AD5X,2,Four flat,standard,Sparse,20,8,0,0,20
+4,0.4,0.20mm Standard @FF AD5X,2,Four flat,standard,Include internal,20,3,0,6,14
+5,0.4,0.20mm Standard @FF AD5X,2,Four flat,off,Sparse,20,8,0,0,20
+5,0.4,0.20mm Standard @FF AD5X,2,Four flat,off,Include internal,20,3,0,6,14
+6,0.4,0.20mm Standard @FF AD5X,2,Four flat,inside,Sparse,20,9,0,0,20
+6,0.4,0.20mm Standard @FF AD5X,2,Four flat,inside,Include internal,20,3,0,6,14
+7,0.4,0.20mm Standard @FF AD5X,2,Four on edge,standard,Sparse,1,0,2.284633,0,1
+7,0.4,0.20mm Standard @FF AD5X,2,Four on edge,standard,Include internal,1,0,2.284633,0,1
+8,0.4,0.20mm Standard @FF AD5X,2,Four on edge,off,Sparse,1,0,2.284633,0,1
+8,0.4,0.20mm Standard @FF AD5X,2,Four on edge,off,Include internal,1,0,2.284633,0,1
+9,0.4,0.20mm Standard @FF AD5X,2,Four on edge,inside,Sparse,1,0,2.284633,0,1
+9,0.4,0.20mm Standard @FF AD5X,2,Four on edge,inside,Include internal,1,0,2.284633,0,1
+10,0.4,0.20mm Standard @FF AD5X,3,One flat,standard,Sparse,40,18,0,2,38
+10,0.4,0.20mm Standard @FF AD5X,3,One flat,standard,Include internal,40,6,0,14,26
+11,0.4,0.20mm Standard @FF AD5X,3,One flat,off,Sparse,40,18,0,2,38
+11,0.4,0.20mm Standard @FF AD5X,3,One flat,off,Include internal,40,6,0,14,26
+12,0.4,0.20mm Standard @FF AD5X,3,One flat,inside,Sparse,40,17,0,2,38
+12,0.4,0.20mm Standard @FF AD5X,3,One flat,inside,Include internal,40,6,0,14,26
+13,0.4,0.20mm Standard @FF AD5X,3,Four flat,standard,Sparse,40,16,0,2,38
+13,0.4,0.20mm Standard @FF AD5X,3,Four flat,standard,Include internal,40,6,0,14,26
+14,0.4,0.20mm Standard @FF AD5X,3,Four flat,off,Sparse,40,16,0,2,38
+14,0.4,0.20mm Standard @FF AD5X,3,Four flat,off,Include internal,40,6,0,14,26
+15,0.4,0.20mm Standard @FF AD5X,3,Four flat,inside,Sparse,40,18,0,2,38
+15,0.4,0.20mm Standard @FF AD5X,3,Four flat,inside,Include internal,40,6,0,14,26
+16,0.4,0.20mm Standard @FF AD5X,3,Four on edge,standard,Sparse,2,0,2.284633,0,2
+16,0.4,0.20mm Standard @FF AD5X,3,Four on edge,standard,Include internal,2,0,2.284633,0,2
+17,0.4,0.20mm Standard @FF AD5X,3,Four on edge,off,Sparse,2,0,2.284633,0,2
+17,0.4,0.20mm Standard @FF AD5X,3,Four on edge,off,Include internal,2,0,2.284633,0,2
+18,0.4,0.20mm Standard @FF AD5X,3,Four on edge,inside,Sparse,2,0,2.202469,0,2
+18,0.4,0.20mm Standard @FF AD5X,3,Four on edge,inside,Include internal,2,0,2.202469,0,2
+19,0.4,0.20mm Standard @FF AD5X,4,One flat,standard,Sparse,60,26,0,0,60
+19,0.4,0.20mm Standard @FF AD5X,4,One flat,standard,Include internal,60,9,0,18,42
+20,0.4,0.20mm Standard @FF AD5X,4,One flat,off,Sparse,60,26,0,0,60
+20,0.4,0.20mm Standard @FF AD5X,4,One flat,off,Include internal,60,9,0,18,42
+21,0.4,0.20mm Standard @FF AD5X,4,One flat,inside,Sparse,60,25,0,0,60
+21,0.4,0.20mm Standard @FF AD5X,4,One flat,inside,Include internal,60,9,0,18,42
+22,0.4,0.20mm Standard @FF AD5X,4,Four flat,standard,Sparse,60,24,0,0,60
+22,0.4,0.20mm Standard @FF AD5X,4,Four flat,standard,Include internal,60,9,0,18,42
+23,0.4,0.20mm Standard @FF AD5X,4,Four flat,off,Sparse,60,24,0,0,60
+23,0.4,0.20mm Standard @FF AD5X,4,Four flat,off,Include internal,60,9,0,18,42
+24,0.4,0.20mm Standard @FF AD5X,4,Four flat,inside,Sparse,60,27,0,0,60
+24,0.4,0.20mm Standard @FF AD5X,4,Four flat,inside,Include internal,60,9,0,18,42
+25,0.4,0.20mm Standard @FF AD5X,4,Four on edge,standard,Sparse,3,0,2.235084,0,3
+25,0.4,0.20mm Standard @FF AD5X,4,Four on edge,standard,Include internal,3,0,2.235084,0,3
+26,0.4,0.20mm Standard @FF AD5X,4,Four on edge,off,Sparse,3,0,2.235084,0,3
+26,0.4,0.20mm Standard @FF AD5X,4,Four on edge,off,Include internal,3,0,2.235084,0,3
+27,0.4,0.20mm Standard @FF AD5X,4,Four on edge,inside,Sparse,3,0,2.202469,0,3
+27,0.4,0.20mm Standard @FF AD5X,4,Four on edge,inside,Include internal,3,0,2.202469,0,3
+28,0.4,0.16mm Standard @FF AD5X,2,One flat,standard,Sparse,25,10,0,0,25
+28,0.4,0.16mm Standard @FF AD5X,2,One flat,standard,Include internal,25,3,0,8,17
+29,0.4,0.16mm Standard @FF AD5X,2,One flat,off,Sparse,25,10,0,0,25
+29,0.4,0.16mm Standard @FF AD5X,2,One flat,off,Include internal,25,3,0,8,17
+30,0.4,0.16mm Standard @FF AD5X,2,One flat,inside,Sparse,25,11,0,0,25
+30,0.4,0.16mm Standard @FF AD5X,2,One flat,inside,Include internal,25,3,0,8,17
+31,0.4,0.16mm Standard @FF AD5X,2,Four flat,standard,Sparse,25,10,0,0,25
+31,0.4,0.16mm Standard @FF AD5X,2,Four flat,standard,Include internal,25,3,0,8,17
+32,0.4,0.16mm Standard @FF AD5X,2,Four flat,off,Sparse,25,10,0,0,25
+32,0.4,0.16mm Standard @FF AD5X,2,Four flat,off,Include internal,25,3,0,8,17
+33,0.4,0.16mm Standard @FF AD5X,2,Four flat,inside,Sparse,25,11,0,0,25
+33,0.4,0.16mm Standard @FF AD5X,2,Four flat,inside,Include internal,25,3,0,8,17
+34,0.4,0.16mm Standard @FF AD5X,2,Four on edge,standard,Sparse,1,0,1.848339,0,1
+34,0.4,0.16mm Standard @FF AD5X,2,Four on edge,standard,Include internal,1,0,1.848339,0,1
+35,0.4,0.16mm Standard @FF AD5X,2,Four on edge,off,Sparse,1,0,1.848339,0,1
+35,0.4,0.16mm Standard @FF AD5X,2,Four on edge,off,Include internal,1,0,1.848339,0,1
+36,0.4,0.16mm Standard @FF AD5X,2,Four on edge,inside,Sparse,1,0,1.848339,0,1
+36,0.4,0.16mm Standard @FF AD5X,2,Four on edge,inside,Include internal,1,0,1.848339,0,1
+37,0.4,0.16mm Standard @FF AD5X,3,One flat,standard,Sparse,50,21,0,0,50
+37,0.4,0.16mm Standard @FF AD5X,3,One flat,standard,Include internal,50,6,0,15,35
+38,0.4,0.16mm Standard @FF AD5X,3,One flat,off,Sparse,50,21,0,0,50
+38,0.4,0.16mm Standard @FF AD5X,3,One flat,off,Include internal,50,6,0,15,35
+39,0.4,0.16mm Standard @FF AD5X,3,One flat,inside,Sparse,50,21,0,0,50
+39,0.4,0.16mm Standard @FF AD5X,3,One flat,inside,Include internal,50,6,0,15,35
+40,0.4,0.16mm Standard @FF AD5X,3,Four flat,standard,Sparse,50,20,0,0,50
+40,0.4,0.16mm Standard @FF AD5X,3,Four flat,standard,Include internal,50,6,0,16,34
+41,0.4,0.16mm Standard @FF AD5X,3,Four flat,off,Sparse,50,20,0,0,50
+41,0.4,0.16mm Standard @FF AD5X,3,Four flat,off,Include internal,50,6,0,16,34
+42,0.4,0.16mm Standard @FF AD5X,3,Four flat,inside,Sparse,50,22,0,0,50
+42,0.4,0.16mm Standard @FF AD5X,3,Four flat,inside,Include internal,50,6,0,16,34
+43,0.4,0.16mm Standard @FF AD5X,3,Four on edge,standard,Sparse,2,0,1.848339,0,2
+43,0.4,0.16mm Standard @FF AD5X,3,Four on edge,standard,Include internal,2,0,1.848339,0,2
+44,0.4,0.16mm Standard @FF AD5X,3,Four on edge,off,Sparse,2,0,1.848339,0,2
+44,0.4,0.16mm Standard @FF AD5X,3,Four on edge,off,Include internal,2,0,1.848339,0,2
+45,0.4,0.16mm Standard @FF AD5X,3,Four on edge,inside,Sparse,2,0,1.848339,0,2
+45,0.4,0.16mm Standard @FF AD5X,3,Four on edge,inside,Include internal,2,0,1.848339,0,2
+46,0.4,0.16mm Standard @FF AD5X,4,One flat,standard,Sparse,75,32,0,0,75
+46,0.4,0.16mm Standard @FF AD5X,4,One flat,standard,Include internal,75,9,0,22,53
+47,0.4,0.16mm Standard @FF AD5X,4,One flat,off,Sparse,75,32,0,0,75
+47,0.4,0.16mm Standard @FF AD5X,4,One flat,off,Include internal,75,9,0,22,53
+48,0.4,0.16mm Standard @FF AD5X,4,One flat,inside,Sparse,75,32,0,0,75
+48,0.4,0.16mm Standard @FF AD5X,4,One flat,inside,Include internal,75,9,0,23,52
+49,0.4,0.16mm Standard @FF AD5X,4,Four flat,standard,Sparse,75,30,0,0,75
+49,0.4,0.16mm Standard @FF AD5X,4,Four flat,standard,Include internal,75,9,0,24,51
+50,0.4,0.16mm Standard @FF AD5X,4,Four flat,off,Sparse,75,30,0,0,75
+50,0.4,0.16mm Standard @FF AD5X,4,Four flat,off,Include internal,75,9,0,24,51
+51,0.4,0.16mm Standard @FF AD5X,4,Four flat,inside,Sparse,75,33,0,0,75
+51,0.4,0.16mm Standard @FF AD5X,4,Four flat,inside,Include internal,75,9,0,24,51
+52,0.4,0.16mm Standard @FF AD5X,4,Four on edge,standard,Sparse,3,0,1.780823,0,3
+52,0.4,0.16mm Standard @FF AD5X,4,Four on edge,standard,Include internal,3,0,1.780823,0,3
+53,0.4,0.16mm Standard @FF AD5X,4,Four on edge,off,Sparse,3,0,1.780823,0,3
+53,0.4,0.16mm Standard @FF AD5X,4,Four on edge,off,Include internal,3,0,1.780823,0,3
+54,0.4,0.16mm Standard @FF AD5X,4,Four on edge,inside,Sparse,3,0,1.848339,0,3
+54,0.4,0.16mm Standard @FF AD5X,4,Four on edge,inside,Include internal,3,0,1.848339,0,3
+55,0.4,0.24mm Draft @FF AD5X,2,One flat,standard,Sparse,17,9,0,8,9
+55,0.4,0.24mm Draft @FF AD5X,2,One flat,standard,Include internal,17,3,0,14,3
+56,0.4,0.24mm Draft @FF AD5X,2,One flat,off,Sparse,17,9,0,8,9
+56,0.4,0.24mm Draft @FF AD5X,2,One flat,off,Include internal,17,3,0,14,3
+57,0.4,0.24mm Draft @FF AD5X,2,One flat,inside,Sparse,17,8,0,9,8
+57,0.4,0.24mm Draft @FF AD5X,2,One flat,inside,Include internal,17,3,0,14,3
+58,0.4,0.24mm Draft @FF AD5X,2,Four flat,standard,Sparse,17,8,0,9,8
+58,0.4,0.24mm Draft @FF AD5X,2,Four flat,standard,Include internal,17,3,0,14,3
+59,0.4,0.24mm Draft @FF AD5X,2,Four flat,off,Sparse,17,8,0,9,8
+59,0.4,0.24mm Draft @FF AD5X,2,Four flat,off,Include internal,17,3,0,14,3
+60,0.4,0.24mm Draft @FF AD5X,2,Four flat,inside,Sparse,17,9,0,8,9
+60,0.4,0.24mm Draft @FF AD5X,2,Four flat,inside,Include internal,17,3,0,14,3
+61,0.4,0.24mm Draft @FF AD5X,2,Four on edge,standard,Sparse,1,0,2.657355,0,1
+61,0.4,0.24mm Draft @FF AD5X,2,Four on edge,standard,Include internal,1,0,2.657355,0,1
+62,0.4,0.24mm Draft @FF AD5X,2,Four on edge,off,Sparse,1,0,2.657355,0,1
+62,0.4,0.24mm Draft @FF AD5X,2,Four on edge,off,Include internal,1,0,2.657355,0,1
+63,0.4,0.24mm Draft @FF AD5X,2,Four on edge,inside,Sparse,1,0,2.657331,0,1
+63,0.4,0.24mm Draft @FF AD5X,2,Four on edge,inside,Include internal,1,0,2.657331,0,1
+64,0.4,0.24mm Draft @FF AD5X,3,One flat,standard,Sparse,34,17,0,17,17
+64,0.4,0.24mm Draft @FF AD5X,3,One flat,standard,Include internal,34,6,0,28,6
+65,0.4,0.24mm Draft @FF AD5X,3,One flat,off,Sparse,34,17,0,17,17
+65,0.4,0.24mm Draft @FF AD5X,3,One flat,off,Include internal,34,6,0,28,6
+66,0.4,0.24mm Draft @FF AD5X,3,One flat,inside,Sparse,34,16,0,18,16
+66,0.4,0.24mm Draft @FF AD5X,3,One flat,inside,Include internal,34,6,0,28,6
+67,0.4,0.24mm Draft @FF AD5X,3,Four flat,standard,Sparse,34,16,0,18,16
+67,0.4,0.24mm Draft @FF AD5X,3,Four flat,standard,Include internal,34,6,0,28,6
+68,0.4,0.24mm Draft @FF AD5X,3,Four flat,off,Sparse,34,16,0,18,16
+68,0.4,0.24mm Draft @FF AD5X,3,Four flat,off,Include internal,34,6,0,28,6
+69,0.4,0.24mm Draft @FF AD5X,3,Four flat,inside,Sparse,34,18,0,16,18
+69,0.4,0.24mm Draft @FF AD5X,3,Four flat,inside,Include internal,34,6,0,28,6
+70,0.4,0.24mm Draft @FF AD5X,3,Four on edge,standard,Sparse,2,0,2.361867,0,2
+70,0.4,0.24mm Draft @FF AD5X,3,Four on edge,standard,Include internal,2,0,2.361867,0,2
+71,0.4,0.24mm Draft @FF AD5X,3,Four on edge,off,Sparse,2,0,2.361867,0,2
+71,0.4,0.24mm Draft @FF AD5X,3,Four on edge,off,Include internal,2,0,2.361867,0,2
+72,0.4,0.24mm Draft @FF AD5X,3,Four on edge,inside,Sparse,2,0,2.361674,0,2
+72,0.4,0.24mm Draft @FF AD5X,3,Four on edge,inside,Include internal,2,0,2.361674,0,2
+73,0.4,0.24mm Draft @FF AD5X,4,One flat,standard,Sparse,51,27,0,10,41
+73,0.4,0.24mm Draft @FF AD5X,4,One flat,standard,Include internal,51,9,0,28,23
+74,0.4,0.24mm Draft @FF AD5X,4,One flat,off,Sparse,51,27,0,10,41
+74,0.4,0.24mm Draft @FF AD5X,4,One flat,off,Include internal,51,9,0,28,23
+75,0.4,0.24mm Draft @FF AD5X,4,One flat,inside,Sparse,51,25,0,19,32
+75,0.4,0.24mm Draft @FF AD5X,4,One flat,inside,Include internal,51,9,0,35,16
+76,0.4,0.24mm Draft @FF AD5X,4,Four flat,standard,Sparse,51,24,0,27,24
+76,0.4,0.24mm Draft @FF AD5X,4,Four flat,standard,Include internal,51,9,0,42,9
+77,0.4,0.24mm Draft @FF AD5X,4,Four flat,off,Sparse,51,24,0,27,24
+77,0.4,0.24mm Draft @FF AD5X,4,Four flat,off,Include internal,51,9,0,42,9
+78,0.4,0.24mm Draft @FF AD5X,4,Four flat,inside,Sparse,51,27,0,24,27
+78,0.4,0.24mm Draft @FF AD5X,4,Four flat,inside,Include internal,51,9,0,42,9
+79,0.4,0.24mm Draft @FF AD5X,4,Four on edge,standard,Sparse,3,0,2.361867,0,3
+79,0.4,0.24mm Draft @FF AD5X,4,Four on edge,standard,Include internal,3,0,2.361867,0,3
+80,0.4,0.24mm Draft @FF AD5X,4,Four on edge,off,Sparse,3,0,2.361867,0,3
+80,0.4,0.24mm Draft @FF AD5X,4,Four on edge,off,Include internal,3,0,2.361867,0,3
+81,0.4,0.24mm Draft @FF AD5X,4,Four on edge,inside,Sparse,3,0,2.361674,0,3
+81,0.4,0.24mm Draft @FF AD5X,4,Four on edge,inside,Include internal,3,0,2.361674,0,3
+82,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,2,One flat,standard,Sparse,33,12,0,0,33
+82,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,2,One flat,standard,Include internal,33,3,0,8,25
+83,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,2,One flat,off,Sparse,33,12,0,0,33
+83,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,2,One flat,off,Include internal,33,3,0,8,25
+84,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,2,One flat,inside,Sparse,33,11,0,0,33
+84,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,2,One flat,inside,Include internal,33,3,0,8,25
+85,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,2,Four flat,standard,Sparse,33,12,0,0,33
+85,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,2,Four flat,standard,Include internal,33,3,0,8,25
+86,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,2,Four flat,off,Sparse,33,12,0,0,33
+86,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,2,Four flat,off,Include internal,33,3,0,8,25
+87,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,2,Four flat,inside,Sparse,33,12,0,0,33
+87,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,2,Four flat,inside,Include internal,33,3,0,8,25
+88,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,2,Four on edge,standard,Sparse,1,0,1.165576,0,1
+88,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,2,Four on edge,standard,Include internal,1,0,1.165576,0,1
+89,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,2,Four on edge,off,Sparse,1,0,1.165576,0,1
+89,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,2,Four on edge,off,Include internal,1,0,1.165576,0,1
+90,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,2,Four on edge,inside,Sparse,1,0,1.165576,0,1
+90,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,2,Four on edge,inside,Include internal,1,0,1.165576,0,1
+91,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,3,One flat,standard,Sparse,66,23,0,0,66
+91,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,3,One flat,standard,Include internal,66,6,0,16,50
+92,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,3,One flat,off,Sparse,66,23,0,0,66
+92,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,3,One flat,off,Include internal,66,6,0,16,50
+93,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,3,One flat,inside,Sparse,66,22,0,0,66
+93,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,3,One flat,inside,Include internal,66,6,0,16,50
+94,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,3,Four flat,standard,Sparse,66,22,0,0,66
+94,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,3,Four flat,standard,Include internal,66,6,0,16,50
+95,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,3,Four flat,off,Sparse,66,22,0,0,66
+95,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,3,Four flat,off,Include internal,66,6,0,16,50
+96,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,3,Four flat,inside,Sparse,66,24,0,0,66
+96,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,3,Four flat,inside,Include internal,66,6,0,16,50
+97,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,3,Four on edge,standard,Sparse,2,0,1.059912,0,2
+97,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,3,Four on edge,standard,Include internal,2,0,1.059912,0,2
+98,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,3,Four on edge,off,Sparse,2,0,1.059912,0,2
+98,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,3,Four on edge,off,Include internal,2,0,1.059912,0,2
+99,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,3,Four on edge,inside,Sparse,2,0,1.016159,0,2
+99,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,3,Four on edge,inside,Include internal,2,0,1.016159,0,2
+100,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,4,One flat,standard,Sparse,99,36,0,0,99
+100,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,4,One flat,standard,Include internal,99,9,0,24,75
+101,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,4,One flat,off,Sparse,99,36,0,0,99
+101,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,4,One flat,off,Include internal,99,9,0,24,75
+102,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,4,One flat,inside,Sparse,99,34,0,0,99
+102,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,4,One flat,inside,Include internal,99,9,0,24,75
+103,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,4,Four flat,standard,Sparse,99,34,0,0,99
+103,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,4,Four flat,standard,Include internal,99,9,0,24,75
+104,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,4,Four flat,off,Sparse,99,34,0,0,99
+104,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,4,Four flat,off,Include internal,99,9,0,24,75
+105,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,4,Four flat,inside,Sparse,99,36,0,0,99
+105,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,4,Four flat,inside,Include internal,99,9,0,24,75
+106,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,4,Four on edge,standard,Sparse,3,0,1.059912,0,3
+106,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,4,Four on edge,standard,Include internal,3,0,1.059912,0,3
+107,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,4,Four on edge,off,Sparse,3,0,1.059912,0,3
+107,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,4,Four on edge,off,Include internal,3,0,1.059912,0,3
+108,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,4,Four on edge,inside,Sparse,3,0,1.016159,0,3
+108,0.25,0.12mm Standard @FF AD5X 0.25 nozzle,4,Four on edge,inside,Include internal,3,0,1.016159,0,3
+109,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,2,One flat,standard,Sparse,39,13,0,0,39
+109,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,2,One flat,standard,Include internal,39,3,0,9,30
+110,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,2,One flat,off,Sparse,39,13,0,0,39
+110,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,2,One flat,off,Include internal,39,3,0,9,30
+111,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,2,One flat,inside,Sparse,39,13,0,0,39
+111,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,2,One flat,inside,Include internal,39,3,0,9,30
+112,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,2,Four flat,standard,Sparse,39,12,0,0,39
+112,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,2,Four flat,standard,Include internal,39,3,0,9,30
+113,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,2,Four flat,off,Sparse,39,12,0,0,39
+113,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,2,Four flat,off,Include internal,39,3,0,9,30
+114,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,2,Four flat,inside,Sparse,39,13,0,0,39
+114,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,2,Four flat,inside,Include internal,39,3,0,9,30
+115,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,2,Four on edge,standard,Sparse,1,0,0.975318,0,1
+115,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,2,Four on edge,standard,Include internal,1,0,0.975318,0,1
+116,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,2,Four on edge,off,Sparse,1,0,0.975318,0,1
+116,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,2,Four on edge,off,Include internal,1,0,0.975318,0,1
+117,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,2,Four on edge,inside,Sparse,1,0,0.975318,0,1
+117,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,2,Four on edge,inside,Include internal,1,0,0.975318,0,1
+118,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,3,One flat,standard,Sparse,78,26,0,0,78
+118,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,3,One flat,standard,Include internal,78,6,0,18,60
+119,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,3,One flat,off,Sparse,78,26,0,0,78
+119,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,3,One flat,off,Include internal,78,6,0,18,60
+120,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,3,One flat,inside,Sparse,78,25,0,0,78
+120,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,3,One flat,inside,Include internal,78,6,0,18,60
+121,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,3,Four flat,standard,Sparse,78,24,0,0,78
+121,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,3,Four flat,standard,Include internal,78,6,0,18,60
+122,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,3,Four flat,off,Sparse,78,24,0,0,78
+122,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,3,Four flat,off,Include internal,78,6,0,18,60
+123,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,3,Four flat,inside,Sparse,78,26,0,0,78
+123,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,3,Four flat,inside,Include internal,78,6,0,18,60
+124,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,3,Four on edge,standard,Sparse,2,0,0.89729,0,2
+124,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,3,Four on edge,standard,Include internal,2,0,0.89729,0,2
+125,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,3,Four on edge,off,Sparse,2,0,0.89729,0,2
+125,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,3,Four on edge,off,Include internal,2,0,0.89729,0,2
+126,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,3,Four on edge,inside,Sparse,2,0,0.975318,0,2
+126,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,3,Four on edge,inside,Include internal,2,0,0.975318,0,2
+127,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,4,One flat,standard,Sparse,117,38,0,0,117
+127,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,4,One flat,standard,Include internal,117,9,0,27,90
+128,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,4,One flat,off,Sparse,117,38,0,0,117
+128,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,4,One flat,off,Include internal,117,9,0,27,90
+129,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,4,One flat,inside,Sparse,117,37,0,0,117
+129,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,4,One flat,inside,Include internal,117,9,0,27,90
+130,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,4,Four flat,standard,Sparse,117,36,0,0,117
+130,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,4,Four flat,standard,Include internal,117,9,0,27,90
+131,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,4,Four flat,off,Sparse,117,36,0,0,117
+131,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,4,Four flat,off,Include internal,117,9,0,27,90
+132,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,4,Four flat,inside,Sparse,117,39,0,0,117
+132,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,4,Four flat,inside,Include internal,117,9,0,27,90
+133,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,4,Four on edge,standard,Sparse,3,0,0.89729,0,3
+133,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,4,Four on edge,standard,Include internal,3,0,0.89729,0,3
+134,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,4,Four on edge,off,Sparse,3,0,0.89729,0,3
+134,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,4,Four on edge,off,Include internal,3,0,0.89729,0,3
+135,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,4,Four on edge,inside,Sparse,3,0,0.975318,0,3
+135,0.25,0.10mm Standard @FF AD5X 0.25 nozzle,4,Four on edge,inside,Include internal,3,0,0.975318,0,3
+136,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,2,One flat,standard,Sparse,28,12,0,0,28
+136,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,2,One flat,standard,Include internal,28,3,0,8,20
+137,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,2,One flat,off,Sparse,28,12,0,0,28
+137,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,2,One flat,off,Include internal,28,3,0,8,20
+138,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,2,One flat,inside,Sparse,28,12,0,0,28
+138,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,2,One flat,inside,Include internal,28,3,0,8,20
+139,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,2,Four flat,standard,Sparse,28,11,0,0,28
+139,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,2,Four flat,standard,Include internal,28,3,0,8,20
+140,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,2,Four flat,off,Sparse,28,11,0,0,28
+140,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,2,Four flat,off,Include internal,28,3,0,8,20
+141,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,2,Four flat,inside,Sparse,28,12,0,0,28
+141,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,2,Four flat,inside,Include internal,28,3,0,8,20
+142,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,2,Four on edge,standard,Sparse,1,0,1.339983,0,1
+142,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,2,Four on edge,standard,Include internal,1,0,1.339983,0,1
+143,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,2,Four on edge,off,Sparse,1,0,1.339983,0,1
+143,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,2,Four on edge,off,Include internal,1,0,1.339983,0,1
+144,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,2,Four on edge,inside,Sparse,1,0,1.339983,0,1
+144,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,2,Four on edge,inside,Include internal,1,0,1.339983,0,1
+145,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,3,One flat,standard,Sparse,56,24,0,0,56
+145,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,3,One flat,standard,Include internal,56,6,0,16,40
+146,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,3,One flat,off,Sparse,56,24,0,0,56
+146,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,3,One flat,off,Include internal,56,6,0,16,40
+147,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,3,One flat,inside,Sparse,56,23,0,0,56
+147,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,3,One flat,inside,Include internal,56,6,0,16,40
+148,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,3,Four flat,standard,Sparse,56,22,0,0,56
+148,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,3,Four flat,standard,Include internal,56,6,0,16,40
+149,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,3,Four flat,off,Sparse,56,22,0,0,56
+149,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,3,Four flat,off,Include internal,56,6,0,16,40
+150,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,3,Four flat,inside,Sparse,56,24,0,0,56
+150,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,3,Four flat,inside,Include internal,56,6,0,16,40
+151,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,3,Four on edge,standard,Sparse,2,0,1.329856,0,2
+151,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,3,Four on edge,standard,Include internal,2,0,1.329856,0,2
+152,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,3,Four on edge,off,Sparse,2,0,1.329856,0,2
+152,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,3,Four on edge,off,Include internal,2,0,1.329856,0,2
+153,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,3,Four on edge,inside,Sparse,2,0,1.339934,0,2
+153,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,3,Four on edge,inside,Include internal,2,0,1.339934,0,2
+154,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,4,One flat,standard,Sparse,84,35,0,0,84
+154,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,4,One flat,standard,Include internal,84,9,0,24,60
+155,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,4,One flat,off,Sparse,84,35,0,0,84
+155,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,4,One flat,off,Include internal,84,9,0,24,60
+156,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,4,One flat,inside,Sparse,84,34,0,0,84
+156,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,4,One flat,inside,Include internal,84,9,0,24,60
+157,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,4,Four flat,standard,Sparse,84,33,0,0,84
+157,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,4,Four flat,standard,Include internal,84,9,0,24,60
+158,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,4,Four flat,off,Sparse,84,33,0,0,84
+158,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,4,Four flat,off,Include internal,84,9,0,24,60
+159,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,4,Four flat,inside,Sparse,84,36,0,0,84
+159,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,4,Four flat,inside,Include internal,84,9,0,24,60
+160,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,4,Four on edge,standard,Sparse,3,0,1.166947,0,3
+160,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,4,Four on edge,standard,Include internal,3,0,1.166947,0,3
+161,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,4,Four on edge,off,Sparse,3,0,1.166947,0,3
+161,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,4,Four on edge,off,Include internal,3,0,1.166947,0,3
+162,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,4,Four on edge,inside,Sparse,3,0,1.214403,0,3
+162,0.25,0.14mm Standard @FF AD5X 0.25 nozzle,4,Four on edge,inside,Include internal,3,0,1.214403,0,3
+163,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,2,One flat,standard,Sparse,13,8,0,4,9
+163,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,2,One flat,standard,Include internal,13,3,0,10,3
+164,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,2,One flat,off,Sparse,13,8,0,4,9
+164,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,2,One flat,off,Include internal,13,3,0,10,3
+165,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,2,One flat,inside,Sparse,13,9,0,4,9
+165,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,2,One flat,inside,Include internal,13,3,0,10,3
+166,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,2,Four flat,standard,Sparse,13,8,0,4,9
+166,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,2,Four flat,standard,Include internal,13,3,0,10,3
+167,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,2,Four flat,off,Sparse,13,8,0,4,9
+167,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,2,Four flat,off,Include internal,13,3,0,10,3
+168,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,2,Four flat,inside,Sparse,13,9,0,4,9
+168,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,2,Four flat,inside,Include internal,13,3,0,10,3
+169,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,2,Four on edge,standard,Sparse,1,0,3.47164,0,1
+169,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,2,Four on edge,standard,Include internal,1,0,3.47164,0,1
+170,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,2,Four on edge,off,Sparse,1,0,3.47164,0,1
+170,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,2,Four on edge,off,Include internal,1,0,3.47164,0,1
+171,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,2,Four on edge,inside,Sparse,1,0,3.441405,0,1
+171,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,2,Four on edge,inside,Include internal,1,0,3.441405,0,1
+172,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,3,One flat,standard,Sparse,26,17,0,9,17
+172,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,3,One flat,standard,Include internal,26,6,0,20,6
+173,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,3,One flat,off,Sparse,26,17,0,9,17
+173,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,3,One flat,off,Include internal,26,6,0,20,6
+174,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,3,One flat,inside,Sparse,26,17,0,8,18
+174,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,3,One flat,inside,Include internal,26,6,0,20,6
+175,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,3,Four flat,standard,Sparse,26,16,0,9,17
+175,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,3,Four flat,standard,Include internal,26,6,0,20,6
+176,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,3,Four flat,off,Sparse,26,16,0,9,17
+176,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,3,Four flat,off,Include internal,26,6,0,20,6
+177,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,3,Four flat,inside,Sparse,26,18,0,8,18
+177,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,3,Four flat,inside,Include internal,26,6,0,20,6
+178,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,3,Four on edge,standard,Sparse,2,0,3.441405,0,2
+178,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,3,Four on edge,standard,Include internal,2,0,3.441405,0,2
+179,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,3,Four on edge,off,Sparse,2,0,3.441405,0,2
+179,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,3,Four on edge,off,Include internal,2,0,3.441405,0,2
+180,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,3,Four on edge,inside,Sparse,2,0,3.441405,0,2
+180,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,3,Four on edge,inside,Include internal,2,0,3.441405,0,2
+181,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,4,One flat,standard,Sparse,39,26,0,13,26
+181,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,4,One flat,standard,Include internal,39,9,0,30,9
+182,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,4,One flat,off,Sparse,39,26,0,13,26
+182,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,4,One flat,off,Include internal,39,9,0,30,9
+183,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,4,One flat,inside,Sparse,39,26,0,12,27
+183,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,4,One flat,inside,Include internal,39,9,0,30,9
+184,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,4,Four flat,standard,Sparse,39,24,0,14,25
+184,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,4,Four flat,standard,Include internal,39,9,0,30,9
+185,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,4,Four flat,off,Sparse,39,24,0,14,25
+185,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,4,Four flat,off,Include internal,39,9,0,30,9
+186,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,4,Four flat,inside,Sparse,39,27,0,12,27
+186,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,4,Four flat,inside,Include internal,39,9,0,30,9
+187,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,4,Four on edge,standard,Sparse,3,0,3.441405,0,3
+187,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,4,Four on edge,standard,Include internal,3,0,3.441405,0,3
+188,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,4,Four on edge,off,Sparse,3,0,3.441405,0,3
+188,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,4,Four on edge,off,Include internal,3,0,3.441405,0,3
+189,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,4,Four on edge,inside,Sparse,3,0,3.441405,0,3
+189,0.6,0.30mm Standard @FF AD5X 0.6 nozzle,4,Four on edge,inside,Include internal,3,0,3.441405,0,3
+190,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,2,One flat,standard,Sparse,22,9,0,0,22
+190,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,2,One flat,standard,Include internal,22,3,0,7,15
+191,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,2,One flat,off,Sparse,22,9,0,0,22
+191,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,2,One flat,off,Include internal,22,3,0,7,15
+192,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,2,One flat,inside,Sparse,22,10,0,0,22
+192,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,2,One flat,inside,Include internal,22,3,0,7,15
+193,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,2,Four flat,standard,Sparse,22,9,0,0,22
+193,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,2,Four flat,standard,Include internal,22,3,0,7,15
+194,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,2,Four flat,off,Sparse,22,9,0,0,22
+194,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,2,Four flat,off,Include internal,22,3,0,7,15
+195,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,2,Four flat,inside,Sparse,22,10,0,0,22
+195,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,2,Four flat,inside,Include internal,22,3,0,7,15
+196,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,2,Four on edge,standard,Sparse,1,0,2.777403,0,1
+196,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,2,Four on edge,standard,Include internal,1,0,2.777403,0,1
+197,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,2,Four on edge,off,Sparse,1,0,2.777403,0,1
+197,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,2,Four on edge,off,Include internal,1,0,2.777403,0,1
+198,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,2,Four on edge,inside,Sparse,1,0,2.338487,0,1
+198,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,2,Four on edge,inside,Include internal,1,0,2.338487,0,1
+199,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,3,One flat,standard,Sparse,44,19,0,0,44
+199,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,3,One flat,standard,Include internal,44,6,0,14,30
+200,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,3,One flat,off,Sparse,44,19,0,0,44
+200,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,3,One flat,off,Include internal,44,6,0,14,30
+201,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,3,One flat,inside,Sparse,44,18,0,0,44
+201,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,3,One flat,inside,Include internal,44,6,0,14,30
+202,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,3,Four flat,standard,Sparse,44,18,0,0,44
+202,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,3,Four flat,standard,Include internal,44,6,0,14,30
+203,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,3,Four flat,off,Sparse,44,18,0,0,44
+203,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,3,Four flat,off,Include internal,44,6,0,14,30
+204,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,3,Four flat,inside,Sparse,44,20,0,0,44
+204,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,3,Four flat,inside,Include internal,44,6,0,14,30
+205,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,3,Four on edge,standard,Sparse,2,0,2.290117,0,2
+205,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,3,Four on edge,standard,Include internal,2,0,2.290117,0,2
+206,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,3,Four on edge,off,Sparse,2,0,2.290117,0,2
+206,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,3,Four on edge,off,Include internal,2,0,2.290117,0,2
+207,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,3,Four on edge,inside,Sparse,2,0,2.338487,0,2
+207,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,3,Four on edge,inside,Include internal,2,0,2.338487,0,2
+208,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,4,One flat,standard,Sparse,66,29,0,0,66
+208,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,4,One flat,standard,Include internal,66,9,0,21,45
+209,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,4,One flat,off,Sparse,66,29,0,0,66
+209,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,4,One flat,off,Include internal,66,9,0,21,45
+210,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,4,One flat,inside,Sparse,66,29,0,0,66
+210,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,4,One flat,inside,Include internal,66,9,0,21,45
+211,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,4,Four flat,standard,Sparse,66,27,0,0,66
+211,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,4,Four flat,standard,Include internal,66,9,0,21,45
+212,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,4,Four flat,off,Sparse,66,27,0,0,66
+212,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,4,Four flat,off,Include internal,66,9,0,21,45
+213,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,4,Four flat,inside,Sparse,66,30,0,0,66
+213,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,4,Four flat,inside,Include internal,66,9,0,21,45
+214,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,4,Four on edge,standard,Sparse,3,0,2.290117,0,3
+214,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,4,Four on edge,standard,Include internal,3,0,2.290117,0,3
+215,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,4,Four on edge,off,Sparse,3,0,2.290117,0,3
+215,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,4,Four on edge,off,Include internal,3,0,2.290117,0,3
+216,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,4,Four on edge,inside,Sparse,3,0,2.21755,0,3
+216,0.6,0.18mm Fine @FF AD5X 0.6 nozzle,4,Four on edge,inside,Include internal,3,0,2.21755,0,3
+217,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,2,One flat,standard,Sparse,9,8,0,1,8
+217,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,2,One flat,standard,Include internal,9,3,0,6,3
+218,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,2,One flat,off,Sparse,9,8,0,1,8
+218,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,2,One flat,off,Include internal,9,3,0,6,3
+219,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,2,One flat,inside,Sparse,9,8,0,1,8
+219,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,2,One flat,inside,Include internal,9,3,0,6,3
+220,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,2,Four flat,standard,Sparse,9,8,0,1,8
+220,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,2,Four flat,standard,Include internal,9,3,0,6,3
+221,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,2,Four flat,off,Sparse,9,8,0,1,8
+221,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,2,Four flat,off,Include internal,9,3,0,6,3
+222,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,2,Four flat,inside,Sparse,9,9,0,0,9
+222,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,2,Four flat,inside,Include internal,9,3,0,6,3
+223,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,2,Four on edge,standard,Sparse,1,0,4.445971,0,1
+223,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,2,Four on edge,standard,Include internal,1,0,4.445971,0,1
+224,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,2,Four on edge,off,Sparse,1,0,4.445971,0,1
+224,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,2,Four on edge,off,Include internal,1,0,4.445971,0,1
+225,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,2,Four on edge,inside,Sparse,1,0,4.445947,0,1
+225,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,2,Four on edge,inside,Include internal,1,0,4.445947,0,1
+226,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,3,One flat,standard,Sparse,18,17,0,1,17
+226,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,3,One flat,standard,Include internal,18,6,0,12,6
+227,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,3,One flat,off,Sparse,18,17,0,1,17
+227,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,3,One flat,off,Include internal,18,6,0,12,6
+228,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,3,One flat,inside,Sparse,18,16,0,2,16
+228,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,3,One flat,inside,Include internal,18,6,0,12,6
+229,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,3,Four flat,standard,Sparse,18,16,0,2,16
+229,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,3,Four flat,standard,Include internal,18,6,0,12,6
+230,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,3,Four flat,off,Sparse,18,16,0,2,16
+230,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,3,Four flat,off,Include internal,18,6,0,12,6
+231,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,3,Four flat,inside,Sparse,18,18,0,0,18
+231,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,3,Four flat,inside,Include internal,18,6,0,12,6
+232,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,3,Four on edge,standard,Sparse,2,0,4.445971,0,2
+232,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,3,Four on edge,standard,Include internal,2,0,4.445971,0,2
+233,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,3,Four on edge,off,Sparse,2,0,4.445971,0,2
+233,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,3,Four on edge,off,Include internal,2,0,4.445971,0,2
+234,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,3,Four on edge,inside,Sparse,2,0,4.214222,0,2
+234,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,3,Four on edge,inside,Include internal,2,0,4.214222,0,2
+235,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,4,One flat,standard,Sparse,27,26,0,1,26
+235,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,4,One flat,standard,Include internal,27,9,0,18,9
+236,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,4,One flat,off,Sparse,27,26,0,1,26
+236,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,4,One flat,off,Include internal,27,9,0,18,9
+237,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,4,One flat,inside,Sparse,27,26,0,1,26
+237,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,4,One flat,inside,Include internal,27,9,0,18,9
+238,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,4,Four flat,standard,Sparse,27,24,0,3,24
+238,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,4,Four flat,standard,Include internal,27,9,0,18,9
+239,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,4,Four flat,off,Sparse,27,24,0,3,24
+239,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,4,Four flat,off,Include internal,27,9,0,18,9
+240,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,4,Four flat,inside,Sparse,27,27,0,0,27
+240,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,4,Four flat,inside,Include internal,27,9,0,18,9
+241,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,4,Four on edge,standard,Sparse,3,0,4.120536,0,3
+241,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,4,Four on edge,standard,Include internal,3,0,4.120536,0,3
+242,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,4,Four on edge,off,Sparse,3,0,4.120536,0,3
+242,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,4,Four on edge,off,Include internal,3,0,4.120536,0,3
+243,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,4,Four on edge,inside,Sparse,3,0,4.214222,0,3
+243,0.6,0.42mm Draft @FF AD5X 0.6 nozzle,4,Four on edge,inside,Include internal,3,0,4.214222,0,3
+244,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,2,One flat,standard,Sparse,10,8,0,2,8
+244,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,2,One flat,standard,Include internal,10,3,0,7,3
+245,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,2,One flat,off,Sparse,10,8,0,2,8
+245,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,2,One flat,off,Include internal,10,3,0,7,3
+246,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,2,One flat,inside,Sparse,10,7,0,3,7
+246,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,2,One flat,inside,Include internal,10,3,0,7,3
+247,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,2,Four flat,standard,Sparse,10,8,0,2,8
+247,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,2,Four flat,standard,Include internal,10,3,0,7,3
+248,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,2,Four flat,off,Sparse,10,8,0,2,8
+248,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,2,Four flat,off,Include internal,10,3,0,7,3
+249,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,2,Four flat,inside,Sparse,10,8,0,2,8
+249,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,2,Four flat,inside,Include internal,10,3,0,7,3
+250,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,2,Four on edge,standard,Sparse,1,1,0,0,1
+250,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,2,Four on edge,standard,Include internal,1,1,0,0,1
+251,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,2,Four on edge,off,Sparse,1,1,0,0,1
+251,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,2,Four on edge,off,Include internal,1,1,0,0,1
+252,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,2,Four on edge,inside,Sparse,1,1,0,0,1
+252,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,2,Four on edge,inside,Include internal,1,1,0,0,1
+253,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,3,One flat,standard,Sparse,20,15,0,5,15
+253,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,3,One flat,standard,Include internal,20,6,0,14,6
+254,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,3,One flat,off,Sparse,20,15,0,5,15
+254,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,3,One flat,off,Include internal,20,6,0,14,6
+255,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,3,One flat,inside,Sparse,20,14,0,6,14
+255,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,3,One flat,inside,Include internal,20,6,0,14,6
+256,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,3,Four flat,standard,Sparse,20,14,0,6,14
+256,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,3,Four flat,standard,Include internal,20,6,0,14,6
+257,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,3,Four flat,off,Sparse,20,14,0,6,14
+257,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,3,Four flat,off,Include internal,20,6,0,14,6
+258,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,3,Four flat,inside,Sparse,20,16,0,4,16
+258,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,3,Four flat,inside,Include internal,20,6,0,14,6
+259,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,3,Four on edge,standard,Sparse,2,2,0,0,2
+259,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,3,Four on edge,standard,Include internal,2,2,0,0,2
+260,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,3,Four on edge,off,Sparse,2,2,0,0,2
+260,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,3,Four on edge,off,Include internal,2,2,0,0,2
+261,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,3,Four on edge,inside,Sparse,2,2,0,0,2
+261,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,3,Four on edge,inside,Include internal,2,2,0,0,2
+262,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,4,One flat,standard,Sparse,30,23,0,7,23
+262,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,4,One flat,standard,Include internal,30,9,0,21,9
+263,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,4,One flat,off,Sparse,30,23,0,7,23
+263,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,4,One flat,off,Include internal,30,9,0,21,9
+264,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,4,One flat,inside,Sparse,30,23,0,7,23
+264,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,4,One flat,inside,Include internal,30,9,0,21,9
+265,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,4,Four flat,standard,Sparse,30,21,0,9,21
+265,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,4,Four flat,standard,Include internal,30,9,0,21,9
+266,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,4,Four flat,off,Sparse,30,21,0,9,21
+266,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,4,Four flat,off,Include internal,30,9,0,21,9
+267,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,4,Four flat,inside,Sparse,30,24,0,6,24
+267,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,4,Four flat,inside,Include internal,30,9,0,21,9
+268,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,4,Four on edge,standard,Sparse,3,3,0,0,3
+268,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,4,Four on edge,standard,Include internal,3,3,0,0,3
+269,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,4,Four on edge,off,Sparse,3,3,0,0,3
+269,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,4,Four on edge,off,Include internal,3,3,0,0,3
+270,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,4,Four on edge,inside,Sparse,3,3,0,0,3
+270,0.8,0.40mm Standard @FF AD5X 0.8 nozzle,4,Four on edge,inside,Include internal,3,3,0,0,3
+271,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,2,One flat,standard,Sparse,16,6,0,9,7
+271,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,2,One flat,standard,Include internal,16,3,0,13,3
+272,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,2,One flat,off,Sparse,16,6,0,9,7
+272,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,2,One flat,off,Include internal,16,3,0,13,3
+273,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,2,One flat,inside,Sparse,16,6,0,9,7
+273,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,2,One flat,inside,Include internal,16,3,0,13,3
+274,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,2,Four flat,standard,Sparse,16,6,0,5,11
+274,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,2,Four flat,standard,Include internal,16,3,0,9,7
+275,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,2,Four flat,off,Sparse,16,6,0,5,11
+275,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,2,Four flat,off,Include internal,16,3,0,9,7
+276,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,2,Four flat,inside,Sparse,16,7,0,5,11
+276,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,2,Four flat,inside,Include internal,16,3,0,9,7
+277,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,2,Four on edge,standard,Sparse,1,1,0,0,1
+277,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,2,Four on edge,standard,Include internal,1,1,0,0,1
+278,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,2,Four on edge,off,Sparse,1,1,0,0,1
+278,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,2,Four on edge,off,Include internal,1,1,0,0,1
+279,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,2,Four on edge,inside,Sparse,1,1,0,0,1
+279,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,2,Four on edge,inside,Include internal,1,1,0,0,1
+280,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,3,One flat,standard,Sparse,32,13,0,5,27
+280,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,3,One flat,standard,Include internal,32,6,0,13,19
+281,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,3,One flat,off,Sparse,32,13,0,5,27
+281,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,3,One flat,off,Include internal,32,6,0,13,19
+282,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,3,One flat,inside,Sparse,32,12,0,4,28
+282,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,3,One flat,inside,Include internal,32,6,0,12,20
+283,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,3,Four flat,standard,Sparse,32,12,0,15,17
+283,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,3,Four flat,standard,Include internal,32,6,0,23,9
+284,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,3,Four flat,off,Sparse,32,12,0,15,17
+284,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,3,Four flat,off,Include internal,32,6,0,23,9
+285,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,3,Four flat,inside,Sparse,32,14,0,16,16
+285,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,3,Four flat,inside,Include internal,32,6,0,24,8
+286,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,3,Four on edge,standard,Sparse,2,2,0,0,2
+286,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,3,Four on edge,standard,Include internal,2,2,0,0,2
+287,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,3,Four on edge,off,Sparse,2,2,0,0,2
+287,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,3,Four on edge,off,Include internal,2,2,0,0,2
+288,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,3,Four on edge,inside,Sparse,2,2,0,0,2
+288,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,3,Four on edge,inside,Include internal,2,2,0,0,2
+289,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,4,One flat,standard,Sparse,48,21,0,27,21
+289,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,4,One flat,standard,Include internal,48,9,0,39,9
+290,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,4,One flat,off,Sparse,48,21,0,27,21
+290,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,4,One flat,off,Include internal,48,9,0,39,9
+291,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,4,One flat,inside,Sparse,48,20,0,27,21
+291,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,4,One flat,inside,Include internal,48,9,0,39,9
+292,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,4,Four flat,standard,Sparse,48,18,0,16,32
+292,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,4,Four flat,standard,Include internal,48,9,0,28,20
+293,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,4,Four flat,off,Sparse,48,18,0,16,32
+293,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,4,Four flat,off,Include internal,48,9,0,28,20
+294,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,4,Four flat,inside,Sparse,48,21,0,15,33
+294,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,4,Four flat,inside,Include internal,48,9,0,27,21
+295,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,4,Four on edge,standard,Sparse,3,3,0,0,3
+295,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,4,Four on edge,standard,Include internal,3,3,0,0,3
+296,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,4,Four on edge,off,Sparse,3,3,0,0,3
+296,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,4,Four on edge,off,Include internal,3,3,0,0,3
+297,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,4,Four on edge,inside,Sparse,3,3,0,0,3
+297,0.8,0.24mm Fine @FF AD5X 0.8 nozzle,4,Four on edge,inside,Include internal,3,3,0,0,3
+298,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,2,One flat,standard,Sparse,7,7,0,0,7
+298,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,2,One flat,standard,Include internal,7,3,0,4,3
+299,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,2,One flat,off,Sparse,7,7,0,0,7
+299,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,2,One flat,off,Include internal,7,3,0,4,3
+300,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,2,One flat,inside,Sparse,7,7,0,0,7
+300,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,2,One flat,inside,Include internal,7,3,0,4,3
+301,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,2,Four flat,standard,Sparse,7,6,0,1,6
+301,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,2,Four flat,standard,Include internal,7,3,0,4,3
+302,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,2,Four flat,off,Sparse,7,6,0,1,6
+302,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,2,Four flat,off,Include internal,7,3,0,4,3
+303,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,2,Four flat,inside,Sparse,7,7,0,0,7
+303,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,2,Four flat,inside,Include internal,7,3,0,4,3
+304,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,2,Four on edge,standard,Sparse,1,1,0,0,1
+304,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,2,Four on edge,standard,Include internal,1,1,0,0,1
+305,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,2,Four on edge,off,Sparse,1,1,0,0,1
+305,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,2,Four on edge,off,Include internal,1,1,0,0,1
+306,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,2,Four on edge,inside,Sparse,1,1,0,0,1
+306,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,2,Four on edge,inside,Include internal,1,1,0,0,1
+307,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,3,One flat,standard,Sparse,14,14,0,0,14
+307,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,3,One flat,standard,Include internal,14,6,0,8,6
+308,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,3,One flat,off,Sparse,14,14,0,0,14
+308,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,3,One flat,off,Include internal,14,6,0,8,6
+309,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,3,One flat,inside,Sparse,14,13,0,1,13
+309,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,3,One flat,inside,Include internal,14,6,0,8,6
+310,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,3,Four flat,standard,Sparse,14,12,0,2,12
+310,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,3,Four flat,standard,Include internal,14,6,0,8,6
+311,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,3,Four flat,off,Sparse,14,12,0,2,12
+311,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,3,Four flat,off,Include internal,14,6,0,8,6
+312,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,3,Four flat,inside,Sparse,14,14,0,0,14
+312,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,3,Four flat,inside,Include internal,14,6,0,8,6
+313,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,3,Four on edge,standard,Sparse,2,2,0,0,2
+313,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,3,Four on edge,standard,Include internal,2,2,0,0,2
+314,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,3,Four on edge,off,Sparse,2,2,0,0,2
+314,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,3,Four on edge,off,Include internal,2,2,0,0,2
+315,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,3,Four on edge,inside,Sparse,2,2,0,0,2
+315,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,3,Four on edge,inside,Include internal,2,2,0,0,2
+316,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,4,One flat,standard,Sparse,21,20,0,1,20
+316,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,4,One flat,standard,Include internal,21,9,0,12,9
+317,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,4,One flat,off,Sparse,21,20,0,1,20
+317,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,4,One flat,off,Include internal,21,9,0,12,9
+318,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,4,One flat,inside,Sparse,21,19,0,2,19
+318,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,4,One flat,inside,Include internal,21,9,0,12,9
+319,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,4,Four flat,standard,Sparse,21,18,0,3,18
+319,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,4,Four flat,standard,Include internal,21,9,0,12,9
+320,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,4,Four flat,off,Sparse,21,18,0,3,18
+320,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,4,Four flat,off,Include internal,21,9,0,12,9
+321,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,4,Four flat,inside,Sparse,21,21,0,0,21
+321,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,4,Four flat,inside,Include internal,21,9,0,12,9
+322,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,4,Four on edge,standard,Sparse,3,3,0,0,3
+322,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,4,Four on edge,standard,Include internal,3,3,0,0,3
+323,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,4,Four on edge,off,Sparse,3,3,0,0,3
+323,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,4,Four on edge,off,Include internal,3,3,0,0,3
+324,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,4,Four on edge,inside,Sparse,3,3,0,0,3
+324,0.8,0.56mm Draft @FF AD5X 0.8 nozzle,4,Four on edge,inside,Include internal,3,3,0,0,3

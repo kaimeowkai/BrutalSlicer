@@ -1,0 +1,605 @@
+BRUTAL SLICER     /     Windows local preview 0.7.0
+
+Start with Design & slice for the original AD5X quick workflow. The default
+remains 0.4 mm PLA. Your original acceleration values still apply. For a
+different printer or more settings, select Profiles.
+
+USING LESS PLA ON AN AD5X
+
+For a single multicolor part, start with Profiles > Find fewer color
+changes. The app slices all six bed faces with the selected tower mode.
+Each successful result goes to Queue. Rank them by switches, material,
+time or bed contact. Select Preview before considering a print.
+
+To try it on a new plate, choose Design & slice > Test plate > Color
+changes. Use the AD5X hardware plan and match your installed nozzle.
+A stripe along the side of a model can become a horizontal band on
+another face. Rotating a painted detail can also add changes. Check
+contact, overhangs, strength, surface finish, brims and supports.
+The contact estimate counts coplanar model faces. It omits support
+and brim. The steep area is a projected estimate. It cannot test
+adhesion or predict which features need support.
+
+Need several copies? Choose Share color changes or Batch top row.
+Two local slices compare one copy with 2–16 copies on one plate.
+Both use the selected bed face, the current design and current settings.
+The app checks for a path in each color in each copy. It cannot check
+all collisions, stringing or real bed clearance.
+
+To avoid all in-print changes on pieces you can assemble, use One plate
+per color. Zero inset keeps exact dimensions. Optional XY inset trims
+each edge of straight extrusions, including outside edges and holes.
+The selected base stays full size. Each color gets an independent plate
+with its own meshes, matching profile and the color moved to channel 1.
+The original stays in your project. Choose Slice selected to skip it.
+Check each spool before use. Separate jobs can still prime at startup.
+Some parts need glue or supports. Check for enclosed shapes and tiny
+details before printing.
+
+In Manage colors, merge identical channels when color, head, nozzle,
+saved settings and notes all match. Replace a color moves all solids
+and paint on this plate to the new channel. Undo restores the change.
+These tools cannot switch on automatic spool backup.
+
+PREVIEW AND MEASUREMENT
+
+Open Color change planner > Measure chute waste after a completed job.
+Enter only its chute scraps and subtract included startup or end waste.
+The tower is already in sliced mass. Per-printer rates use total grams
+divided by total switches for this nozzle. Review uses that rate if
+available. Use average shares it with the comparison and Queue fields.
+Mass cannot tell you how much filament stays inside a cut nozzle.
+
+Test early changes models a cut before the current switch. Expand the
+infill summary to see the available space even without measurements.
+Lead is outgoing filament feed in mm before the first tint. Blend is
+mixed plastic in cubic mm from first tint to clean color. Lead error
+allows earlier or later onset. Test values and the example are temporary.
+Choose Fits in infill and click Cut, First tint or Clean. Focus in 3D
+centers a marker. Timing returns to the previous selection.
+
+This is a simulation. The optional internal solid estimate can show through thin skins.
+The app never moves a tool selection, replaces
+a firmware command or turns off IFS purging. The default is a standard
+tower. On stock firmware a towerless slice can still purge at the chute.
+
+OPTIONAL Z-MOD PREPARATION
+
+Profiles > Z-Mod preparation checks an existing local archive or, if
+you choose Download & verify on PC, contacts GitHub. It accepts only
+the reviewed AD5X archive with its expected digest and byte count. It
+does not install, update, extract, reset, write USB media, or select a
+factory image. Matching a checksum does not prove hardware compatibility.
+The first install involves manual factory preparation, USB media, power
+cycles and calibration. Review the project guide before deciding.
+https://github.com/ghzserg/zmod/blob/main/docs/en/Setup.md
+https://github.com/ghzserg/zmod/blob/main/docs/en/AD5X.md
+
+
+FIND TOOLS QUICKLY
+
+Press Ctrl+K or choose Find. Search "extruder speed", "pitch", "tower",
+"layer height" or any process key. Use the arrow keys and Enter. A search
+result takes you to the tool or setting. No print starts from Find.
+
+BUILD PLATES
+In Design & slice, use Plates to duplicate the current plate, add an
+empty plate, rename or reorder plates, or open a different one for
+editing. A project holds up to 20 plates. Ctrl+C and Ctrl+V copy parts
+between plates. Match the destination palette before pasting colors.
+Each plate has separate undo history while the project is open. Select
+Use in Design under Profiles for a plate-specific printer, nozzle, bed,
+process and shared filament. Save design (Ctrl+S) keeps all plates
+together. Each plate can have a different printer. Opening a saved
+project replaces the current project. Save first if you need a copy.
+
+Slice all plates processes the project in plate order. Remove or fill
+blank plates first. A failed or stopped batch leaves completed jobs in
+Queue and returns you to the original edit. The Stop slicing control
+only stops the current local slice. It cannot stop a live printer.
+
+IMPORT AND MEASURE
+Open / import can read printable 3MF geometry, units, instances, plate
+assignments and supported material channels. Choose a plate and parts.
+Imported toolpaths, scripts and custom process settings are ignored.
+Inspect the import warnings and confirm the colors. Some face painting,
+textures and modifiers cannot be reconstructed. Use Queue to open an
+already sliced 3MF for printing. The 3MF geometry limit is 32 MB and
+700,000 triangles. Use the original design file for editable history.
+
+Measure (Q) shows distance in millimeters and inches, XYZ differences
+and the acute angle between the two surface planes. Click two points,
+then click again to measure another pair. The points stay attached as
+you orbit with the right mouse button. Hold Alt to skip vertex snapping.
+
+CUT A REMAINDER
+Open the original printable geometry at the exact scale and orientation
+used for printing. Select Cut, then Print the remaining height. Enter
+the finished height measured from the top of the bed, for example 50 mm.
+Keep the high side and check the preview. Cut design places the top on
+the bed as a separate piece for joining later. This does not resume a job
+on top of a part already in the printer. Check the first layer, contact
+area, supports and fit before printing the new piece on an empty bed.
+Cut can also divide a design along X or Y or lay its cut faces flat.
+It converts all printable features to meshes by color, including holes.
+Undo returns to the editable features. Save a copy before cutting.
+
+PARTS AND PATTERNS
+Select a part and choose Layout, or right-click and choose Repeat pattern.
+Set grid pitch in mm, or select Circular pattern, enter the center, radius
+and count, and choose whether copies rotate around the center. Counts
+include the original. Repeat can include a group or a hole. Linear pattern
+also accepts a step in Z. Arrange independent parts moves every solid to
+the bed using a rectangular packing estimate. It separates stacked parts.
+Keep assemblies together with the group tools. For suitable meshes, use
+right-click > Mesh tools > Separate by color & shell to make disconnected
+pieces independent. Enclosed cavities may prevent separation.
+Tinted red bed zones mark reserved regions from the profile. Verify that
+supports, brim and tower fit too. The design check covers the model only.
+
+TEXT AND LOGOS
+Select a flat-topped solid and choose Text. Type up to four lines. Raise,
+engrave, or inlay the letters flush in a second color. Offsets refer to
+the solid's bounding-box center. Check for gaps on curved surfaces.
+Right-click the letters to edit them. SVG accepts filled shapes and paths
+up to 512 KB. Convert live text, strokes and references to outlines first.
+Inspect narrow strokes in Preview at your actual nozzle and layer height.
+
+TEST PLATES
+Use Test plate to create editable samples on their own plate. Choose
+color transitions, pin clearance, thread fit, first-layer squares, bridge
+spans or a dimensional cube and wall. Compare the physical sample before
+applying settings to a long job. Check first-layer height in the slicer.
+The color sample starts with a standard tower. Its purpose is to compare
+visible transitions. It cannot determine a cutter distance by itself.
+
+PROFILES AND MATERIALS
+Under Profiles, Compare shows the differences between the current shared
+settings and another installed preset, saved recipe or .brutalpreset.
+Check only the settings you want to copy. The printer, nozzle, bed,
+process and base filament stay selected. Compare uses the first applicable
+tool. Export current writes shared settings for the same machine and
+nozzle. Save a .brutal project to keep the plate and individual stocks.
+Use Filament by color for an individual PLA preset, overrides and local
+favorites for each channel. Color-specific edits take priority. Check
+the nozzle and temperature range for every roll. An offline preset result
+does not prove a material is suitable for the physical nozzle.
+
+COLOR CHANGE PLANNER
+In Preview select Color change planner. Choose an ordered pair and save
+measured filament lead in mm and blend volume in cubic mm. Black to white
+can need a different amount than white to black. Choose another direction
+to set it separately. The table shows how much uninterrupted sparse infill
+is available immediately after each switch. Use Inspect to visit a switch.
+Compare prime towers evaluates all three AD5X strategies using
+the same measurements. Temporary test values can fill missing pairs.
+Both fit means that the preceding run is long enough and the new run
+starts with sufficient sparse infill. It does not predict perfect color,
+change a tool command, or turn off the printer's own purge cycle.
+
+LAYER ANALYSIS AND BATCH COSTS
+Preview > Layer analysis shows estimates by layer. Enter a height in
+millimeters or inches to find the nearest layer. Review the difference.
+Choose View layer or View next layer. Grams count model, adhesion, support
+and tower deposition from parsed commands. The estimates exclude internal
+printer waste. Travel uses XY chords. Flow uses straight XY deposition at
+least 0.05 mm long. Peak speed is commanded speed, not accelerometer data.
+
+Queue > Plan a batch uses the visible filtered plates. Set copies (zero
+skips a plate), optional waste per AD5X switch and a reserve percentage.
+The reserve affects amounts to have ready, not reported print cost.
+Batch stock groups material, color and preset. Enter usable grams for
+each group. Check AD5X slots shows the separate manual per-printer
+estimates also used at Review & send. Neither balance is automatically
+deducted. Check the roll before long prints. The pricing selector lets
+Queue and Preview use the app-wide price or prices embedded in the slice.
+
+
+PRINTER AND NOZZLE
+Choose the manufacturer, model, installed nozzle, plate, process and filament.
+Choose Use in Design to make that profile active in the current session.
+The active machine is printed on the design bed. The profile slice centers
+the whole design as a single assembly without scaling it. Verify the preview.
+A shaped bed appears as a bounding box during design and as its actual
+polygon in Preview. Check excluded areas in the full editor before transfer.
+Back to quick AD5X switches back to the original workflow.
+
+PROCESS SETTINGS
+Search for a setting or use the category menu. Layers & width includes
+normal and first layer heights. Speed includes first-layer infill, bridges,
+small perimeters, gap infill, inner and outer walls, travel and Z travel.
+Acceleration and Jerk are separate categories. Extrusion includes flow ratio,
+maximum volumetric speed, pressure advance and filament handling. Retraction
+& Z hop covers retract and restart motion. Machine limits can be lowered.
+A filament-specific override can take precedence over a machine default.
+The speed of the head is in mm/s. Volumetric flow in mm³/s is the volume
+melted each second. Filament feed depends on requested volume and diameter.
+Actual travel and extrusion also depend on firmware limits, corners, cooling
+and acceleration. Values containing % are relative where supported.
+
+Blank boxes keep the preset. Highlighted fields are explicit changes. Search
+Changed via the category selector to see them together. Save as creates a
+local recipe for the selected nozzle. Load restores the process, plate,
+filament and changes. Save important recipes before switching printers.
+A .brutal file saves CAD, color planning and quick settings separately from
+the Profiles recipes. Re-select the recipe and Use in Design after reopening.
+The preset may not supply every setting. Some options need other features
+turned on or particular firmware. Review every new combination in Preview.
+
+PAINT
+In Design choose Paint. Set the channel and radius, then drag on a solid.
+Right drag orbits the camera. Esc exits painting. Ctrl+Z undoes a stroke.
+Eraser restores the part color. Plane fill colors a thin slab parallel to
+the clicked face. Height band centers a band at the clicked Z. These affect
+the clicked solid, including disconnected areas at the same depth. Clear
+selected part removes its paint. A stroke ends at 256 samples. A part holds
+up to 120 strokes or 4096 samples. Small details may disappear in slicing.
+Use Save design to preserve editable paint or Multipart 3MF for color regions.
+STL export flattens the design to one solid. Always check the sliced colors.
+
+AD5X PRIME TOWER AND TRANSITIONS
+Assign at least two visible colors. In Profiles select Flashforge AD5X,
+match the installed nozzle and choose Compare prime towers.
+Three independent slices are saved locally. The normal tower remains the
+default. The two experimental alternatives omit it. Infill first asks Orca
+to start with infill where possible. It can affect walls and show through.
+The result reports actual tool switches and how many begin with sparse
+infill, ignoring tower and custom moves. Check warnings in each preview.
+A tower supports pressure recovery. Omitting it can cause gaps or color
+bleed. Run a small test before using a towerless setup on a large print.
+Removing a tower does not remove internal IFS flushing. The optional extra
+grams per switch field should include only uncounted waste, for example
+the total collected switch waste divided by the number of switches, with
+startup waste excluded. The value is stored locally and applied in review
+for indexed multicolor AD5X plates. Clear the field to remove the shared
+allowance. Printer-specific readings take priority during review.
+
+In the sliced preview open Color changes & waste. Inspect a switch. Enter
+a measured effective feed length until the old color first starts changing
+and the mixed volume until the new color clears. Save for this pair stores
+these by ordered colors, material names, machine model and nozzle. Recheck
+after changing filament or hardware. Values describe a simulation only.
+For round stock, volume in cubic mm equals length times pi times diameter
+squared divided by four. At 1.75 mm each mm fed supplies about 2.405 mm³.
+Locate estimated move walks backward through the outgoing model and support
+extrusions using G-code E values and retraction recovery. It excludes tower,
+custom, stationary and internal printer moves. The move estimate stops at
+the previous color switch. The displayed position within a move assumes
+uniform feed. Compare the blend against contiguous incoming sparse infill
+before the next non-sparse model feature. This is an upper bound. The
+planner does not alter cutting, feed timing or firmware purge. AD5X profiles
+expose a tool change with no separately verified early-cut operation.
+
+Inspect layer moves shows XY travel, retracts and approximate seam starts.
+Select a move to read its source line number, feed change and commanded
+speed. Arcs are shown as chords in these overlays. Inspection covers the
+first ten million moves, up to 16,384 per page and 100,000 transitions.
+Very large plates can take more time and temporary disk space to open.
+The desktop badge follows the active theme. The file icon uses the default
+accent and a simplified silhouette at very small sizes.
+
+COLOR AND TOOLS
+Select one or more solids and choose Part color. Pick a swatch, set the
+nozzle and choose Assign. In an overlap, the later solid owns the color.
+Holes subtract from all colors. The color plan is saved with the design.
+AD5X uses one nozzle across four PLA colors. Pick the same nozzle in Profiles
+and Manage colors. Choose the AD5X profile and Slice current design. Check
+the filament preview, tower clearance and all warnings. Only used channels
+are included. Review & send maps them to real IFS slots. Match material & color fills unique exact matches only. Check each slot.
+Enter remaining
+grams manually in the review to check supply. These numbers are estimates
+and are not automatically reduced. Recheck each time a spool changes.
+The app cannot diagnose runout, verify actual extrusion or guarantee refill.
+
+H2C local color slicing uses up to seven PLA colors at one nozzle size.
+Use Manage colors to select AMS, Dual, Creator or H2C for the chosen printer.
+The other local Bambu profiles and Creator 5 series can slice up to four
+PLA colors at a matched nozzle size. For H2D, H2D Pro, X2D and H2C, enable
+Use the tool groups in Profiles for manual routing. H2C assumes standard
+hotends with one on the first extruder and up to six on the second.
+Orca may renumber logical groups. The app checks requested group sharing
+and extruder selection. Verify physical hotends and AMS placement in the
+manufacturer editor. Creator 5 uses automatic routing. These integrations
+are offline slice and export only.
+The Creator 5 and Creator 5 Pro 0.25 mm choices require the matching
+local Flash Studio PLA Basic settings. If those files change the app
+disables slicing with the affected preset. No plugin is distributed.
+For H3C, P3C, mixed nozzle diameters, extra AMS spools or other hardware,
+use Multipart 3MF or STL pack. Import the pieces together. The plan lists
+intended tool numbers and nozzle sizes. Check these in the manufacturer
+editor. The formats preserve geometry but an importer may ignore colors
+or select different tools. H3C and P3C are planning and handoff entries.
+
+REVIEW
+Choose line type, filament color, speed, approximate flow or layer height.
+The preview uses extruding moves. Speeds are nominal with 2 mm/s resolution
+up to 510 mm/s. Flow uses line width times height times nominal speed.
+The G-code button extracts the unmodified stream from a verified plate.
+Many machines require a packaged format. Use the format and transfer method
+for your machine. A successful digital test does not prove physical safety,
+clearance or printer compatibility. Never send a model to the wrong printer.
+
+NETWORK
+The two existing controls remain dedicated to AD5X. In Controls, uncheck
+camera or light if your machine lacks that accessory. Add read-only host
+accepts a compatible Flashforge local status endpoint, OctoPrint or Moonraker.
+Use your own trusted local hosts. API keys are protected for your Windows
+account. Plain HTTP exposes keys to the network. HTTPS uses normal certificate
+checks. No generic host receives start, cancel, temperature or upload commands.
+Firmware, mobile, account and vendor services remain separate.
+
+Open Feature-audit.html to search the comparison. See Printer-coverage.csv
+for the first profile pair tested per nozzle. The previous guide follows.
+
+
+
+BRUTAL SLICER     /     AD5X     /     Original AD5X controls
+
+Open "Brutal Slicer.exe" and keep the ui, Local and Orca folders beside it.
+The dashboard uses the .NET 10 Desktop Runtime and Microsoft Edge WebView2.
+Both are present on the development PC. No Flashforge account is used.
+
+01    Pair over Wi-Fi
+
+Use one idle printer at a time. Do not change network mode during a print.
+On the AD5X touchscreen, go to Settings > Network > Network Mode.
+Enable LAN Only. Flashforge cloud and mobile access go offline while this
+mode is enabled. Switch back to the previous mode to restore cloud access.
+Use your normal trusted Wi-Fi. LAN Only does not require a network cable.
+
+Press Find printers. Check the serial ending on the card, then click Pair
+printer. Choose the matching printer and enter the LAN Printer ID shown on
+its touchscreen. This is separate from your Flashforge password. Click
+Test & save. Show lets you check the ID before testing. Credentials are saved only after a successful local status
+request. If discovery fails, enter the private IPv4 address and serial
+shown on your printer. A guest Wi-Fi network can isolate devices.
+
+A Discovered label means the printer replied over Wi-Fi. It has not yet
+accepted local commands. A connected printer reports its actual status.
+The top sliders button on each panel is for pairing and naming.
+Save name changes the panel label only. To return to the name reported
+by the printer, use Printer 1 or Printer 2 as the respective panel name.
+
+02    Watch the printer
+
+Press Camera to watch, Expand for a larger view, and Hide to end the view.
+A compatible camera must be installed and enabled. Use the lower sliders
+button on the printer panel for Enable printer camera if supported.
+Hide stops viewing on this PC. It does not switch off the physical camera.
+When AD5X Watch is running on this PC for the same printer, Brutal Slicer
+can share its local feed. It can also request the local MJPEG stream on
+port 8080 directly. Brutal Slicer does not record the video.
+Live indicates a recent frame. When a frame is six seconds old, the
+camera shows its age. This indicator measures frame arrival only. Check
+the printer itself if the picture looks frozen. During printing an
+estimated finish time appears when the printer reports time remaining.
+
+Light on and Light off request the corresponding LED state, then read it
+back. The printer must have a controllable lamp.
+
+Pause, resume, cancel and tuning controls depend on reported job state.
+Temperature controls are limited to a PLA-oriented range during printing.
+Always check the actual filament and printer. A request acknowledgement
+does not prove physical action. For a stalled print use the printer panel.
+
+03    Design & slice
+
+The first visit opens an editable mounting plate. Choose New to start
+with an empty plate. All dimensions are in millimeters.
+
+Right-click a component once on the plate or in Parts. Choose Move,
+move the mouse without holding a button and left-click to place it.
+Esc cancels. M moves the selection. Shift-drag also moves it. Right-drag
+pans the view. Drag empty grid space to orbit. Scroll to zoom.
+
+Select several parts
+
+Ctrl-click a part on the plate or in Parts to add or remove it.
+Shift-click in Parts to select a range from the last pick. Ctrl+A
+selects all parts outside a text field. Click a part normally to
+edit only that one. Include any holes you want to move with the solids.
+
+Scale together takes a percentage or one target dimension in mm.
+Apply scale resizes the selection and the spaces between parts around
+the bottom center of the selected solids. 125% increases size by a
+quarter. Pitch stays fixed unless you check Scale thread pitch too.
+Clearance stays in mm. Each Apply starts a new scale from 100%.
+Shift-drag moves the selection. Move selection also supports axis
+constraints. Enter offsets for precise moves. Clone, Copy, Paste,
+Remove and Ctrl+Z work on the whole selection.
+
+Right-click a solid face and choose Drill hole here for a 6 mm opening.
+For an existing hole choose Move and use Face to aim at another surface.
+The blue preview shows the drilling direction. Click to place the cut.
+Select X, Y, Z or Face for a straight hole. Heading rotates around the
+vertical axis. Slope 0 is horizontal. Positive slopes go up, negative
+slopes go down. The pivot stays fixed as you change angles. Through all
+solids cuts every intersected solid. Uncheck it for a specific depth.
+Move also offers XY, XZ, YZ and Z only for constrained movement.
+
+Screw threads
+
+Select a threaded part. Type a new Height or drag the blue arrow on
+top. The pitch, diameter and base position stay fixed. A 60 mm shaft
+at 2 mm pitch spans 30 turns. A 61 mm shaft spans 30.5 turns. Edit
+threads changes the pitch. Use a native threaded feature for these
+controls. A plain imported STL has no stored pitch.
+
+Right-click a Hole, a cylinder used as a cut, or a solid Ring and choose
+Add threads for internal threads. A solid Cylinder takes external threads.
+Use the Parts list to select an obscured feature. A hole baked into an
+imported mesh has no editable feature. A threaded cut can only remove
+existing material. It cannot fill an oversized opening.
+
+Select a metric coarse size, a coarser printed pair or Custom. Diameter
+is nominal. Pitch measures travel per revolution. Clearance is radial.
+A 0.20 mm setting increases a hole's diameter by 0.40 mm. On an external
+thread it reduces the diameter by 0.40 mm. The preview includes this
+adjustment. Inspect the walls around the largest diameter. Threading
+covers the full cut or post. Exposed post tips have a short taper.
+
+Right-click a threaded shaft on the plate or in Parts and choose Make
+a nut. The hex nut lands beside your design. Make a round nut gives
+you the cylindrical version. Both match nominal diameter, pitch and
+direction. Edit Across flats or Height to change only the hex body.
+Edit threads lets you adjust clearance. For M16 × 2 with no shaft
+clearance, the nut starts with 0.2 mm per side. Test the physical fit.
+Ctrl+Z removes the new part. Later changes to the shaft leave the nut
+alone. For an internal thread, Add matching post works in reverse.
+Keep room on the bed. Another overlapping cut can erase threads.
+The 60-degree single-start profile uses basic metric proportions with a
+print allowance. No specific manufacturing tolerance class is guaranteed.
+
+Try Open / import with Thread fit - 12 mm x 2 PLA.brutal to check fit
+before committing to a larger part. Save your draft separately first.
+The test uses a 12 mm nominal diameter, 2 mm pitch, right-hand thread and
+0.20 mm clearance per side in the nut only. The target is an AD5X with
+a 0.4 mm nozzle and PLA. Inspect the slice and check the physical fit.
+Adjust one clearance at a time in small increments. Smaller pitches may
+need a finer layer height. The examples are for fit testing.
+
+Center a post on a hexagon
+
+Right-click a solid hexagon and choose Add centered post for a new
+cylinder on top. Its diameter starts at half the hexagon's width across
+points. Edit its diameter and height or choose Add threads.
+
+For an existing post, right-click the post and choose Center on top,
+then select the base. Center XY on part keeps the current Z height.
+You can also select a target in the Center on part box under Position
+and choose XY only or On top. Bed center moves to the plate origin.
+
+These are one-time moves. Moving one part later leaves the other where
+it was. Ctrl+Z undoes alignment. On top uses the highest point of the
+target part. Check contact for hollow, uneven or curved surfaces.
+
+Choose Clone or use Ctrl+D for an immediate copy. Check placement before
+slicing. The copy may overlap another solid when space is tight. Copy and
+Paste here use the app's internal clipboard. Use Overlapping parts or the
+Parts list to reach a hidden feature. The menu also lets you rotate,
+mirror, align, stack, rename or remove a feature. Ctrl+Z undoes one edit
+and Ctrl+Y redoes it.
+
+Sketch opens a drawing window. Drag to draw freehand, click to add
+individual corners, or combine the two. Use one continuous outline per
+sketch. The last point connects to the first. Choose As drawn for the
+original stroke or Smooth to preview rounding. Set width X, depth Y and
+height Z, then choose Create shape. Right-click and choose Edit sketch
+to reopen it. Use a separate cut shape to make a hole.
+
+Select a part in Design. Drag its blue handle up or down for height, or
+drag the flat top of an upright sketch, box or cylinder. Stretch from a
+corner. Hold Shift for proportional XY resizing. Round parts keep a round
+cross-section. For parts tilted around X or Y use the numeric size fields.
+
+X and Y are relative to bed center. Base Z sets the bottom of the feature
+after rotation. Choose Place on bed to set it to zero. Solids join together.
+Cut features subtract from all solids. Give holes enough height to pass
+through the intended part.
+
+Open / import also accepts closed STL or OBJ meshes in millimeters and
+.brutal designs. The editor autosaves your current draft. Recovery keeps
+the last six local copies, including manual copies and automatic ones
+before New, replacing a project, or restoring an earlier copy. Use Undo
+after restoring a single plate. A whole project restore makes a backup. Permanent files use Save design (Ctrl+S) to
+keep editable copies. Export STL creates a combined mesh. Mesh import
+accepts files below 64 MB with up to 700,000 triangles. For large projects
+or STEP files use Advanced.
+
+Choose Slice to check the settings. The basic AD5X workflow uses one PLA
+filament, a 0.4 mm AD5X nozzle, a textured PEI plate and a 0.20 mm first
+layer. The default layer height is 0.20 mm. Review the orientation,
+supports, temperatures and physical setup. Slice plate runs the local
+Orca engine and opens the rotatable 3D toolpath preview. Queue > Preview
+also opens existing sliced plates. Export 3MF saves a separate copy.
+
+Drag to orbit, right-drag to pan, and scroll to zoom. Iso, Front, Top,
+and Right reset the camera. Fit keeps the angle and reframes the part.
+The layer slider hides everything above the chosen layer. Use Only this
+layer to isolate it, or switch to 2D for a flat view. Play advances in
+layer order, independent of actual printing speed. First jumps to the
+bottom. Full plate returns to 3D at the final layer. Click the colored
+labels to toggle walls, infill, support and other paths independently.
+
+The viewer reads extrusions from the sliced file. It uses the layer Z and
+width and height comments to estimate the shape of each bead. Travel and
+retractions are omitted. Standard XY arcs with I and J offsets are
+segmented. Unsupported arcs may appear as chords. Large models use a
+lighter view during rotation and playback. Plates above 7.5 million
+segments load in layer ranges, with the shown range in the side panel.
+Use the slider to move between ranges. A 60 million segment limit applies.
+
+Queue searches by plate name, material or warning text. Choose a sort order
+or filter by warnings. The totals reflect the visible plates and sum the
+slicer estimates. Material cost uses the per-kg rate under Themes > Costs.
+The newest plate appears on the printer dashboard.
+
+The custom acceleration values in mm/s² are 4500 for normal and travel,
+2550 for both walls, 3500 for internal solid infill, 250 for the first
+layer and 500 for bridges, sparse infill, first layer travel and top
+surfaces. Accel to decel is off.
+
+Queue > Quick slice processes a plate of a trusted Orca 3MF with embedded
+printer and material settings. Uncheck the custom acceleration option to
+keep the project's acceleration. Slices and logs are in Local\Slices.
+Files with console errors are held out of the queue for review.
+
+Advanced opens the full portable OrcaSlicer editor. Choose your actual
+nozzle and material. The Brutal AD5X process presets use the same custom
+acceleration. For multicolor or advanced editing, export one sliced AD5X
+3MF plate from that window, then use Queue > Add sliced plate.
+
+04    Send deliberately
+
+Review & send checks the current destination, G-code checksum, package
+identity, and loaded materials. Assign each tool to a loaded IFS slot.
+Review refreshes the available destinations. If a printer drops offline
+or its filament mapping changes, review the selections before uploading.
+Confirm color, filament supply, build plate, clear bed and nozzle yourself.
+Only single sliced AD5X 3MF plates with matching IFS materials are supported
+for direct Wi-Fi transfer. A queue entry references a local file. Removing it does
+not delete the file. Nothing starts automatically. Upload only is the default.
+For a first test, use a small familiar PLA plate and upload only. Check
+the printer's file list. Start printing immediately requires an additional
+confirmation. Do not send a second copy if an upload times out without
+first checking the printer. The Activity tab records local operations
+and observed state changes, up to 200 entries. Type to filter the list.
+
+05    Local data
+
+Panel settings, file paths, optional background image, activity, and
+Windows-protected LAN IDs live under Local. Do not share the Local folder.
+Traffic to the printer uses its local HTTP protocol. Use trusted Wi-Fi.
+Open Themes in the header to try 20 presets, edit 12 colors, and
+choose fonts, button shapes, sizing and transparency. Decorative
+fonts appear on headings and primary actions. Measurement fields
+keep a readable font. Background accepts local photos, GIFs and
+supported silent looping MP4 or WebM videos up to 200 MB. A custom
+background stays in place as you change palettes. Use theme background
+restores preset artwork. The original media file is left alone.
+
+Save preferences keeps your changes on this computer. Cancel or Esc
+discards the preview. Reset appearance keeps your PLA price. Set the
+price in Costs. The initial $20/kg is an editable example.
+The bundled display fonts and their licenses are in ui/fonts.
+
+No firmware changes, automatic printing or automatic software updates
+are performed by the dashboard. The separate OrcaSlicer application has
+its own preferences. This preview has no phone client or AI failure
+detection. Camera, control and transfer behavior depend on the hardware.
+
+References
+https://www.roymech.co.uk/Useful_Tables/Screws/iso-metric-thread-dimensions/
+https://wiki.flashforge.com/en/Flash-Studio/Flash-Studio-Desktop/quick_start_guide
+https://github.com/OrcaSlicer/OrcaSlicer/pull/12991
+https://github.com/Parallel-7/flashforge-api-docs/wiki/HTTP-REST-API
+
+Portable OrcaSlicer 2.5.4 and the printer cover image in ui are from
+OrcaSlicer. The unmodified portable distribution is under Orca.
+https://github.com/OrcaSlicer/OrcaSlicer/releases/tag/v2.5.4
+https://github.com/OrcaSlicer/OrcaSlicer/tree/v2.5.4
+The bundled AD5X printer, process and PLA settings are derived from
+OrcaSlicer 2.5.4 profiles. The 3D editor uses Three.js 0.180.0 and
+Manifold 3.2.1 with JavaScript bindings precompiled for offline use.
+See Notices for third-party license files.
+

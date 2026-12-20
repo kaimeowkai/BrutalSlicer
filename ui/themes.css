@@ -1,0 +1,126 @@
+@font-face{font-family:'Nosifer';src:url(fonts/remote_nosifer.ttf) format('truetype');font-display:swap}
+@font-face{font-family:'Creepster';src:url(fonts/remote_creepster.ttf) format('truetype');font-display:swap}
+@font-face{font-family:'Bangers';src:url(fonts/remote_bangers.ttf) format('truetype');font-display:swap}
+@font-face{font-family:'Press Start';src:url(fonts/remote_pressstart2p.ttf) format('truetype');font-display:swap}
+@font-face{font-family:'Monoton';src:url(fonts/remote_monoton.ttf) format('truetype');font-display:swap}
+@font-face{font-family:'Bungee Shade';src:url(fonts/remote_bungeeshade.ttf) format('truetype');font-display:swap}
+@font-face{font-family:'Rubik Glitch';src:url(fonts/remote_rubikglitch.ttf) format('truetype');font-display:swap}
+@font-face{font-family:'Metal Mania';src:url(fonts/remote_metalmania.ttf) format('truetype');font-display:swap}
+@font-face{font-family:'Rubik Wet Paint';src:url(fonts/remote_rubikwetpaint.ttf) format('truetype');font-display:swap}
+@font-face{font-family:'Audiowide';src:url(fonts/remote_audiowide.ttf) format('truetype');font-display:swap}
+
+:root{--button:#252a31;--second:#8cddff;--onAccent:#121417;--hover:#353b43;--danger:#ffa298;--size:1;--uiScale:1;--fill:100%;--shade:.55;--display:"Segoe UI"}
+body{background:var(--back);isolation:isolate;font-size:calc(14px * var(--uiScale))}
+#wallpaper,#wallSample{position:absolute;inset:0;pointer-events:none;background:no-repeat center/cover;opacity:var(--shade);overflow:hidden}
+#wallpaper{position:fixed;z-index:-2}
+#wallpaper video,#wallSample video{width:100%;height:100%;object-fit:cover}
+body:before{background:radial-gradient(ellipse at 80% 0%,color-mix(in srgb,var(--second) 8%,transparent),transparent 56%)}
+body.spectrum:before{animation:auroraDrift 13s ease-in-out infinite alternate;inset:-20%;background:radial-gradient(ellipse at 60% 30%,color-mix(in srgb,var(--second) 27%,transparent),transparent 47%),radial-gradient(ellipse at 30% 65%,color-mix(in srgb,var(--a) 22%,transparent),transparent 45%)}
+@keyframes auroraDrift{from{transform:translate(-12%,-9%)}to{transform:translate(12%,10%)}}
+.brand i{display:block;width:54px;height:54px;margin-right:4px;flex-shrink:0;background-color:var(--a);mask:url(mark.svg) center/contain no-repeat}
+.brand{letter-spacing:.15px;white-space:nowrap}
+header{background:color-mix(in srgb,var(--back) 76%,var(--tile));gap:8px}
+body.wall :is(.card,.bin,.entry,.plate){background:color-mix(in srgb,var(--tile) 88%,transparent)}
+body.wall :is(#viewport,#sheet){background:radial-gradient(ellipse at 50% 32%,#3039449c,#15191fcf)}
+body.wall .setup{background-color:#10121777}
+body.wall .camera:has(.setup){background:none}
+#pitchInfo{font:600 12px var(--font);color:var(--second);padding:4px 0 1px;font-variant-numeric:tabular-nums}
+#moveHint span{white-space:normal;min-width:min(225px,32vw)}
+body :where(h1,.brand,h2,.primary){font-family:var(--display)}
+body[data-decorative=yes] :is(.brand,h2,.primary){font-weight:400;letter-spacing:0}
+body[data-decorative=yes] .brand{font-size:13px}
+body[data-decorative=yes] .primary{font-size:calc(12px * var(--uiScale));white-space:normal;overflow-wrap:anywhere}
+body[data-decorative=yes] h2{font-size:calc(17px * var(--uiScale))}
+body h1{font-size:calc(30px * var(--uiScale))}
+body :is(.muted,p,label,.empty,.slot){font-size:calc(13px * var(--uiScale))}
+body :is(.inspector label,.eyebrow){font-size:calc(12px * var(--uiScale))}
+body :is(input,select,textarea){background:var(--button);color:var(--ink);border-color:var(--line);font-size:calc(14px * var(--uiScale))}
+body .inspector :is(input,select){font-size:calc(13px * var(--uiScale))}
+body :is(.switch,#partMenu,.pathTools .row,.threadViz){background:var(--back);border-color:var(--line)}
+body :is(.slot,.pill,small){background:var(--button);color:var(--ink)}
+body .green{color:var(--good);background:color-mix(in srgb,var(--good) 14%,var(--tile))}
+body :is(.sub,nav button,.brand span){color:var(--grey)}
+body .danger{color:var(--danger)}
+body nav button.active{color:var(--ink)}
+body .track div{background:linear-gradient(90deg,var(--a),var(--second))}
+body .track{background:var(--button)}
+body button:not(.sub,nav button,.primary,.heightGrip,.cornerGrip,.lit,.selected,#partMenu button,#parts button,.switch button){background-color:color-mix(in srgb,var(--button) var(--fill),transparent);border-color:var(--line)}
+body button:hover:not(:disabled,.primary,.heightGrip,.cornerGrip,.lit,.selected){background-color:var(--hover);border-color:var(--second)}
+body .primary,body .primary:hover:not(:disabled){color:var(--onAccent);background:var(--a)}
+body :is(button,input,select):focus-visible{outline:2px solid var(--second);outline-offset:1px}
+body :is(.bench,.sliceBench,.designHead,.toolbar,.plate,.setup,.title,dialog,.head,header>.row) button:not(.heightGrip,.cornerGrip,#partMenu button,.apPage button,.apTabs button,.apFooter button,.appearance>.title button){
+ min-height:calc(34px * var(--size));font-size:calc(13px * var(--uiScale));border-radius:var(--radius,8px);padding-inline:calc(10px * var(--size));max-width:100%
+}
+body #tools button{height:calc(64px * var(--size));padding:0 2px;gap:3px}
+body #tools svg{width:calc(26px * var(--size));height:calc(26px * var(--size))}
+body .dock button{height:auto;min-height:calc(42px * var(--size));padding-block:5px}
+body :is(.toolbar,.title>.row,.designHead>.row,.plate>.row){flex-wrap:wrap}
+body .inspector button,body .toolbar button,body .setup button,body .plate button,body .primary,body #sample button{white-space:normal;overflow-wrap:anywhere;line-height:1.24;padding-block:5px}
+body[data-decorative=yes] .primary:not(.apFooter button){font-size:calc(12px * var(--uiScale))}
+body[data-shape="1"]{--radius:15px}body[data-shape="2"],body[data-shape="11"]{--radius:0px}body[data-shape="3"]{--radius:999px}
+body[data-shape="4"]{--clip:polygon(0 50%,8% 0,92% 0,100% 50%,92% 100%,8% 100%)}
+body[data-shape="5"]{--clip:polygon(6px 0,calc(100% - 6px) 0,100% 50%,calc(100% - 6px) 100%,6px 100%,0 50%)}
+body[data-shape="10"]{--clip:polygon(9px 0,100% 0,100% calc(100% - 9px),calc(100% - 9px) 100%,0 100%,0 9px)}
+body:is([data-shape="4"],[data-shape="5"],[data-shape="10"]){--radius:0px}
+body button:not(nav button,.cornerGrip,.heightGrip,.apPage button,.apTabs button,.apFooter button,.appearance>.title button,#partMenu button){clip-path:var(--clip,none)}
+body[data-shape="6"] :is(.bench,.sliceBench,.toolbar,.plate,.setup,#sample,.designHead) button:not(.primary,.selected,.lit,.cornerGrip,.heightGrip,#partMenu button):not(:hover){background:transparent;border-color:var(--a)}
+body[data-shape="7"]{--radius:12px}
+body[data-shape="7"] button:not(nav button,.cornerGrip,.heightGrip,.appearance button),body[data-shape="7"] #sample button{background-image:linear-gradient(#ffffff28,transparent);backdrop-filter:blur(9px);box-shadow:inset 0 1px #ffffff44}
+body[data-shape="8"] button:not(nav button,.cornerGrip,.heightGrip,.appearance button),body[data-shape="8"] #sample button{box-shadow:inset 0 1px #fff3,0 3px 1px #0009}
+body[data-shape="9"] button:not(nav button,.cornerGrip,.heightGrip,.appearance button),body[data-shape="9"] #sample button{box-shadow:inset 0 0 0 1px var(--a),0 0 8px color-mix(in srgb,var(--a) 32%,transparent)}
+body[data-shape="11"] button:not(nav button,.cornerGrip,.heightGrip,.appearance button),body[data-shape="11"] #sample button{box-shadow:2px 2px var(--second);border-width:2px}
+@media(max-width:1180px){header{padding:0 14px}header nav{gap:3px}header nav button{padding:0 6px;font-size:14px}.brand i{width:43px;height:43px}header>.row{gap:4px}.brand{font-size:15px}}
+@media(max-width:1060px){header nav svg,header>.row button svg{display:none}.brand span{display:none}header>.row button{padding:0 6px!important}header nav button{font-size:13px}}
+
+
+/* Independent controls keep Reset accessible under any custom palette. */
+#modal.appearance{width:min(905px,95vw);max-height:95vh;padding:21px 24px;background:#171a20;border:1px solid #404650;color:#f3f5fa;font:14px 'Segoe UI',sans-serif}
+#modal.appearance .title h2{font:650 22px 'Segoe UI';letter-spacing:-.35px}
+.appearance::backdrop{background:#06081188;backdrop-filter:blur(2px)}
+.appearance :is(.apPage,.apTabs,.apFooter,.title) button{background:#272c35;color:#e6eaf2;border:1px solid #3b424e;min-height:34px;padding:0 12px;font:600 13px 'Segoe UI';border-radius:8px}
+.appearance :is(.apPage,.apTabs,.apFooter,.title) button:hover:not(:disabled){border-color:#b5c7e8;background:#353d4d}
+.appearance :is(.apPage,.apTabs) button[aria-pressed=true]{background:#373248;color:#e3d4ff;border-color:#ba9aff;box-shadow:inset 0 0 0 1px #ba9aff}
+.appearance .apFooter button.primary{width:auto;background:#cbb6ff;color:#190f2c;margin:0;font-weight:700;min-height:38px}
+.appearance .apFooter button.primary:hover:not(:disabled){color:white}
+.apTabs,.apFooter{display:flex;align-items:center;gap:8px}
+.apTabs{border-bottom:1px solid #343943;padding:3px 0 14px}
+.apFooter{border-top:1px solid #343943;padding:14px 0 0}
+#defaultLook{margin-right:auto}
+.apLayout{display:grid;grid-template-columns:minmax(365px,1.7fr) minmax(230px,1fr);gap:22px;margin:15px 0}
+.apPages{height:clamp(270px,calc(90vh - 235px),532px);padding:1px 11px 4px 1px;overflow:auto;scrollbar-width:thin;scrollbar-color:#636678 transparent}
+.apPage h3{font:600 14px 'Segoe UI';color:#f3f5fa;margin:1px 0 9px}
+.apPage :is(label,p){font:14px/1.45 'Segoe UI';color:#c9ced8}
+.apPage :is(input,select){color:#f4f6fa;background:#242933;border-color:#414652;font:14px 'Segoe UI';accent-color:#c5a7ff}
+.apGrid,.apChoices,.apColors{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:17px}
+.appearance .apGrid button{padding:5px;font-size:12px;display:flex;flex-direction:column;gap:4px;white-space:normal;line-height:1.15;padding-bottom:7px}
+.apGrid i{display:block;width:100%;height:48px;border-radius:5px;background-position:center;background-size:cover}
+.apChoices{grid-template-columns:repeat(3,minmax(0,1fr))}
+.appearance .apChoices button{padding:4px;white-space:normal;overflow-wrap:anywhere}
+.apColors{grid-template-columns:repeat(2,minmax(0,1fr))}
+.apColors label{display:flex;align-items:center;background:#22262e;border:1px solid #383f49;border-radius:9px;gap:10px;padding:7px;margin:0}
+.apColors input[type=color]{width:52px;flex:none;height:35px;margin:0;cursor:pointer;padding:0;border:0}
+.apPage output{float:right;font-weight:600;color:#cfbbff}
+.apPage input[type=range]{min-height:20px;padding:0;cursor:pointer;margin:6px 0 15px}
+.apAside{align-self:start;min-width:0}
+#sample{background:var(--back);position:relative;display:grid;place-items:center;isolation:isolate;border-radius:13px;height:clamp(190px,calc(90vh - 325px),355px);padding:16px;color:var(--ink);font-family:var(--font);overflow:auto;pointer-events:none}
+#mockPanel{width:100%;padding:16px 14px;background:color-mix(in srgb,var(--tile) 87%,transparent);border-radius:11px;border:1px solid var(--line);z-index:1;min-width:0;overflow-wrap:anywhere}
+#mockPanel h2{font-family:var(--display);line-height:1.2;margin-top:7px}
+#mockPanel p{margin:5px 0 12px}
+#mockPanel button{width:100%;margin:8px 0 0}
+#sampleName,#contrast{font:13px/1.45 'Segoe UI';margin-top:11px;color:#ced1dd}
+#contrast{color:#ffcb85}
+@media(max-width:970px){.apGrid{grid-template-columns:repeat(2,minmax(0,1fr))}.apChoices{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+#moveHint.pitchDrag{left:14px;transform:none;text-align:left;max-width:min(48%,320px)}
+#moveHint.pitchDrag span{min-width:0}
+body[data-shape="4"]{--clip:polygon(0 50%,10% 12%,50% 0,90% 12%,100% 50%,90% 88%,50% 100%,10% 88%)}
+body[data-shape="4"] :is(.toolbar,.inspector,.designHead,#sample,.plate,.bin) button:not(.cornerGrip,.heightGrip,#partMenu button){padding-inline:13px;padding-block:7px}
+body[data-shape="4"] #tools button{padding:4px 2px}
+body .apPage input[type=range],body .apPage input[type=checkbox]{accent-color:#c5a7ff}
+#modal.appearance .apPage button,#modal.appearance .apTabs button,#modal.appearance .apFooter button:not(.primary){border-color:#444c5b;background-color:#252b36}
+#modal.appearance button[aria-pressed=true]{background:#403652;border-color:#bc9aff}
+#modal.appearance .apPage button:hover,#modal.appearance .apTabs button:hover,#modal.appearance .apFooter button:not(.primary):hover{background-color:#354052}
+#modal.appearance .apPage label{color:#c9ced8}
+#modal.appearance #mockPanel button{pointer-events:none}
+body .apPage .apChoices button[data-font="15"]{font-size:13px!important}
+body .apPage .apChoices button[data-font="13"]{font-size:10px!important}

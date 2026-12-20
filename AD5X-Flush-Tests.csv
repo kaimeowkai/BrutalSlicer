@@ -1,0 +1,73 @@
+﻿Nozzle mm,Process,Strategy,Flush to infill and supports,Command digest,Sliced grams,Tool changes
+0.4,0.20mm Standard @FF AD5X,standard,0,2dff65e2f987747011bd9b3223ba60da3c462b5db6b975d6ae858239c7eda2fa,7.31,75
+0.4,0.20mm Standard @FF AD5X,standard,1,ab06fc2e54afdb1cc90c8f7b466ac3ab0f8ed2e7074701020813f97451790f41,7.31,75
+0.4,0.20mm Standard @FF AD5X,off,0,c62d2dc5afd8d85cc9b858e284abb064231633b044508d40c6b2cfb403635e19,2.91,75
+0.4,0.20mm Standard @FF AD5X,off,1,c62d2dc5afd8d85cc9b858e284abb064231633b044508d40c6b2cfb403635e19,2.91,75
+0.4,0.20mm Standard @FF AD5X,inside,0,6dbdd102ea8159218e391a925a679ec0e39f6caef42c9b35c9ff66054dd5ee1a,2.91,75
+0.4,0.20mm Standard @FF AD5X,inside,1,6dbdd102ea8159218e391a925a679ec0e39f6caef42c9b35c9ff66054dd5ee1a,2.91,75
+0.4,0.16mm Standard @FF AD5X,standard,0,de41b55db80251ff9eacc99f537a571d7766e4e4fcaf5b064f9561a1144481cb,8.54,93
+0.4,0.16mm Standard @FF AD5X,standard,1,43d1370dcb8fbf1670c517bb40e6070dc0539c4008437036607b83be5073a56f,8.54,93
+0.4,0.16mm Standard @FF AD5X,off,0,ca325ee11dc23c5ebb00fafa189dac3dcb68cf892c4f14b76a30442de65caca5,2.94,93
+0.4,0.16mm Standard @FF AD5X,off,1,ca325ee11dc23c5ebb00fafa189dac3dcb68cf892c4f14b76a30442de65caca5,2.94,93
+0.4,0.16mm Standard @FF AD5X,inside,0,6c8835c48b33f4c1d4a3bad95307d7fabdd472c914831dc0d46d6223b8b46b1c,2.94,93
+0.4,0.16mm Standard @FF AD5X,inside,1,6c8835c48b33f4c1d4a3bad95307d7fabdd472c914831dc0d46d6223b8b46b1c,2.94,93
+0.4,0.24mm Draft @FF AD5X,standard,0,2c308b92b3ad21f318a4781bcea3c1c69183bb845e9ca5191d84e339bce17ccf,6.77,63
+0.4,0.24mm Draft @FF AD5X,standard,1,3cf65085241b0afa3c47700c386a7392a6429f09674addab09410e65fddd5bae,6.77,63
+0.4,0.24mm Draft @FF AD5X,off,0,4292318c2b1c1a592cbbdca093f95be12cb8717df5f4f26de68b86abc5f6d2f5,3.05,63
+0.4,0.24mm Draft @FF AD5X,off,1,4292318c2b1c1a592cbbdca093f95be12cb8717df5f4f26de68b86abc5f6d2f5,3.05,63
+0.4,0.24mm Draft @FF AD5X,inside,0,a1bafd55f9acc6db9bb886494a0dadbc18b72e80f4a4fa5d13cfbdbf51dd18ca,3.05,63
+0.4,0.24mm Draft @FF AD5X,inside,1,a1bafd55f9acc6db9bb886494a0dadbc18b72e80f4a4fa5d13cfbdbf51dd18ca,3.05,63
+0.25,0.12mm Standard @FF AD5X 0.25 nozzle,standard,0,d5921b562de8463ee44bee5adf12eb19062a5a67f7347033b9f230bed4f863fa,9.70,123
+0.25,0.12mm Standard @FF AD5X 0.25 nozzle,standard,1,5a9227f53e8fcf5c21413c12a835596e770e57232ee58c5a8c2c71a47f9fc242,9.70,123
+0.25,0.12mm Standard @FF AD5X 0.25 nozzle,off,0,d2dc2f1dc33d3b2683b568c2a26034aa5d01eb6f298d364961f6ccf5c2fd1223,2.57,123
+0.25,0.12mm Standard @FF AD5X 0.25 nozzle,off,1,d2dc2f1dc33d3b2683b568c2a26034aa5d01eb6f298d364961f6ccf5c2fd1223,2.57,123
+0.25,0.12mm Standard @FF AD5X 0.25 nozzle,inside,0,6cb932bd81844cedbd12f1f59c93cbc3e00e4ab1ea5de564be001230079f03ca,2.57,123
+0.25,0.12mm Standard @FF AD5X 0.25 nozzle,inside,1,6cb932bd81844cedbd12f1f59c93cbc3e00e4ab1ea5de564be001230079f03ca,2.57,123
+0.25,0.10mm Standard @FF AD5X 0.25 nozzle,standard,0,c4d67772641fe03bc34fb33f85d0abf576d308d0dc4f33c2599fb97739008f6f,11.31,150
+0.25,0.10mm Standard @FF AD5X 0.25 nozzle,standard,1,dd148715edca8b6a5464db768fc77732a4b90b1801260bcd364228ecbdf21198,11.31,150
+0.25,0.10mm Standard @FF AD5X 0.25 nozzle,off,0,18cb022f4befcdc197e65b18b859cd7242f301da95e8b511092859546dae961d,2.57,150
+0.25,0.10mm Standard @FF AD5X 0.25 nozzle,off,1,18cb022f4befcdc197e65b18b859cd7242f301da95e8b511092859546dae961d,2.57,150
+0.25,0.10mm Standard @FF AD5X 0.25 nozzle,inside,0,ab9d85c91502b736aa4154ac8d2aa5757eea073e8b0646f0c00aec1345683946,2.57,150
+0.25,0.10mm Standard @FF AD5X 0.25 nozzle,inside,1,ab9d85c91502b736aa4154ac8d2aa5757eea073e8b0646f0c00aec1345683946,2.57,150
+0.25,0.14mm Standard @FF AD5X 0.25 nozzle,standard,0,fd8326f57bffffffea6927d1010a0e301cd2d74e8443b60d8c7479ada9c51d5d,9.02,108
+0.25,0.14mm Standard @FF AD5X 0.25 nozzle,standard,1,4996262148737e738a7890516bf2d840afe30e543677cbaca2377f6770d4c28c,9.02,108
+0.25,0.14mm Standard @FF AD5X 0.25 nozzle,off,0,d852ac6a1a4149669420cfa2c66d08de20530b7534923ad0357e5c23b9d6116c,2.70,108
+0.25,0.14mm Standard @FF AD5X 0.25 nozzle,off,1,d852ac6a1a4149669420cfa2c66d08de20530b7534923ad0357e5c23b9d6116c,2.70,108
+0.25,0.14mm Standard @FF AD5X 0.25 nozzle,inside,0,f01decde93a1607c65fac7b06b637089b998e2930154df22e90a067a62cd62b7,2.70,108
+0.25,0.14mm Standard @FF AD5X 0.25 nozzle,inside,1,f01decde93a1607c65fac7b06b637089b998e2930154df22e90a067a62cd62b7,2.70,108
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,standard,0,02b0839b41489382d280389fe17d7c81d558f1ec14391452d0b0bff042deb1e1,6.54,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,standard,1,5f6c2e3f66cde0d5c6ba6c307a47463795371f8b3ca17d1994a807969ab8074a,6.54,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,off,0,c45efbc25f40522994fca58aae465b90efdc6a1b95a69dabb9d48c74bf423e2c,3.59,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,off,1,c45efbc25f40522994fca58aae465b90efdc6a1b95a69dabb9d48c74bf423e2c,3.59,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,inside,0,b3e5d00e4092fc7ff18105bac8bed5925db5d39714bc817581d007cc86c7e6e1,3.59,51
+0.6,0.30mm Standard @FF AD5X 0.6 nozzle,inside,1,b3e5d00e4092fc7ff18105bac8bed5925db5d39714bc817581d007cc86c7e6e1,3.59,51
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,standard,0,79f77c5ffe80c81e9d52529e87ca49eb8bf79eefcd3119c261e6c11d72b07a7c,8.48,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,standard,1,e2d8a43d77b00cb271cc81e08e05eb3d2b02a1232913933141202f8ad0d32561,8.48,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,off,0,fbf326329ed760c692cb00f0a4d3dc765fb2c15d78c8e029365108633eba7f8a,3.32,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,off,1,fbf326329ed760c692cb00f0a4d3dc765fb2c15d78c8e029365108633eba7f8a,3.32,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,inside,0,81b61a15dc62272abbf74f1d15997517f15be2182d52bbb80ad668f7a852cbf7,3.32,81
+0.6,0.18mm Fine @FF AD5X 0.6 nozzle,inside,1,81b61a15dc62272abbf74f1d15997517f15be2182d52bbb80ad668f7a852cbf7,3.32,81
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,standard,0,166ffb2ab64e59b7e4552a256ab81d873c6e99ea255fc0a9b300860b79c435eb,6.29,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,standard,1,71d9b38784acff07c130115b3b807faba43042ada0b3e03d92beaceb51ad9d45,6.29,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,off,0,0d63484b0159f06e665df2c55e0f48f4391a8813a932f9ffd33835dd6e35b9c0,3.94,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,off,1,0d63484b0159f06e665df2c55e0f48f4391a8813a932f9ffd33835dd6e35b9c0,3.94,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,inside,0,d8888f701a45c2df408b14687307f0e5f472e36b8eb2a050c9d15ee5ebc6eccb,3.94,36
+0.6,0.42mm Draft @FF AD5X 0.6 nozzle,inside,1,d8888f701a45c2df408b14687307f0e5f472e36b8eb2a050c9d15ee5ebc6eccb,3.94,36
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,standard,0,27a4bba8a9c5539b543366c6fd995e8ab79563a74fd66c789ae9fa0812e97bac,9.15,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,standard,1,18209165a807c463019368f90803d00fae4568563cd79d01e3fdc69d509ddab1,9.15,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,off,0,c591c1ca9a90b6873bb8dd3f4f2e90b710f4f6e38cddb5abff9892d93e322727,3.87,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,off,1,c591c1ca9a90b6873bb8dd3f4f2e90b710f4f6e38cddb5abff9892d93e322727,3.87,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,inside,0,1f8317594bc7dd5c3c15cff015aaa1bacea1233d17b1e133b2c412279f56973a,3.87,39
+0.8,0.40mm Standard @FF AD5X 0.8 nozzle,inside,1,1f8317594bc7dd5c3c15cff015aaa1bacea1233d17b1e133b2c412279f56973a,3.87,39
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,standard,0,d919cfa58173e3eeca7f8d31e8ad3313e6271f5b4d814679ecd3be3301e06920,12.00,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,standard,1,acbb471a5bea8aa242897d1aaad9c94deec6dd3b792f41601d1faafc350aab22,12.00,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,off,0,19b9eeac44b0179c6dd719213145266089801da1a9a6258ae8b32237a498bbd0,3.41,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,off,1,19b9eeac44b0179c6dd719213145266089801da1a9a6258ae8b32237a498bbd0,3.41,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,inside,0,1241873cc5cd10ee7e03eb3c7ac10b471ad8a9c75718cecfcea37317499280a9,3.41,60
+0.8,0.24mm Fine @FF AD5X 0.8 nozzle,inside,1,1241873cc5cd10ee7e03eb3c7ac10b471ad8a9c75718cecfcea37317499280a9,3.41,60
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,standard,0,b0d3c3a4a30be1be21dbb5a6807650f6d198c7404a506d52c7d835336a8ec877,7.99,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,standard,1,c4047287ac9b214f59056877063d18385241f23a74fb14e01d4cc8ba9492400a,7.99,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,off,0,b8ec4c2fd8b46f59a1ff5d5867435ade772eaa74af7ef6094817960f8a532fd2,4.01,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,off,1,b8ec4c2fd8b46f59a1ff5d5867435ade772eaa74af7ef6094817960f8a532fd2,4.01,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,inside,0,7ab653d93e4fdac12ceeec614b4a7b77724635c11c7b7185c5e8de57257822c5,4.01,27
+0.8,0.56mm Draft @FF AD5X 0.8 nozzle,inside,1,7ab653d93e4fdac12ceeec614b4a7b77724635c11c7b7185c5e8de57257822c5,4.01,27

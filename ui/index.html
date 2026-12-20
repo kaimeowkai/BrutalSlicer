@@ -1,0 +1,471 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self';"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Brutal Slicer</title><link rel="stylesheet" href="app.css"><link rel="stylesheet" href="bench.css?v=070"><link rel="stylesheet" href="themes.css?v=070"><link rel="stylesheet" href="library.css?v=070"><link rel="stylesheet" href="desk.css?v=070"></head><body><div id="wallpaper" aria-hidden="true"></div>
+<header><div class="brand"><i role="img" aria-label="Brutal Game Studios"></i>BRUTAL <span>SLICER</span></div>
+<nav><button data-page="monitor" class="active" data-icon="grid">Printers</button><button data-page="design" data-icon="tune">Design &amp; slice</button><button data-page="library" data-icon="layers">Profiles</button><button data-page="plates" data-icon="layers">Queue <small id="count">0</small></button><button data-page="log" data-icon="clock">Activity</button></nav>
+<div class="row"><button id="finderOpen" class="sub" title="Find tools and settings (Ctrl+K)" aria-label="Find tools and settings"><svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2"><circle cx="10" cy="10" r="6.5"/><path d="M15 15L21 21"/></svg><span>Find</span></button><button data-do="options" class="sub" title="Themes and preferences" data-icon="gear">Themes</button><button data-do="orca" title="Open the separate full OrcaSlicer editor" data-icon="open">Advanced</button></div></header>
+<main><section id="library" hidden>
+<div class="title"><div><div class="eyebrow">LOCAL SLICING &nbsp; / &nbsp; ORCA 2.5.4</div><h1>Printer profiles</h1></div><div class="row"><button id="saveAssembly">Multipart 3MF</button><button id="partsPack">STL pack</button><button data-page="design">Design</button><button id="runProfile" class="primary" disabled>Slice current design</button></div></div>
+<div id="catalogLayout"><aside class="well"><div id="inventory" class="muted">Loading profiles…</div>
+<input id="modelSearch" placeholder="Find a printer or brand" type="search" aria-label="Find printer"><select id="vendor" aria-label="Manufacturer"></select>
+<div class="row"><label><input type="checkbox" id="starred"> Favorites</label><label><input type="checkbox" id="passedOnly"> Tested slice</label></div>
+<div id="modelRows"></div></aside>
+<div class="profileBody"><div class="well" id="choice">
+<div class="stat"><h2 id="printerName">Select a profile</h2><button id="favorite" class="sub">☆ Favorite</button></div>
+<div id="machineNote" class="muted"></div><div class="profileGrid">
+<label>Nozzle preset<select id="variant"></select></label><label>Build plate<select id="bedKind"></select></label>
+<label>Layer preset<select id="processType"></select></label><label>Filament<select id="stock"></select></label></div>
+<div id="limits"></div><div id="stockInline"><button id="editChannelStock" hidden>Filament by color</button><button id="matchNozzles" hidden></button></div><p id="connection"></p><div id="eco" hidden><label>AD5X multicolor<select id="towerMode"><option value="standard">Standard prime tower</option><option value="off">No tower · experimental</option><option value="inside">No tower · infill first · experimental</option></select></label><p id="ecoWarn" hidden>Test with a small print. Expect a risk of color bleed, weak restarts or infill showing through. The AD5X still controls IFS purging.</p><div id="ecoGrid">
+  <button id="compareFaces" disabled>Find fewer color changes<span>Compare all six faces</span></button>
+  <button id="compareTower" disabled>Compare prime towers<span>Three slices · IFS can still purge</span></button>
+  <button id="shareCopies" disabled>Share color changes<span>Compare one copy with a batch</span></button>
+  <button id="separateColors">One plate per color<span>Print separately and assemble</span></button>
+ </div>
+ <div class="faceTools"><button id="lastFaces" hidden>Last face comparison</button><button id="lastGrid" hidden>Last batch</button><button id="openMod">Z-Mod preparation · PC only</button></div></div>
+
+<label id="routeBox" hidden><input type="checkbox" id="manualTools"> Use the tool groups from Manage colors</label>
+<div class="row ledits"><button id="applyProfile" class="primary">Use in Design</button><button id="editorOrca">OrcaSlicer</button><button id="editorBambu">Bambu Studio</button><button id="editorFlash">Flash Studio</button><button id="editorLegacy">FlashPrint</button></div></div>
+<div class="well" id="recipe"><div class="stat"><h2>Process settings</h2><span id="edits" class="muted"></span></div>
+<div class="row"><input id="settingSearch" type="search" placeholder="Search all settings" aria-label="Search all settings"><select id="settingCategory" aria-label="Setting category"></select><button id="compareRecipes" title="Compare, import or export process settings">Compare</button><button id="resetChanges">Reset</button></div>
+<div class="row recipes"><select id="savedRecipes" aria-label="Saved presets"></select><button id="storeRecipe">Save as</button><button id="restoreRecipe">Load</button><button id="removeRecipe">Remove</button></div>
+<div id="controlRows"></div><p class="muted">Empty fields use the preset. A percent sign sets a relative value where supported. Check the physical nozzle and filament before printing. Machine limits can only be lowered.</p></div></div></div></section>
+<section hidden id="design">
+<div class="designHead"><div class="row"><input id="partName" aria-label="Part name" maxlength="48" value="Mounting plate"><span id="draft" class="mono"></span></div><div class="row"><button id="testOpen">Test plate</button><button id="bookOpen">Plates</button><button id="newPart">New</button><button id="loadPart">Open / import</button><input id="designFile" type="file" accept=".stl,.obj,.3mf,.svg,.brutal" hidden><button id="openVersions">Recovery</button><button id="savePart">Save design</button><button id="saveSTL">Export STL</button></div></div>
+<div class="bench"><div class="bin toolbin"><div class="eyebrow">ADD SHAPE</div><div id="tools"></div><div class="stat"><h3>Parts</h3><span class="muted" id="partCount"></span></div><div id="parts"></div><div class="row edits"><button id="duplicate">Clone</button><button class="danger" id="removePart">Remove</button></div></div>
+<div id="partMenu" role="menu" aria-label="Component actions" hidden></div>
+<div id="viewport"><svg id="ruleLines" aria-hidden="true"></svg><div id="rulerTools" hidden>
+ <div><label title="Hold Alt for a free point"><input type="checkbox" checked id="ruleSnap"> Snap to vertex</label><button id="ruleClear">Reset</button><button id="ruleClose">Done</button></div>
+ <div id="ruleResult"></div>
+</div><div id="handles" hidden></div><div id="moveModes" hidden aria-label="Move constraint"><button data-mode="face">Face</button><button data-mode="xy">XY</button><button data-mode="xz">XZ</button><button data-mode="yz">YZ</button><button data-mode="z">Z only</button></div><div id="moveHint" hidden><strong></strong><span></span><div>Click to place · Esc to cancel</div></div><div class="viewBtns"><div class="row"><button id="undoD" title="Undo">↶</button><button id="redoD" title="Redo">↷</button></div><div class="row"><button id="cutOpen" title="Cut the design at a measured height or across X or Y">Cut</button><button id="ruleToggle" title="Measure distance (Q)">Measure</button><button id="iso">3D</button><button id="topView">Top</button><button id="fit">Fit</button></div></div><div id="modelHint">Loading the local geometry engine…</div><div id="measure"></div><div id="plateLabel">AD5X &nbsp; / &nbsp; 220 × 220 mm</div></div>
+<div class="bin inspector"><div class="switch"><button id="editTab" class="selected">Design</button><button id="sliceTab">Slice</button></div>
+<div id="materialBadge"><button id="pickChannel">Part color</button><button id="openPalette">Manage colors</button><button id="paintToggle">Paint</button><button id="layoutOpen" class="layoutAction" title="Repeat or arrange parts">Layout</button></div>
+<div id="paintTools" hidden>
+ <div class="paints"><select id="paintMode" aria-label="Paint method"><option value="brush">Brush</option><option value="plane">Plane fill</option><option value="band">Height band</option><option value="erase">Eraser</option></select><select id="paintChannel" aria-label="Paint color"></select></div>
+ <label><span id="paintSizeLabel">Radius · mm</span> <input id="paintSize" min=".1" max="100" type="number" step=".1" value="2"></label>
+ <div id="paintNote"></div><div>Right drag to orbit · Esc to finish · Ctrl+Z to undo</div><button id="clearPaint">Clear selected part</button>
+</div><div id="props"></div><div id="profileStatus" hidden><h3 id="activeMachine"></h3><p id="activeProcess"></p><p id="activeStock"></p><button data-page="library">Edit settings</button><button id="basicAD">Back to quick AD5X</button></div>
+<div hidden id="sliceFields"><div class="eyebrow">AD5X • 0.4 mm • PLA</div>
+<button class="chooseProfile" data-page="library">Nozzles, speed &amp; flow →</button><div id="settingsGrid"></div>
+<label>Infill pattern<select id="pattern"><option>Gyroid</option><option>Grid</option><option>Rectilinear</option><option>Honeycomb</option><option>Cubic</option></select></label>
+<label><input type="checkbox" id="support">Generate supports</label><label><input id="tree" type="checkbox" checked>Use tree supports when enabled</label><label><input type="checkbox" id="brim">Add 5 mm outer brim</label>
+<details><summary>Custom acceleration · mm/s²</summary><div id="accels"></div></details>
+<p class="muted">Textured PEI plate. Check the physical nozzle, material and support settings before printing.</p></div>
+<div class="dock"><button id="profileLink" data-page="library">Printer profiles</button><button id="sliceLocal" class="primary">Slice plate</button><div id="resultNote" class="muted">Local processing • no automatic start</div></div></div></div>
+<div class="designFoot"><span>Ctrl-click to select multiple &nbsp; · &nbsp; Shift-click a range in Parts &nbsp; · &nbsp; Shift-drag to move &nbsp; · &nbsp; Right-click for tools</span><span>Dimensions in mm &nbsp; · &nbsp; Bed center = X0 Y0</span></div></section>
+<section id="preview" hidden><div class="title"><div class="grow clip"><div class="eyebrow">SLICED PLATE</div><h2 id="viewTitle" class="clip"></h2></div><div class="row"><button data-page="design">Design</button><button id="rawSave">G-code</button><button id="sendToEditor">Open in editor</button><button id="usbSave">Export 3MF</button><button id="toPrinter" class="primary">Review & send</button></div></div>
+<div class="sliceBench"><div id="sheet"><canvas id="paths3d" aria-label="3D sliced toolpaths"></canvas><canvas hidden id="plot"></canvas>
+<div class="pathTools"><div class="row"><button id="volMode" class="lit">3D</button><button id="flatMode">2D</button></div>
+<div class="row" id="pathViews"><button id="pathIso">Iso</button><button id="pathTop">Top</button><button id="pathFront">Front</button><button id="pathRight">Right</button><button id="pathFit">Fit</button></div><button hidden id="fit2D">Fit layer</button></div>
+<div id="viewLoading" role="status">Reading G-code…</div><div id="pathHelp">Drag to orbit · Right-drag to pan · Wheel to zoom</div></div>
+<div class="bin"><div class="eyebrow">TOOLPATH</div><h2 id="layerLabel">Reading G-code…</h2><p id="layerInfo"></p>
+<input aria-label="Layer" id="range" min="1" max="1" type="range" value="1"><div class="row"><button id="downLayer">−</button><input aria-label="Jump to layer" type="number" id="layerN" min="1" value="1"><button id="upLayer">+</button></div>
+<button id="labOpen">Layer analysis</button><div class="row layerActions"><button id="firstPath">First</button><button id="layerPlay">Play</button><button id="allPaths">Full plate</button></div>
+<label class="isolation"><input id="soloPath" type="checkbox">Only this layer</label>
+<select id="viewMode" aria-label="Color paths by"><option value="0">Line type</option><option value="1">Filament color</option><option value="2">Print speed</option><option value="3">Volumetric flow estimate</option><option value="4">Layer height</option></select><div id="colorKey"></div><div class="legend" id="types"><button data-role="1" aria-pressed="true">Walls</button><button data-role="2" aria-pressed="true">Infill</button><button data-role="3" aria-pressed="true">Support</button><button data-role="0" aria-pressed="true">Other</button></div>
+<button id="openPairs" hidden>Color change planner</button><button id="timingDirect" hidden>Test early changes</button><details id="waste" class="auditCard" hidden><summary>Color changes &amp; waste</summary>
+<div id="wasteTotals"></div><div id="flowTable"></div>
+<div class="auditRow"><button id="swapPrev" title="Previous change">‹</button><label>Change <input id="swapN" type="number" min="1" value="1"></label><button id="swapNext" title="Next change">›</button></div>
+<div id="swapStats"></div>
+<div id="residual">
+<label>Effective lead · filament mm<input id="leadMM" type="number" placeholder="Measured" step="0.1" min="0" max="5000"></label>
+<label>Mixed transition · mm³<input id="mixVol" type="number" placeholder="Measured" min="0" max="5000" step="1"></label>
+<div class="auditRow"><button id="storePair">Save for this pair</button><button id="clearPair">Clear</button></div><div id="swapMath"></div>
+<button id="showLead" hidden>Locate estimated move</button>
+<p>Simulation only. Use measured feed until the color first changes and the volume until it clears. Cutter distance alone misses melt mixing. IFS controls the actual switch and can purge separately.</p></div>
+<button id="showSwap">View change layer</button></details>
+<details class="auditCard" id="inspection"><summary>Inspect layer moves</summary>
+ <div id="traceBar" hidden><strong id="traceLabel"></strong><div id="traceLinks"></div><div id="traceXY"></div>
+ <div><button id="traceZoom">Focus in 3D</button><button id="traceReturn">Timing</button><button id="traceOff">Clear</button></div></div>
+<div class="auditRow"><label><input id="showTravel" type="checkbox"> Travel</label><label><input type="checkbox" id="showRetract"> Retract</label><label><input id="showSeams" type="checkbox"> Wall starts</label></div>
+<div class="auditRow"><button id="movePrev">‹</button><label>Move <input id="moveN" type="number" min="1" value="1"></label><button id="moveNext">›</button></div>
+<input type="range" aria-label="Choose move" id="moveSeek" min="1" value="1"><div id="moveStats"></div><small>Current layer · straight chords for arcs · wall starts approximate seams</small>
+</details>
+<div id="viewStats"></div><p id="arcNote" class="muted"></p></div></div></section>
+<section id="monitor"><div class="title"><div><div class="eyebrow">LOCAL WI-FI &nbsp; / &nbsp; AD5X</div><h1>Printer overview</h1></div><div class="row"><button data-do="scan" data-icon="wifi" id="scan">Find printers</button><button class="primary" data-do="add" data-icon="plus">Add sliced plate</button></div></div>
+<div id="cards"></div><div class="stat hostsTitle"><h2>Additional printers</h2><button id="hostAdd">Add read-only host</button></div><div id="otherHosts"></div>
+<div class="title minor"><h2>Plate queue</h2><button data-page="plates" class="sub">View all &nbsp; →</button></div><div id="short"></div></section>
+<section hidden id="plates"><div class="title"><div><div class="eyebrow">LOCAL FILES</div><h1>Plate queue</h1></div><div class="row"><button data-page="design" data-icon="tune">Design</button><button data-do="slice" data-icon="layers">Quick slice</button><button class="primary" data-do="add" data-icon="plus">Add sliced plate</button></div></div><p>Use Design &amp; slice for new parts, Quick slice for a trusted Orca 3MF project, or add a sliced 3MF. Each print needs confirmation.</p><div class="queueFilter"><input id="queueSearch" type="search" placeholder="Search plates or filament" aria-label="Search plates or filament"><select id="queueSort" aria-label="Sort plates"><option value="new">Newest first</option><option value="old">Oldest first</option><option value="name">Name A–Z</option><option value="time">Shortest first</option><option value="weight">Lightest first</option></select>
+<label><input type="checkbox" id="warnOnly">Warnings only</label></div>
+<div class="stat"><div class="queueTotals" id="queueTotals"></div><button id="batchOpen">Plan a batch</button></div><div id="list"></div></section>
+<section hidden id="log"><div class="title"><div><div class="eyebrow">THIS COMPUTER</div><h1>Activity</h1></div><button data-do="folder" data-icon="open">Local files</button></div><input type="search" id="eventSearch" placeholder="Search local activity" aria-label="Search local activity"><div id="events"></div></section>
+<footer><span id="summary">Checking local connections…</span><span id="process"></span><span>BRUTAL SLICER &nbsp; / &nbsp; 0.7.0</span></footer></main>
+<dialog id="versions"><div class="title"><h2>Design recovery</h2><button id="closeVersions" aria-label="Close recovery" class="sub">✕</button></div><p class="muted">Your last six copies stay on this PC. The editor keeps one before starting a new design, replacing a project, or restoring a copy. Use Save design for permanent files.</p><button id="checkpoint" class="primary">Keep a copy now</button><div id="backupList"></div></dialog>
+<dialog id="threads" aria-labelledby="threadTitle">
+<div class="title"><div><div class="eyebrow" id="threadKind"></div><h2 id="threadTitle">Add threads</h2></div><button class="sub" aria-label="Close" id="threadClose">✕</button></div>
+<div class="threadViz"><svg id="threadPlot" viewBox="0 0 440 102" aria-label="Axial thread profile"></svg>
+<div class="stat"><span id="threadMin"></span><span id="threadMax"></span></div></div>
+<label>Size and pitch<select id="threadPreset"></select></label>
+<div class="dimensions">
+<label>Nominal diameter · mm<input required id="threadDiameter" type="number" min="2" max="220" step="any"></label>
+<label>Pitch · mm per turn<input required id="threadPitch" type="number" min="0.4" max="16" step="any"></label>
+<label>Direction<select id="threadHand"><option value="right">Right-hand</option><option value="left">Left-hand</option></select></label>
+<label>Clearance per side · mm<input required id="threadGap" type="number" min="0" max="2" step="any"></label>
+</div>
+<p id="threadNotes"></p><div id="threadWarn" role="status"></div>
+<div class="stat"><button class="danger sub" id="threadRemove">Remove threads</button><div class="row"><button id="threadCancel" class="sub">Cancel</button><button id="threadApply" class="primary">Apply threads</button></div></div>
+</dialog>
+<dialog id="sketchPad" aria-labelledby="sketchTitle">
+<div class="title"><div><div class="eyebrow">SKETCH · XY PLANE</div><h2 id="sketchTitle">Draw an outline</h2></div><div class="row"><button id="strokeUndo">Undo</button><button id="strokeClear">Clear</button><button class="sub" id="closePad" aria-label="Close sketch">✕</button></div></div>
+<div class="sketchLayout"><div id="paper"><canvas id="pen"></canvas><div id="drawPrompt">Draw freehand or click to add corners</div><div class="mono">10 mm grid</div></div>
+<div class="padOptions">
+<h3>Outline</h3><div class="switch"><button id="exactPen" class="selected">As drawn</button><button id="softPen">Smooth</button></div>
+<label id="smoothBox" hidden>Smoothing <input type="range" id="smoothAmount" min="1" max="6" value="3"></label>
+<p>Drag to draw. The ends connect automatically. Continue the line or click to add points.</p>
+<h3>Dimensions · mm</h3>
+<div class="dimensions"><label>Width X<input id="drawX" type="number" min="0.1" max="500" step="any" required></label><label>Depth Y<input id="drawY" type="number" min="0.1" max="500" step="any" required></label></div>
+<label><input type="checkbox" id="drawRatio">Lock proportions</label>
+<label>Height Z<input id="drawZ" type="number" min="0.1" max="500" step="any" value="10" required></label>
+<div id="padError" role="status"></div>
+<button class="primary" id="createSketch">Create shape</button><button class="sub" id="cancelSketch">Cancel</button>
+</div></div></dialog>
+<dialog id="palette"><div class="title"><div><div class="eyebrow">DESIGN MATERIALS</div><h2>Colors &amp; tools</h2></div><button id="closePalette">Done</button></div>
+ <label>Hardware plan<select id="planMode"><option value="AD5X">AD5X · 4 IFS slots</option><option value="AMS">Bambu · single head + AMS</option><option value="Dual">Bambu · two heads</option><option value="Creator">Flashforge Creator 5 series</option><option value="H2C">Bambu H2C · Vortek + AMS</option><option value="H3C">Bambu H3C · Swaptek + AMS</option><option value="Custom">Custom multipart export</option></select></label><div id="planText"></div>
+ <div id="channels"></div>
+ <button id="remapExact" hidden></button>
+ <details id="remapTools"><summary>Replace a color across this plate</summary>
+  <div><label>From<select id="remapFrom"></select></label><label>Use instead<select id="remapTo"></select></label><button id="remapApply">Replace all</button></div>
+  <p class="muted">Reassigns solids and paint to the destination filament and nozzle settings. Undo restores the design. This does not configure automatic spool backup.</p>
+ </details><div class="row"><button id="addColor">Add color</button><button id="dropColor">Remove last</button><button id="exportPlan">Export parts</button><button id="separatePlan">One plate per color</button></div>
+ <p>Assign a color to selected solids. Later parts take priority where solids overlap. Cuts apply to every color. Physical IFS slots are chosen during transfer.</p></dialog>
+ <dialog id="modal"><div class="title"><h2 id="caption"></h2><button class="sub" data-do="close" aria-label="Close dialog">✕</button></div><div id="body"></div><div id="issue"></div></dialog>
+<dialog id="soloBox" class="deskDialog" aria-labelledby="soloTitle">
+ <div class="deskHead"><div><div class="eyebrow">AD5X   /   SEPARATE PRINTS</div><h2 id="soloTitle">One plate per color</h2></div><button id="soloClose">Close</button></div>
+ <div class="soloMain">
+  <p>For pieces you can fit or glue together. Each print uses one spool. Startup priming and loading between jobs can still use filament.</p>
+  <div id="soloFields">
+   <label>Keep full size<select id="soloBase"></select></label>
+   <label>Other pieces · XY inset per side (mm)<input id="soloFit" type="number" min="0" max="1" step=".05" value="0"></label>
+   <label>Bed spacing (mm)<input id="soloGap" type="number" min="1" max="50" step=".5" value="5"></label>
+   <button id="soloCheck">Recheck</button>
+  </div>
+  <p class="muted">Zero keeps exact dimensions. Optional inset shrinks every outer edge and enlarges holes on straight extrusions, keeping height. Use a small fit test first.</p>
+  <h3 id="soloSummary"></h3><div id="soloList"></div>
+  <p id="soloMsg" role="status"></p>
+ </div>
+ <div class="deskFoot"><p class="muted">Bakes paint and cuts into independent meshes. Each piece moves down onto its own plate by color. The original stays editable.</p><button id="soloApply" class="primary">Add color plates</button></div>
+</dialog>
+<dialog id="shareBox" class="deskDialog" aria-labelledby="shareTitle">
+ <div class="deskHead"><div><div class="eyebrow">AD5X   /   BATCH SLICING</div><h2 id="shareTitle">Share color changes</h2></div><button id="shareClose">Close</button></div>
+ <div class="shareBody">
+  <p>Compare repeating one print with putting multiple copies on a single plate. Prints that share the same colors on the same layers can reuse the same switches and tower.</p>
+  <div id="shareFields"><label>Bed face<select id="shareFace"><option value="0">Original</option><option value="1">Top</option><option value="2">Left</option><option value="3">Right</option><option value="4">Front</option><option value="5">Back</option></select></label><label>Copies<input id="shareCount" type="number" min="2" max="16" step="1" value="4"></label><label>Gap · mm<input id="shareGap" type="number" min="4" max="40" step="any" value="8"></label><label>Extra g / switch<input type="number" id="shareWaste" min="0" max="100" step="any" placeholder="If measured"></label><button class="primary" id="tryGrid">Compare two slices</button></div>
+  <p class="muted" id="shareMode"></p>
+  <div id="shareOutput" hidden>
+   <h3 id="shareResult"></h3><p id="shareCost" class="muted"></p>
+   <div id="shareCards"></div>
+   <p id="shareNotes"></p>
+  </div>
+ </div>
+ <div class="deskFoot"><p class="muted">Replicates the entire current design. The original is unchanged. Check brims, supports, gaps and tower clearance in Preview. Both alternatives use the selected face and go to Queue.</p></div>
+</dialog>
+<dialog id="faces" class="deskDialog" aria-labelledby="facesTitle">
+ <div class="deskHead"><div><div id="faceCaption" class="eyebrow"></div><h2 id="facesTitle">Fewer color changes</h2></div><button id="closeFaces">Close</button></div>
+ <div id="faceBody">
+  <div id="faceInputs">
+   <div><h3 id="faceSummary" aria-live="polite"></h3><p id="faceNote" class="muted"></p></div>
+   <label>Rank by<select id="faceOrder"><option value="changes">Color changes</option><option value="grams">Material</option><option value="time">Print time</option><option value="base">Bed contact</option></select></label>
+   <label>Extra g / switch<input type="number" id="faceWaste" min="0" max="100" step="any" placeholder="If measured"></label>
+  </div>
+  <div id="faceRows"></div>
+  <p id="faceTip" class="muted"></p>
+ </div>
+ <div class="deskFoot"><p class="muted">Each successful slice is in Queue. Review the base, supports, tower and layer strength before printing. Your design stays as drawn.</p><button id="faceBatch">Batch top row</button><button id="faceQueue">Open queue</button></div>
+</dialog>
+<dialog id="comparison"><div class="stat"><h2>AD5X · prime tower comparison</h2><button id="closeComparison">Close</button></div>
+<div id="towerRows"></div><label>Measured extra IFS waste per switch, g <input id="extraWaste" type="number" min="0" max="100" step="any" placeholder="Optional"></label><div id="realTotals"></div><p id="towerSummary"></p><div id="leadPanel">
+ <div class="leadHeading"><strong>Early-cut simulation</strong><span>Analysis only</span></div>
+ <p class="muted">Check the preceding filament length and the uninterrupted sparse infill after each switch. Saved measurements are directional. Use test values for missing pairs.</p>
+ <div class="leadFields">
+  <label>Filament lead (mm)<input id="tryLead" type="number" min="0" max="5000" step=".1" placeholder="Measured"></label>
+  <label>Blend volume (mm³)<input id="tryMix" type="number" min="0" max="5000" step=".1" placeholder="Measured"></label>
+  <label>Lead error (± mm)<input id="tryPad" type="number" min="0" max="100" step="any" value="0"></label>
+  <label><input type="checkbox" id="trySaved" checked> Use saved pairs first</label>
+ </div>
+ <div id="leadInputs" class="muted"></div>
+ <div id="leadTable"></div><p id="leadScore"></p>
+ <p id="leadNotes" class="muted"></p>
+</div>
+<p class="muted">All three plates are in Queue. Infill first puts sparse infill ahead of walls where possible. It may show through thin walls. The estimates cover sliced material. Internal IFS purge waste may be extra. A tower helps stabilize flow after a switch. Check the first color changes on a small sample before relying on towerless printing.</p></dialog><dialog id="channelDialog" aria-labelledby="stockHeading" class="deskDialog">
+ <div class="deskHead"><div><div id="stockContext" class="eyebrow"></div><h2 id="stockHeading">Filament by color</h2></div><button id="closeStock" title="Discard uncommitted channel edits">Cancel</button></div>
+ <div class="stockLayout">
+  <div class="channelAside"><p class="eyebrow">DESIGN CHANNELS</p><div id="channelTabs"></div><p class="muted">Only visible channels are sliced. Assign the physical slots during printer review.</p></div>
+  <div class="channelDetail">
+   <div class="stat"><h3 id="channelTitle"></h3><button id="stockReset">Use defaults</button></div>
+   <div class="stockPair"><label>PLA preset<select id="channelFilament"></select></label><label>Spool note<input id="channelNote" type="text" placeholder="Brand, finish or spool name" maxlength="56"></label></div>
+   <div class="stockSummary" id="stockSummary"></div>
+   <div class="stockPair"><label>Saved for this nozzle<select id="stockBookmarks"></select></label><div class="row"><button id="stockSave">Save as</button><button id="stockLoad">Load</button><button id="stockDelete">Delete</button></div></div>
+   <div id="stockControls"></div>
+  </div>
+ </div>
+ <p class="stockProblem" id="stockProblem" role="status"></p>
+ <div class="deskFoot"><p class="muted">Channel settings override shared filament edits. Blank fields inherit the displayed values.</p><button id="copyStock">Copy to all</button><button id="commitStock" class="primary">Apply to design</button></div>
+</dialog>
+<div id="localJob" hidden role="status"><div><strong id="localStage">Slicing locally</strong><span id="localClock"></span><div><progress id="jobBar"></progress></div></div><button id="cancelLocal">Stop slicing</button></div><dialog class="deskDialog" id="modBox" aria-labelledby="modTitle">
+ <div class="deskHead"><div><div class="eyebrow">OPTIONAL   /   THIRD-PARTY SOFTWARE</div><h2 id="modTitle">AD5X · Z-Mod preparation</h2></div><button id="modClose">Close</button></div>
+ <div class="modBody">
+  <p id="modFirst">The first installation requires hands-on work at the printer. Brutal Slicer can check and save the mod archive on this PC. It cannot install it over Wi-Fi.</p>
+  <div id="modUnits"></div>
+  <p class="muted">Last reported firmware is shown for reference. A version number alone cannot confirm hardware compatibility or tell whether Z-Mod is installed.</p>
+  <div class="modGrid">
+   <div><h3>What the PC can do</h3><p>Check the project’s release on GitHub. Select the standard AD5X file, match its size and SHA-256, and save the unopened archive under this app’s Local folder.</p></div>
+   <div><h3>What still needs you</h3><p>The project calls for a factory reset and stock firmware preparation, USB media, power cycles and calibration. Settings can be lost. Check the chute position and read the guide before deciding.</p></div>
+  </div>
+  <p>Skipping a chute purge still leaves old plastic in the nozzle. Z-Mod alone cannot guarantee clean transitions, and this app does not change any printer settings.</p>
+  <div id="modFile"><strong>AD5X-zmod-1.7.8.tgz · 134 MB</strong><p id="modState" role="status">No download started. Preparing the file contacts GitHub. No printer data is sent.</p></div>
+ </div>
+ <div class="deskFoot"><button id="modGuide">Project guide ↗</button><div class="row"><button id="modCheck">Check local file</button><button id="modPrepare" class="primary">Download &amp; verify on PC</button><button id="modStop" hidden>Cancel download</button><button id="modFolder" hidden>Open folder</button></div></div>
+</dialog>
+<dialog id="chuteBox" class="deskDialog" aria-labelledby="chuteTitle">
+ <div class="deskHead"><div><div class="eyebrow">AD5X   /   PLA</div><h2 id="chuteTitle">Measure chute waste</h2></div><button id="chuteClose">Close</button></div>
+ <div class="chuteBody">
+  <p id="chutePlate"></p>
+  <p class="muted">After the print has finished and cooled, weigh only the loose chute waste from this completed job. Exclude the tower, model, packaging and unrelated scraps. Subtract any known startup or end waste that was included.</p>
+  <div class="chuteFields">
+   <label>Printer<select id="chuteUnit"></select></label>
+   <label>Chute waste · g<input id="chuteMass" type="number" min="0" max="10000" step="any" placeholder="Measured"></label>
+   <label>Subtract · g<input id="chuteBase" type="number" min="0" max="10000" value="0" step="any"></label>
+   <button id="chuteRecord" disabled>Save reading</button>
+  </div>
+  <p id="chuteEstimate" role="status"></p>
+  <div id="chuteRecords"></div>
+  <div class="chuteBalance"><div><h3 id="chuteAverage"></h3><p id="chuteEffect" class="muted"></p></div><button id="chuteUndo" hidden>Undo removal</button></div>
+  <p class="muted">Readings stay on this PC for the selected printer and nozzle. The average weights each run by its switch count. Material, color order and settings can affect it. Chute weight cannot tell us the cutter distance.</p>
+ </div>
+ <div class="deskFoot"><p class="muted" id="chuteNote">Use average updates your shared planning allowance for comparisons and Queue. No printer setting changes.</p><button id="chuteUse" class="primary" disabled>Use average</button></div>
+</dialog>
+<dialog id="timingBox" class="deskDialog" aria-labelledby="timingTitle">
+ <div class="deskHead">
+  <div><div class="eyebrow">AD5X   /   SIMULATION ONLY</div><h2 id="timingTitle">Early color change</h2></div>
+  <div class="row"><button id="timingPairs">Color pairs</button><button id="timingClose">Close</button></div>
+ </div>
+ <div class="timingBody">
+  <p id="timingWarning">Stock IFS controls cutting and purging. This models a switch with no chute or tower feed. It cannot send a cut command or change a print.</p>
+  <details id="timingRoom"><summary id="roomHeadline"></summary><p class="muted" id="roomSplit"></p><div id="roomChart"></div>
+  <div class="row"><button id="roomTooSmall">Show zero-room changes</button><button id="roomLargest">Largest window</button></div></details>
+  <label id="internalOpt"><input id="timingInternal" type="checkbox"> Include internal solid infill · optimistic estimate, color may show through skins</label>
+  <div class="timingFields">
+   <label title="How much outgoing filament prints after a cut before you see the first color shift">Lead · filament mm<input type="number" id="timingLead" min="0.001" max="5000" step="any" placeholder="Test value"></label>
+   <label title="Volume from the first sign of new color until the new color is clean">Blend · mm³<input type="number" id="timingBlend" min="0.001" max="5000" step="any" placeholder="Test value"></label>
+   <label title="Allow the first color shift to be this many mm of filament earlier or later">Lead error · ± mm<input type="number" id="timingPad" min="0" max="100" step="any" value="0"></label>
+   <label>Measurements<select id="timingUse"><option value="saved">Saved pairs first</option><option value="test">Use test values only</option><option value="only">Saved pairs only</option></select></label>
+   <button id="timingExample">Try example</button>
+  </div>
+  <p class="muted" id="timingInfo"></p>
+  <div id="timingCounts"></div>
+  <div id="timingLower">
+   <div>
+    <div class="timingNav">
+     <select id="timingFilter" aria-label="Filter changes"><option value="all">All switches</option><option value="fit">Fits in infill</option><option value="advance">Uses earlier infill</option><option value="void">No nearby infill</option><option value="space">Too little infill</option><option value="feed">Too little feed</option><option value="overlap">Too close</option><option value="missing">No measurement</option><option value="uncertain">Uncertain lead</option></select>
+     <button id="timingPrev" aria-label="Previous page">‹</button><button id="timingNext" aria-label="Next page">›</button>
+    </div>
+    <div id="timingRange" class="muted"></div><div id="timingRows"></div>
+   </div>
+   <div id="timingDetail">
+    <div class="stat"><h3 id="timingIndex"></h3><div id="timingPair"></div></div>
+    <p id="timingDecision" role="status"></p>
+    <div id="timingBand"><div id="timingSafe"></div><div id="timingMixed"></div><div id="timingCenter"></div></div>
+    <div class="stat muted"><span id="timingTail"></span><span id="timingHead"></span></div>
+    <p id="timingExplain" class="muted"></p>
+    <div id="timingPoints"></div>
+    <button id="timingInspect">Inspect original change</button>
+   </div>
+  </div>
+ </div>
+ <div class="deskFoot"><p class="muted">Lead is the feed from cutting to the first tint. Blend runs from first tint to clean color. A fit assumes the selected contiguous infill can hide the entire blend. Thin skins can still show color through them.</p></div>
+</dialog>
+<dialog id="pairBoard" class="deskDialog" aria-labelledby="pairTitle">
+ <div class="deskHead"><div><div class="eyebrow" id="pairMachine"></div><h2 id="pairTitle">Color change planner</h2></div><button id="closePairs">Done</button></div>
+ <div class="pairBody">
+  <div id="pairNumbers"></div>
+  <div class="pairLayout">
+   <div>
+    <div class="stat"><h3>Switch count</h3><span class="muted">From ↓ &nbsp; To →</span></div>
+    <div class="matrixScroll"><div id="pairGrid"></div></div>
+    <div id="toolBreakdown"></div>
+   </div>
+   <div>
+    <div class="stat"><h3 id="pairDirection"></h3><span class="muted" id="pairRange"></span></div>
+    <div class="pairTuning" id="pairTune">
+     <label>Lead · filament mm<input id="pairLead" type="number" min="0" max="5000" step="any" placeholder="Measured"></label>
+     <label>Blend · mm³<input id="pairBlend" type="number" min="0" max="5000" step="any" placeholder="Measured"></label>
+     <button id="pairSave">Save pair</button><button id="pairReset">Clear</button>
+    </div>
+    <p id="pairSummary" role="status"></p>
+    <div class="stat"><label>Show<select id="pairFilter"><option value="0">All switches</option><option value="1">Infill first</option><option value="2">Too little infill</option><option value="3">Blend fits</option></select></label><div class="row"><button id="pairBack">‹</button><span id="pairNum"></span><button id="pairForward">›</button></div></div>
+    <div class="changeTable"><table><thead><tr><th>Change</th><th>Layer</th><th>Old feed</th><th>Infill first</th><th></th></tr></thead><tbody id="pairRows"></tbody></table></div>
+   </div>
+  </div>
+ </div>
+ <div class="deskFoot"><p class="muted" id="pairLimits"></p><button id="chuteOpen" hidden>Measure chute waste</button><button id="timingOpen" class="primary" hidden>Test early changes</button></div>
+</dialog>
+<input id="svgFile" type="file" accept=".svg" hidden>
+<dialog id="finder" class="deskDialog" aria-labelledby="findLabel">
+ <div class="deskHead"><div><div id="findLabel" class="eyebrow">FIND A TOOL OR SETTING</div></div><button id="findClose">Esc</button></div>
+ <div class="findQuery"><input type="search" id="findText" aria-label="Find tools and settings" autocomplete="off" placeholder="Try extruder speed, make a nut, support or purge…"></div>
+ <div id="findResults"></div>
+ <div class="deskFoot"><span id="findCount" class="muted"></span><span class="muted">↑ ↓ Select &nbsp; · &nbsp; Enter Open &nbsp; · &nbsp; Ctrl+K Find</span></div>
+</dialog>
+
+<dialog class="deskDialog" id="testBox" aria-labelledby="testLabel">
+ <div class="deskHead"><div><div class="eyebrow">DESIGN  /  CALIBRATION</div><h2 id="testLabel">Make a test plate</h2></div><button id="testClose">Cancel</button></div>
+ <div class="calibrationBody">
+  <div class="calibrationChoices">
+   <button data-sample="switch"><b>Color changes</b><span>Two to four PLA colors</span></button>
+   <button data-sample="fit"><b>Pin clearance</b><span>Five graduated holes</span></button>
+   <button data-sample="thread"><b>Thread fit</b><span>One post and three nuts</span></button>
+   <button data-sample="patch"><b>First layer</b><span>Five patches on the bed</span></button>
+   <button data-sample="size"><b>Dimensional check</b><span>Cube and wall thickness</span></button>
+   <button data-sample="bridge"><b>Bridging</b><span>Three graduated spans</span></button>
+  </div>
+  <div class="calibrationContent">
+   <svg id="testDiagram" viewBox="0 0 460 190"></svg>
+   <div class="stockPair" id="testFields"></div>
+   <h3 id="testPurpose"></h3><p class="muted" id="testNotes"></p>
+  </div>
+ </div>
+ <div class="deskFoot"><p class="muted" id="testMsg">Creates a separate, editable plate. Check your profile before slicing.</p><button id="testApply" class="primary">Add test plate</button></div>
+</dialog>
+
+<dialog class="deskDialog" id="layerLab" aria-labelledby="labTitle">
+ <div class="deskHead"><div><div class="eyebrow">PREVIEW  /  G-CODE</div><h2 id="labTitle">Layer analysis</h2></div><button id="labClose">Close</button></div>
+ <div class="labMain">
+  <div class="labControls"><label>Plot<select id="labMode"><option value="0">Deposited material · g</option><option value="1">Support · g</option><option value="2">Tower · g</option><option value="3">Travel · mm</option><option value="4">Peak print speed · mm/s</option><option value="5">Peak flow · mm³/s</option><option value="6">Retractions</option><option value="7">Tool changes</option><option value="8">Sparse infill · mm³</option></select></label>
+   <label>Layer<input id="labLayer" type="number" min="1" step="1"></label>
+   <label>Height<input id="labZ" type="number" min="0" step="any"></label>
+   <label>Unit<select id="labUnits"><option value="1">mm</option><option value="25.4">in</option></select></label>
+   <button id="labPeak">Go to peak</button>
+  </div>
+  <div class="labGraph"><svg id="labChart" viewBox="0 0 900 245" preserveAspectRatio="none" aria-label="Layer plot. Click or drag to select a layer."></svg></div>
+  <div class="stat"><strong id="labPick"></strong><span id="labTop" class="muted"></span></div>
+  <div class="batchMetrics" id="labMetrics"></div>
+  <p class="muted" id="labTotals"></p>
+  <p class="muted">Grams are estimated from deposited paths, including supports and tower, excluding custom commands and internal purge. Speeds are commanded. Flow uses straight XY extrusions at least 0.05 mm long.</p>
+ </div>
+ <div class="deskFoot"><p id="labMsg" class="muted"></p><button id="labInspect">View layer</button><button id="labAbove" class="primary">View next layer</button></div>
+</dialog>
+
+<dialog id="recipeDiff" class="deskDialog" aria-labelledby="diffTitle">
+ <div class="deskHead"><div><div id="diffMachine" class="eyebrow"></div><h2 id="diffTitle">Compare settings</h2></div><button id="diffClose">Done</button></div>
+ <div class="diffTop">
+  <div class="diffPick">
+   <label>Compare with<select id="diffSource"></select></label>
+   <label>Layer preset<select id="diffProcess"></select></label>
+   <label>Filament<select id="diffStock"></select></label>
+  </div>
+  <div class="diffTools"><input type="search" placeholder="Filter by label, group or key" id="diffQuery" aria-label="Search settings"><label><input type="checkbox" id="diffChanged" checked> Differences only</label>
+   <button id="diffRead">Import</button><input type="file" accept=".brutalpreset" hidden id="diffFile">
+   <button id="diffWrite">Export current</button>
+  </div>
+  <p id="diffInfo" class="muted" role="status"></p>
+ </div>
+ <div class="diffHead"><span>Setting</span><span>Current</span><span>Compared</span><span>Copy</span></div>
+ <div id="diffRows"></div>
+ <div class="deskFoot"><p class="muted" id="diffHint"></p><button id="diffSelect">Select visible</button><button id="diffApply" class="primary">Copy selected</button></div>
+</dialog>
+
+<dialog id="copiesBox" class="deskDialog" aria-labelledby="repeatLabel">
+ <div class="deskHead"><div><div class="eyebrow">DESIGN  /  PLACEMENT</div><h2 id="repeatLabel">Repeat selection</h2></div><button id="copiesCancel">Cancel</button></div>
+ <div class="cutContent">
+  <div><canvas id="copiesChart" width="720" height="520"></canvas><p class="muted" id="copiesLegend">Top view · Outlines show part bounds. Check intersections in Design.</p></div>
+  <div class="cutFields" id="copiesFields">
+   <label>Pattern<select id="copiesStyle"><option value="grid">Rows and columns</option><option value="ring">Circular pattern</option><option value="line">Linear pattern in 3D</option><option value="pack">Arrange independent parts</option></select></label>
+   <div class="stockPair">
+    <label id="copiesNumLabel"><span>Columns</span><input type="number" id="copiesCount" min="1" max="200" value="3"></label>
+    <label id="copiesYLabel">Rows<input type="number" id="copiesRows" min="1" max="200" value="2"></label>
+   </div>
+   <div id="copiesXY" class="stockPair"><label><span>Step X (mm)</span><input type="number" id="copiesX" step=".1"></label><label><span>Step Y (mm)</span><input type="number" id="copiesY" step=".1"></label></div>
+   <div id="copiesRing"><div class="stockPair"><label>Radius (mm)<input type="number" id="copiesRadius" min=".01" step=".1"></label><label>Start angle (°)<input type="number" id="copiesAngle" step="1"></label></div>
+    <label>Angular span (°)<input type="number" id="copiesSpan" min="-360" max="360" step="1" value="360"></label>
+    <label class="copiesCheck"><input type="checkbox" id="copiesRotate" checked> Rotate each copy</label>
+   </div>
+   <label id="copiesZLabel">Step Z (mm)<input type="number" id="copiesZ" value="0" step=".1"></label>
+   <label id="copiesCenterLabel" class="copiesCheck"><input type="checkbox" id="copiesCenter" checked> Center pattern on selection</label>
+   <label id="copiesGapLabel">Gap (mm)<input type="number" id="copiesGap" min="0" max="100" step=".5" value="4"></label>
+   <p id="copiesInfo" class="muted"></p>
+  </div>
+ </div>
+ <div class="deskFoot"><p class="muted" id="copiesReport" role="status"></p><button id="copiesMake" class="primary">Apply</button></div>
+</dialog>
+
+<dialog id="plateBook" class="deskDialog" aria-labelledby="bookLabel">
+ <div class="deskHead"><div><div class="eyebrow">DESIGN  /  PROJECT</div><h2 id="bookLabel">Build plates</h2></div><button id="bookDone">Done</button></div>
+ <div class="bookMain">
+  <div class="bookTop"><div class="row"><button id="bookAdd">+ Blank plate</button><button id="bookClone">Duplicate current</button></div><span id="bookCount" class="muted"></span></div>
+  <div id="bookList"></div>
+  <p class="muted">Save design keeps all plates in one .brutal file. Each plate keeps its own design, colors, process and printer profile. Use Ctrl+C and Ctrl+V to copy parts across plates. Slicing adds files to Queue only.</p>
+ </div>
+ <div class="deskFoot"><p class="muted" id="bookMessage" role="status"></p><button id="bookStop" class="danger" hidden>Stop batch</button><button id="bookPicked" hidden>Slice selected</button><button id="bookSlice" class="primary">Slice all plates</button></div>
+</dialog>
+
+<dialog class="deskDialog" id="batchBox" aria-labelledby="batchTitle">
+ <div class="deskHead"><div><div class="eyebrow">QUEUE  /  MATERIALS</div><h2 id="batchTitle">Plan a batch</h2></div><button id="batchClose">Done</button></div>
+ <div class="batchBody">
+  <div class="batchControls">
+   <div class="row"><button id="batchAll">One each</button><button id="batchNone">Clear</button></div>
+   <label>Spare material (%)<input id="batchMargin" type="number" min="0" max="100" step="1"></label>
+   <label>AD5X extra per change (g)<input id="batchExtra" type="number" min="0" max="100" step="any" placeholder="Unknown"></label>
+   <label>Plate cost in Queue and Preview<select id="batchRates"><option value="manual">App price</option><option value="preset">Sliced filament prices</option></select></label>
+  </div>
+  <p class="muted">Choose quantities from the filtered queue. Estimates assume one printer running sequentially. Planning never starts a print or deducts stock.</p>
+  <div id="batchJobs"></div>
+  <div id="batchMetrics" class="batchMetrics"></div>
+  <div class="batchHeading"><div><h3>Filament by color and preset</h3><p class="muted">Enter the usable grams you have on hand. Blank means unknown.</p></div><button id="batchFromPrinter">Check AD5X slots</button></div>
+  <div id="batchHardware" hidden></div>
+  <div id="batchNeeds"></div>
+ </div>
+ <div class="deskFoot"><p class="muted" id="batchNote" role="status"></p><button id="batchCopy">Copy list</button></div>
+</dialog>
+
+<dialog id="markBox" class="deskDialog" aria-labelledby="markName">
+ <div class="deskHead"><div><div class="eyebrow">DESIGN  /  RELIEF</div><h2 id="markName">Lettering</h2></div><button id="markCancel">Cancel</button></div>
+ <div class="markGrid">
+  <div>
+   <svg id="markPreview" aria-label="Extrusion outline" preserveAspectRatio="xMidYMid meet"></svg>
+   <p id="markInfo" class="muted" role="status"></p>
+   <div id="markTextTools">
+    <label>Text<textarea id="markText" maxlength="120" rows="3" spellcheck="false"></textarea></label>
+    <div class="stockPair"><label>Typeface<select id="markFont"><option>Segoe UI</option></select></label><label>Alignment<select id="markAlign"><option value="center">Center</option><option value="left">Left</option><option value="right">Right</option></select></label></div>
+    <div class="row"><label><input type="checkbox" id="markBold"> Bold</label><label><input type="checkbox" id="markItalic"> Italic</label></div>
+   </div>
+   <div id="markSVGTools" hidden><p class="muted">Filled paths become a single printable color. Convert strokes and text to outlines in your SVG editor first.</p></div>
+  </div>
+  <div class="cutFields">
+   <label>Placement<select id="markMode"><option value="emboss">Raise on top</option><option value="engrave">Engrave into top</option><option value="inlay">Inlay flush with top</option><option value="free">New part on bed</option><option value="stay">Keep current position</option></select></label>
+   <label>Color<select id="markColor"></select></label>
+   <div class="stockPair"><label>Width (mm)<input id="markWidth" type="number" step=".1" min=".1" max="2000"></label><label>Depth (mm)<input id="markDepth" type="number" step=".1" min=".05" max="500"></label></div>
+   <div class="stockPair"><label>Offset X (mm)<input id="markX" type="number" step=".1"></label><label>Offset Y (mm)<input id="markY" type="number" step=".1"></label></div>
+   <p class="muted" id="markTarget"></p>
+  </div>
+ </div>
+ <div class="deskFoot"><p class="muted" id="markStatus"></p><button id="markMake" class="primary">Create</button></div>
+</dialog>
+
+<dialog id="cutBox" class="deskDialog" aria-labelledby="cutName">
+ <div class="deskHead"><div><div class="eyebrow">DESIGN  /  MESH TOOLS</div><h2 id="cutName">Cut the whole design</h2></div><button id="cutCancel">Cancel</button></div>
+ <div class="cutContent">
+  <div><canvas id="cutGraph" width="840" height="520"></canvas>
+   <input id="cutBar" type="range" aria-label="Plane position"><div class="stat" id="cutHints"></div>
+  </div>
+  <div class="cutFields">
+   <label>Axis<select id="cutDir"><option value="z">Z · Height</option><option value="x">X · Left to right</option><option value="y">Y · Front to back</option></select></label>
+   <div class="stockPair"><label>Position (mm)<input type="number" id="cutPos" step=".01" required></label><button id="cutHalf">Halfway</button></div>
+   <label>Keep<select id="cutSide"><option value="both">Both pieces</option><option value="hi">Above the plane</option><option value="lo">Below the plane</option></select></label>
+   <label>Placement<select id="cutPlace"><option value="same">Keep upright on bed</option><option value="flat">Cut faces on bed</option><option value="original">Keep original coordinates</option></select></label>
+   <button id="cutRecovery">Print the remaining height</button>
+  </div>
+ </div>
+ <div class="deskFoot"><p id="cutHelp" class="muted" role="status"></p><button id="cutApply" class="primary">Cut design</button></div>
+</dialog>
+
+<dialog id="modelPick" class="deskDialog" aria-labelledby="modelName">
+ <div class="deskHead"><div><div class="eyebrow">3MF · GEOMETRY IMPORT</div><h2 id="modelName"></h2></div><button id="closeModel">Cancel</button></div>
+ <div class="modelBody">
+  <p id="modelReport"></p>
+  <div id="modelOptions" hidden>
+   <div class="stockPair"><label>Plate<select id="incomingPlate"></select></label><label>Destination<select id="modelAction"><option value="replace">New design · center on bed</option><option value="add">Add beside my design</option></select></label></div>
+   <div class="stat"><label><input type="checkbox" id="flatImport"> Use one color</label><button id="toggleIncoming">Select all / none</button></div>
+   <div id="incomingList"></div><div id="modelWarnings"></div>
+  </div>
+  <p class="stockProblem" id="modelError" role="status"></p>
+ </div>
+ <div class="deskFoot"><p class="muted">Keeps scale and relative positions. Printer commands and process settings are ignored. Ctrl+Z restores your previous design.</p><button class="primary" id="modelApply" disabled>Import selected</button></div>
+</dialog>
+<div id="toast" role="status"></div><script src="themes.js?v=070"></script><script src="app.js?v=070"></script><script src="hosts.js"></script><script src="library.js?v=070"></script><script type="module" src="studio.js?v=070"></script></body></html>

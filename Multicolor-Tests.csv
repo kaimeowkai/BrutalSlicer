@@ -1,0 +1,69 @@
+﻿Printer,Nozzle (mm),Requested colors,Verified tool numbers,Nozzle groups,Extra verification,Result
+Bambu Lab A1,0.4,4,T0 T1 T2 T3,1,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab A1,0.2,4,T0 T1 T2 T3,1,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab A1,0.6,4,T0 T1 T2 T3,1,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab A1,0.8,4,T0 T1 T2 T3,1,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab A1 mini,0.4,4,T0 T1 T2 T3,1,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab A1 mini,0.2,4,T0 T1 T2 T3,1,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab A1 mini,0.6,4,T0 T1 T2 T3,1,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab A1 mini,0.8,4,T0 T1 T2 T3,1,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab A2L,0.4,4,T0 T1 T2 T3,1,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab A2L,0.2,4,T0 T1 T2 T3,1,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab A2L,0.6,4,T0 T1 T2 T3,1,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab A2L,0.8,4,T0 T1 T2 T3,1,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab H2C,0.4,4,T0 T1 T2 T3,4,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab H2C,0.2,4,T0 T1 T2 T3,4,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab H2C,0.6,4,T0 T1 T2 T3,4,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab H2C,0.8,4,T0 T1 T2 T3,4,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab H2D,0.4,4,T0 T1 T2 T3,2,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab H2D,0.2,4,T0 T1 T2 T3,2,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab H2D,0.6,4,T0 T1 T2 T3,2,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab H2D,0.8,4,T0 T1 T2 T3,2,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab H2D Pro,0.4,4,T0 T1 T2 T3,2,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab H2D Pro,0.2,4,T0 T1 T2 T3,2,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab H2D Pro,0.6,4,T0 T1 T2 T3,2,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab H2D Pro,0.8,4,T0 T1 T2 T3,2,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab H2S,0.4,4,T0 T1 T2 T3,1,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab H2S,0.2,4,T0 T1 T2 T3,1,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab H2S,0.6,4,T0 T1 T2 T3,1,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab H2S,0.8,4,T0 T1 T2 T3,1,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab P1P,0.4,4,T0 T1 T2 T3,1,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab P1P,0.2,4,T0 T1 T2 T3,1,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab P1P,0.6,4,T0 T1 T2 T3,1,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab P1P,0.8,4,T0 T1 T2 T3,1,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab P1S,0.4,4,T0 T1 T2 T3,1,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab P1S,0.2,4,T0 T1 T2 T3,1,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab P1S,0.6,4,T0 T1 T2 T3,1,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab P1S,0.8,4,T0 T1 T2 T3,1,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab P2S,0.4,4,T0 T1 T2 T3,1,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab P2S,0.2,4,T0 T1 T2 T3,1,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab P2S,0.6,4,T0 T1 T2 T3,1,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab P2S,0.8,4,T0 T1 T2 T3,1,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab X1,0.4,4,T0 T1 T2 T3,1,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab X1,0.2,4,T0 T1 T2 T3,1,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab X1,0.6,4,T0 T1 T2 T3,1,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab X1,0.8,4,T0 T1 T2 T3,1,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab X1 Carbon,0.4,4,T0 T1 T2 T3,1,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab X1 Carbon,0.2,4,T0 T1 T2 T3,1,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab X1 Carbon,0.6,4,T0 T1 T2 T3,1,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab X1 Carbon,0.8,4,T0 T1 T2 T3,1,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab X1E,0.4,4,T0 T1 T2 T3,1,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab X1E,0.2,4,T0 T1 T2 T3,1,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab X1E,0.6,4,T0 T1 T2 T3,1,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab X1E,0.8,4,T0 T1 T2 T3,1,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab X2D,0.4,4,T0 T1 T2 T3,2,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab X2D,0.2,4,T0 T1 T2 T3,2,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab X2D,0.6,4,T0 T1 T2 T3,2,Checksum + colors + machine + diameter,Digital pass only
+Bambu Lab X2D,0.8,4,T0 T1 T2 T3,2,Checksum + colors + machine + diameter,Digital pass only
+Flashforge AD5X,0.4,4,T0 T1 T2 T3,1,Checksum + colors + machine + diameter,Digital pass only
+Flashforge AD5X,0.25,4,T0 T1 T2 T3,1,Checksum + colors + machine + diameter,Digital pass only
+Flashforge AD5X,0.6,4,T0 T1 T2 T3,1,Checksum + colors + machine + diameter,Digital pass only
+Flashforge AD5X,0.8,4,T0 T1 T2 T3,1,Checksum + colors + machine + diameter,Digital pass only
+Flashforge Creator 5,0.4,4,T0 T1 T2 T3,4,Checksum + colors + machine + diameter,Digital pass only
+Flashforge Creator 5,0.25,4,T0 T1 T2 T3,4,Checksum + colors + machine + diameter,Digital pass only
+Flashforge Creator 5,0.6,4,T0 T1 T2 T3,4,Checksum + colors + machine + diameter,Digital pass only
+Flashforge Creator 5,0.8,4,T0 T1 T2 T3,4,Checksum + colors + machine + diameter,Digital pass only
+Flashforge Creator 5 Pro,0.4,4,T0 T1 T2 T3,4,Checksum + colors + machine + diameter,Digital pass only
+Flashforge Creator 5 Pro,0.25,4,T0 T1 T2 T3,4,Checksum + colors + machine + diameter,Digital pass only
+Flashforge Creator 5 Pro,0.6,4,T0 T1 T2 T3,4,Checksum + colors + machine + diameter,Digital pass only
+Flashforge Creator 5 Pro,0.8,4,T0 T1 T2 T3,4,Checksum + colors + machine + diameter,Digital pass only

@@ -1,0 +1,133 @@
+Build on 64-bit Windows using the .NET 10 SDK. Open PowerShell in the source folder.
+
+dotnet publish Brutal.csproj -c Release -r win-x64 --self-contained false -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:DebugType=None -p:DebugSymbols=false -o build
+
+Use a separate build folder and keep ui next to the executable.
+For slicing, unpack the Windows x64 portable OrcaSlicer archive into
+build\Orca so that build\Orca\orca-slicer.exe exists. The tested archive
+is OrcaSlicer_Windows_V2.5.4_x64_portable.zip from the official release.
+SHA256 8378dc73f1915dd7bb7dae8fcb6c660e6e8aa875e47cdc4ba5340d344bebcf2d
+
+Offline verification
+Set BRUTAL_TEST_PLATE to the absolute path of a trusted single-tool AD5X
+sliced PLA 3MF using tool 0 to also test the IFS mapping and upload checks.
+Run the exe with --verify from a writable test folder. This mode uses a
+simulated HTTP handler and synthetic printer labels. It writes screenshots
+and pass.txt or failure.txt in the executable folder. It never sends a
+printer command. The verification folder is separate from normal settings.
+The source archive includes a synthetic test pair. It contains no LAN IDs,
+user settings or device inventory.
+
+Optional editor rebuild
+The ui folder already includes studio.js and manifold.wasm.
+To rebuild the editor from source use Node.js in this directory.
+
+npm install --no-save three@0.180.0 manifold-3d@3.2.1 esbuild@0.25.10
+node prep.mjs
+Copy-Item node_modules\manifold-3d\manifold.wasm ui\manifold.wasm -Force
+.\node_modules\.bin\esbuild.cmd studio.src.js --bundle --format=esm --minify --outfile=ui/studio.js --external:node:* --external:module
+
+prep.mjs generates local-manifold.mjs from the pinned Manifold library.
+The packaged web UI does not require dynamic script evaluation. For the
+full design, import, slicing and layer preview tests install the portable
+Orca folder in build and set BRUTAL_TEST_CAD to 1 before using --verify.
+Check pass.txt for a fresh timestamp. The four optional process presets
+in Presets can be imported into the separate portable editor. The built-in
+workflow reads ui\machine.json, ui\process.json and ui\filament.json.
+Third-party licenses are under Notices. Profile source and engine release
+are linked in Start here.txt.
+
+Thread verification
+For the integrated fit test, also set BRUTAL_TEST_THREADS to the full
+path to fit.brutal. The test slices into Verification/Slices in the
+test build. Copy model.stl from the generated Thread fit directory to
+pair.stl beside fit-test.mjs. After installing the dependencies above,
+run node fit-test.mjs. This checks one full revolution at 30 degree
+increments on the exported fit sample. Physical fit remains untested.
+
+3D preview tests
+Set BRUTAL_TEST_CAD to 1. The integrated test runs pointer interaction,
+layer stepping, playback with the test pair, view switching, and recovery.
+For the optional 633-layer stress test, set BRUTAL_TEST_LARGE to 1 and
+BRUTAL_TEST_PLATE to the original truck plate for this project. This
+optional input is not part of the source bundle. Set BRUTAL_TEST_THREADS
+to the absolute path to fit.brutal to include the thread fit plate.
+The preview cache is a bounded, temporary binary file. Toolpaths.cs
+handles parsing, paging and cancellation.
+
+Version 0.4.0
+The profile library and checks are included in ui. Use the same pinned
+OrcaSlicer 2.5.4 engine. Set BRUTAL_TEST_CAD=1 and BRUTAL_TEST_PROFILES=1
+for the four-color, A1 mini and H2C integration tests. Set BRUTAL_TEST_PLATE
+to a single AD5X tool-0 PLA plate as above. Never use the live app folder
+as the verification directory. Verification uses a separate WebView profile.
+
+Offline reproduction of the preset pack
+python make_profiles.py path-to-OrcaSlicer-2.5.4-source.zip
+Source archive SHA256 7eb1cf61398e338831e02506b113a39a1373448198f6f993df40bb9f68474e86
+The included controls.json, vendorOnly.json and checks.json are pinned to
+that profile release. Revalidate the profiles before changing engines.
+
+0.5.1 test notes
+BRUTAL_LOCAL_FF=1 adds the optional Creator 5 series 0.25 mm tests on
+machines with the matching Flash Studio 1.7.21 material files. This is
+separate from the standard bundled-profile tests. BRUTAL_CHECK_DIR
+checks the private test corpus and is optional. The test runner writes
+a default multiresolution badge.ico in the verification build directory.
+The source already includes this as ui/app.ico.
+
+0.6.0 verification
+
+Keep a clean test publish in its own writable folder on Windows. The
+distributable UI files are already built. After rebuilding the profiles
+from the pinned preset release, run python prepare_beds.py in the source
+directory before publishing. This refreshes the local ui/beds.json index.
+Use the esbuild command above after editing studio.src.js. The UI needs
+the existing matching WebView2 and .NET desktop runtimes.
+
+The full regression includes multi-plate projects, per-color PLA,
+cancellation, presets, import/export, text and SVG, plane cuts, arrays,
+preview, layer and transition analysis, material planning, themes,
+simulated transfers and supported bed outlines. BRUTAL_ALL_SAMPLES=1
+also slices a project of eight plates and checks a smaller viewport.
+BRUTAL_FULL_MODEL and BRUTAL_RECOVERY_MODEL are optional local 3MF
+fixtures for a specific 50 mm split. Omit both unless you have the
+matching full and recovery files. Fixtures are excluded from the source.
+BRUTAL_LOCAL_FF=1 needs the matching optional installed vendor presets.
+The large-plate and reader regressions use local fixtures as described
+above. Inspect the test process's pass.txt, ReaderCheck.txt and any
+failure.txt, profileFailure.txt or cadFailure.txt after the run. Start
+with fresh verification output to avoid confusing prior results.
+
+For additional offline command-line trials use the trusted 2.5.4
+executable and a distinct, nonexistent scratch directory for each run.
+Examples in PowerShell after assigning $engine the full executable path
+
+python test_colors.py $engine .\colors-run
+python test_multihead.py $engine .\mixed-run
+python test_multihead.py $engine .\same-run --same-pla
+python test_flush.py $engine .\flush-run
+
+These runs create report.csv and temporary slicer data inside each
+scratch folder. No printer is needed. See Validation.md for coverage.
+
+
+Version 0.7.0
+The rebuilt bundle uses early.mjs from the source root. Run the numerical
+reference tests with Node 24 or compatible.
+node test_early.mjs
+
+Additional offline CLI checks with Python 3.11 or later
+python -B test_faces.py <orca-slicer.exe> <new-face-directory>
+python -B test_groups.py <orca-slicer.exe> <new-group-directory>
+Each output directory must be new. Keep the generated group fixtures.
+Set BRUTAL_GROUP_CASES to the absolute path of the group directory for
+the optional verification replay. This is used only during --verify.
+After the verification build passes, run
+node test_early_plates.mjs <group-directory>\report.csv <build>\Verification\Groups.ndjson
+
+The deployment archive excludes private local data, test artifacts and
+third-party firmware. The app downloads no firmware on startup, during
+test mode or during slicing. The Z-Mod file tool contacts GitHub only
+when the user requests preparation. The separate guide link opens the
+project documentation in a browser.

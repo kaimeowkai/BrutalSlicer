@@ -1,0 +1,23 @@
+import fs from 'node:fs';
+const dir=fs.existsSync('modules/manifold-3d')?'modules/manifold-3d':'node_modules/manifold-3d';
+const orig=fs.readFileSync(dir+'/manifold.js','utf8');
+const changed=orig.replaceAll('newFunc(Function,','globalThis.capture(');
+fs.writeFileSync('temp-module.mjs',changed);
+let funcs=new Map();
+globalThis.capture=args=>{const key=JSON.stringify(args);if(!funcs.has(key))funcs.set(key,args.slice());return Function(...args)};
+const {default:init}=await import('./temp-module.mjs');
+const lib=await init({wasmBinary:fs.readFileSync(dir+'/manifold.wasm')});lib.setup();
+const c=lib.Manifold.cube([1,2,3]);
+c.getMesh(); c.boundingBox(); c.status(); c.volume();
+lib.CrossSection.square([2,2]).offset(1).extrude(3).getMesh();
+const raw=c.getMesh();
+const geom=new lib.Mesh({numProp:3,triVerts:raw.triVerts,vertProperties:raw.vertProperties});
+geom.merge(); lib.Manifold.ofMesh(geom).getMesh();
+new lib.CrossSection([[[0,0],[1,0],[0,1]]],'EvenOdd').extrude(3,0,0,[1,1],true).getMesh();
+lib.Manifold.difference([c,lib.Manifold.cylinder(5,1,1,64,true)]).rotate([45,0,0]).getMesh();
+lib.Manifold.union([c,lib.Manifold.sphere(.5,64)]).scale([2,3,4]).getMesh();
+try{lib.Manifold.ofMesh(new lib.Mesh({numProp:3,triVerts:new Uint32Array([0,1,2]),vertProperties:new Float32Array(9)}))}catch{}
+console.log('Static geometry bindings',funcs.size);
+const code='const staticBindings=new Map(['+[...funcs.entries()].map(([k,a])=>'['+JSON.stringify(k)+',function('+a.slice(0,-1).join(',')+'){\n'+a.at(-1)+'\n}]').join(',')+']);function bindStatic(args){let f=staticBindings.get(JSON.stringify(args));if(!f)throw new Error("Missing geometry binding "+String(args.at(-1)).slice(0,95));return f}\n';
+fs.writeFileSync('local-manifold.mjs',code+orig.replaceAll('newFunc(Function,','bindStatic('));
+fs.unlinkSync('temp-module.mjs');
