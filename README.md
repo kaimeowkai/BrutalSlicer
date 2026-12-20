@@ -19,6 +19,19 @@ Open **Visual guide 0.7.0.html** and **AD5X comparison.html** from the extracted
 
 [User guide](Start%20here.txt) · [Verification](Validation.md) · [Feature list](Feature-map.csv) · [Printer coverage](Printer-coverage.csv) · [AD5X experiments](AD5X-experiments.md)
 
+## First-Time Printer Setup
+
+Pair your FlashForge AD5X over Wi-Fi without an Ethernet cable or a FlashForge login. Connect the printer and PC to the same trusted network. If you have multiple printers, pair them one at a time.
+
+1. Wait until the printer is idle. On its touchscreen, open **Settings → Network → Network Mode**.
+2. Enable **LAN Only**. This turns off FlashForge cloud and mobile access for that printer until you switch back.
+3. Find the **Printer ID** on the LAN Only screen. Keep it private. You'll enter it in Brutal Slicer.
+4. In Brutal Slicer, open **Printers → Find printers**. Match the last four digits of the serial number to your printer, then click **Pair printer**.
+5. Enter the **Printer ID** exactly as shown, including capital letters and leading zeros. Click **Show** to double-check it, then **Test & save**.
+6. Confirm that the printer card shows a live status such as **Ready**. **Discovered** alone means pairing is still incomplete.
+
+If the printer doesn't appear, enter its local IPv4 address and serial number manually. See [Pair over Wi-Fi](Start%20here.txt#L342-L361) for more help.
+
 ## AD5X on stock firmware
 
 - Use **Profiles → Find fewer color changes** to compare six bed faces. Check the estimated contact patch, tall parts and overhangs. Use **Batch top row** to compare repeated prints with a single shared plate. The slicer checks the color paths in each copy.
