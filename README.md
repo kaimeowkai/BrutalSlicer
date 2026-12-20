@@ -32,6 +32,12 @@ Pair your FlashForge AD5X over Wi-Fi without an Ethernet cable or a FlashForge l
 
 If the printer doesn't appear, enter its local IPv4 address and serial number manually. See [Pair over Wi-Fi](Start%20here.txt#L342-L361) for more help.
 
+## Live filament and reusable plates (0.7.1 source build)
+
+- **Printers** shows the material, configured color, and status for each IFS slot. **Selected** means the head sensor is still clear. **Backup** marks spools that match the selected material and color code. The printer controls automatic refill. Check its settings and the actual spools.
+- Click the **star** in **Queue** or **Review & send** to keep a plate after sending. Stars persist across restarts. Both upload modes remove unstarred plates only after acceptance. If a reply is missing, check the printer before trying again.
+- **Queue → Sent** lists up to 30 distinct accepted plates. **Restore to queue** verifies the original file and adds it back for review. It never sends a print.
+
 ## AD5X on stock firmware
 
 - Use **Profiles → Find fewer color changes** to compare six bed faces. Check the estimated contact patch, tall parts and overhangs. Use **Batch top row** to compare repeated prints with a single shared plate. The slicer checks the color paths in each copy.

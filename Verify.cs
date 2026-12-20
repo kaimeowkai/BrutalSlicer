@@ -5,6 +5,8 @@ using System.Text;
 partial class Studio {
  class Sim : HttpMessageHandler{
   public int uploads;
+  public bool start;
+  public string response="""{"code":0}""";
   protected override async Task<HttpResponseMessage> SendAsync(HttpRequestMessage r,CancellationToken token){
    var c=r.Content!;
    if(r.RequestUri!.AbsolutePath=="/detail"){
@@ -13,11 +15,12 @@ partial class Studio {
     return new(System.Net.HttpStatusCode.OK){Content=new StringContent("""{"code":0,"detail":{"pid":"0026","status":"ready"}}""")};
    }
    if(r.RequestUri.AbsolutePath=="/uploadGcode"){
-    if(c.Headers.GetValues("printNow").Single()!="false"||c.Headers.GetValues("gcodeToolCnt").Single()!="1")throw new Exception("flags");
+    if(c.Headers.GetValues("printNow").Single()!=(start?"true":"false")||c.Headers.GetValues("gcodeToolCnt").Single()!="1")throw new Exception("flags");
     var map=JsonNode.Parse(Convert.FromBase64String(c.Headers.GetValues("materialMappings").Single()))!;
     if(map[0]!.Str("slotId")!="2"||map[0]!.Str("toolId")!="0")throw new Exception("bad IFS mapping");
     if(c is not MultipartFormDataContent parts||parts.Single().Headers.ContentDisposition?.Name?.Trim('"')!="gcodeFile")throw new Exception("file part");
     uploads++;
+    return new(System.Net.HttpStatusCode.OK){Content=new StringContent(response)};
    }else if(r.RequestUri.AbsolutePath=="/control"){
     var j=JsonNode.Parse(await c.ReadAsStringAsync(token))!;
     if(j["payload"].Str("cmd")!="lightControl_cmd"||j["payload"]?["args"].Str("status") is not ("open" or "close"))throw new Exception("bad light payload");
@@ -138,6 +141,59 @@ partial class Studio {
    await plate.Upload(p,d,req);Expect(s.uploads==1,"upload");
    blocked=false;try{plate.Map(d,[1]);}catch{blocked=true;}Expect(blocked,"mismatched material");
    d["status"]="printing";blocked=false;try{await plate.Upload(p,d,req);}catch{blocked=true;}Expect(blocked&&s.uploads==1,"busy interlock");d["status"]="ready";
+   prefs.files=[plate.path];
+   foreach(var response in new[]{"""{"code":2}""","""{"status":"unknown"}""","""{"code":0,"err":2}"""}){
+    s.response=response;blocked=false;
+    try{await SendPlate(plate,p,d,req);}catch{blocked=true;}
+    Expect(blocked&&plates.Count==1&&prefs.sent.Count==0&&prefs.files.Count==1,"unconfirmed send changed queue");
+   }
+   s.response="""{"code":0}""";
+   await SendPlate(plate,p,d,req);
+   Expect(plates.Count==0&&prefs.files.Count==0&&!prefs.sent.Single().start&&File.Exists(file),"upload-only queue");
+   await Task.Delay(150);
+   await Check("switchTo('plates');$('sentHistory').open && !files.length && !q('#sentRows button').disabled");
+   await Snap("sent");
+   var saved=prefs.sent.Single();
+   prefs.sent[0]=saved with {hash="wrong"};
+   blocked=false;try{await RestorePlate("wrong");}catch{blocked=true;}
+   Expect(blocked&&plates.Count==0,"changed file restored");
+   prefs.sent[0]=saved;
+   await core.ExecuteScriptAsync("q('#sentRows button').click()");
+   for(int wait=0;wait<100&&plates.Count==0;wait++)await Task.Delay(50);
+   await Task.Delay(150);
+   await Check("q('#sentRows button').disabled && files.length===1 && q('#list .plateStar').ariaPressed==='false'");
+   await core.ExecuteScriptAsync("q('#list .plateStar').click()");
+   await Task.Delay(200);
+   await Check("$('starOnly').click();!!q('#list .plateStar[aria-pressed=true]') && !!q('#short .plateStar[aria-pressed=true]')");
+   var roundTrip=JsonSerializer.Deserialize<Settings>(JsonSerializer.Serialize(prefs))!;
+   Expect(roundTrip.stars.Contains(plate.hash)&&roundTrip.sent.Single().hash==plate.hash,"remember star and sent");
+   req["start"]=s.start=true;
+   await SendPlate(plates[0],p,d,req);
+   Expect(plates.Count==1&&prefs.files.Count==1&&prefs.sent.Single().start,"keep starred on start");
+   await Snap("starQueue");
+   StarPlate(plate.hash,false);
+   await Task.Delay(150);
+   await Check("!q('#list .plate');");
+   await core.ExecuteScriptAsync("$('starOnly').click();switchTo('monitor')");
+   await SendPlate(plates[0],p,d,req);
+   Expect(plates.Count==0&&prefs.sent.Single().start,"remove unstarred on start");
+   await RestorePlate(plate.hash);
+   prefs.sent.Clear();
+   var older=plate with {name="Earlier",hash="000000"+plate.hash,path="earlier.3mf"};
+   var readded=plate with {name="Re-added",hash="111111"+plate.hash,path="readded.3mf"};
+   plates.AddRange([older,readded]);
+   prefs.events=[new("now","Added "+readded.name+" to the local queue.")];
+   foreach(var job in new[]{plate,older,readded}){
+    prefs.events.Add(new("now",p.name+" • printing • "+job.UploadName()));
+    prefs.events.Add(new("then",p.name+" • Upload accepted with start requested • "+job.name));
+   }
+   UpgradeQueue();
+   Expect(plates.Single()==readded&&prefs.sent.Count==2&&prefs.sent[0].hash==plate.hash,"legacy transfer order and re-add");
+   plates.Clear();
+   await RestorePlate(plate.hash);UpgradeQueue();
+   Expect(plates.Count==1,"legacy replay");
+   prefs.events.Clear();prefs.sent.Clear();Queue();
+   s.start=false;
   }
   await Snap("dashboard");
   await Check("$('hostAdd').click();$('hostPort').value==='8898'&&$('hostKey').type==='password'");
@@ -148,6 +204,32 @@ partial class Studio {
   await Check("pair(0);$('pin').type==='password' && $('name').value==='AD5X OG'");
   await Snap("pair");
   await core.ExecuteScriptAsync("$('modal').close()");
+  var station=JsonNode.Parse("""{"status":"ready","hasMatlStation":true,"hasRightFilament":false,"matlStationInfo":{"currentSlot":1,"currentLoadSlot":1,"stateAction":4,"slotInfos":[{"slotId":1,"hasFilament":true,"materialName":"PLA","materialColor":"#BCBCBC"},{"slotId":2,"hasFilament":true,"materialName":"PLA","materialColor":"#bcbcbc"},{"slotId":3,"hasFilament":true,"materialName":"PLA","materialColor":"#BCBCBC"},{"slotId":4,"hasFilament":true,"materialName":"PLA-CF","materialColor":"#F72224"}]}}""")!;
+  Send(new{type="detail",i=0,data=Lan.Status(station)});
+  station["status"]="printing";station["hasRightFilament"]=true;station["matlStationInfo"]!["currentSlot"]=3;
+  Lan.Slots(station)[2]!["materialColor"]="#FFFFFF";
+  Send(new{type="detail",i=1,data=Lan.Status(station)});
+  await Snap("liveIFS");
+  await Check("q('#card0 .source em').textContent==='Selected' && document.querySelectorAll('#card0 .backup').length===2 && q('#card1 .source em').textContent==='In use' && !q('#card1 .backup') && q('#card1 .source code').textContent==='#FFFFFF'");
+  await Check("refillHint(statusData[0],['1','2']).includes('→ 3')&&!refillHint(statusData[0],['1','2']).includes('→ 2')");
+  if(plates.Count>0){
+   await Check("review(0);q('.slotPick').value='1';q('.slotPick').dispatchEvent(new Event('change'));q('.refillHint').textContent.includes('2, 3')");
+   await core.ExecuteScriptAsync("q('#body .plateStar').click()");
+   await Task.Delay(200);
+   await Check("q('#body .plateStar').ariaPressed==='true' && q('.slotPick').value==='1'");
+   StarPlate(plates[0].hash,false);
+   await core.ExecuteScriptAsync("$('modal').close()");
+  }
+  var stationInfo=station["matlStationInfo"]!;
+  stationInfo["currentSlot"]=0;stationInfo["currentLoadSlot"]=2;
+  Lan.Slots(station)[0]!["hasFilament"]=false;Lan.Slots(station)[3]!["hasFilament"]=null;
+  Send(new{type="detail",i=1,data=Lan.Status(station)});
+  await Task.Delay(120);
+  await Check("!q('#card1 .source')&&!q('#card1 .backup')&&q('#card1 .feedSlot em').textContent==='Empty'&&q('#card1 .feedSlot:last-child em').textContent==='Unknown'");
+  stationInfo["stateAction"]=1;Send(new{type="detail",i=1,data=Lan.Status(station)});
+  await Task.Delay(120);await Check("q('#card1 .source em').textContent==='Loading'&&!q('#card1 .backup')");
+  station["hasMatlStation"]=false;Send(new{type="detail",i=1,data=Lan.Status(station)});
+  await Task.Delay(120);await Check("!q('#card1 .feedSlot')");
   Send(new{type="detail",i=0,data=Lan.Status(d)});
   d["status"]="printing";d["printProgress"]=.34;d["printLayer"]=42;d["targetPrintLayer"]=124;d["estimatedTime"]=4554;d["printFileName"]="Validation.3mf";
   Send(new{type="detail",i=1,data=Lan.Status(d)});

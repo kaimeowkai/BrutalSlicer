@@ -10,6 +10,9 @@ record Settings{
  public List<Observer> hosts{get;set;}=[];
  public Unit[] units{get;set;}=[new("Printer 1","",""),new("Printer 2","","")];
  public List<string> files{get;set;}=[];
+ public HashSet<string> stars{get;set;}=[];
+ public List<SentPlate> sent{get;set;}=[];
+ public bool queueUpgraded{get;set;}
  public List<EventItem> events{get;set;}=[];
  public string style{get;set;}="{}";
 }
@@ -71,7 +74,7 @@ partial class Studio:Form{
   Send(new{type="history",events=prefs.events});Send(new{type="note",text});
  }
  void Devices()=>Send(new{type="devices",units=prefs.units.Select(u=>u.Public()),style=prefs.style});
- void Queue()=>Send(new{type="queue",plates});
+ void Queue()=>Send(new{type="queue",plates,prefs.stars,sent=prefs.sent.Select(x=>new{x.hash,x.name,x.printer,x.time,x.start}),loading});
  void Stop(int i){if(feeds.Remove(i,out var c)){c.Cancel();}Send(new{type="stopped",i});}
  async Task Watch(int i,Unit p){
   if(feeds.Remove(i,out var previous))previous.Cancel();var c=new CancellationTokenSource();feeds[i]=c;
@@ -182,7 +185,7 @@ partial class Studio:Form{
    Devices();HostList();Send(new{type="history",events=prefs.events});
    if(test){try{await Verify();}catch(Exception e){File.WriteAllText(Path.Combine(root,"failure.txt"),e.ToString());}finally{Close();}return;}
    loading=true;try{foreach(var f in prefs.files.ToArray())try{await Add(f,true);}catch(Exception ex){Log("Unavailable plate • "+Path.GetFileName(f)+" • "+Explain(ex));}}finally{loading=false;}
-   Queue();await Find(true);await Task.WhenAll(Poll(0),Poll(1));return;
+   UpgradeQueue();Queue();await Find(true);await Task.WhenAll(Poll(0),Poll(1));return;
   }
   if(action=="modelSlice"&&(!test||Environment.GetEnvironmentVariable("BRUTAL_TEST_CAD")=="1")){
    try{await ModelSlice(r);}catch(Exception ex){Send(new{type="designError",text=Explain(ex)});if(test)File.WriteAllText(Path.Combine(root,"cadFailure.txt"),ex.ToString());}return;
@@ -200,6 +203,8 @@ partial class Studio:Form{
    return;
   }
   if(action=="values"){ShowValues(r);return;}
+  if(action=="starPlate"){StarPlate(r.Str("hash"),r.Yes("keep"));return;}
+  if(action=="restorePlate"){await RestorePlate(r.Str("hash"));return;}
   if(test&&action is not ("earlyTrace" or "pairPage" or "motion" or "transition" or "moves" or "layers" or "unload"))return;
   switch(action){
    case "modCheck":case "modGuide":case "modPrepare":case "modFolder":case "modStop":await ModPreparation(action);return;
@@ -227,7 +232,7 @@ partial class Studio:Form{
     Process.Start(a);return;}
    case "slice":await Slice(int.Parse(r.Str("plate")),r.Yes("defaults"));return;
    case "add":if(!loading){var path=Pick("Sliced plate|*.3mf");if(path!="")await Add(path);}return;
-   case "remove":if(!loading&&busy.Count==0){plates.RemoveAll(p=>p.hash==r.Str("hash"));prefs.files=plates.Select(p=>p.path).ToList();Save();Queue();}return;
+   case "remove":if(!loading&&busy.Count==0){plates.RemoveAll(p=>p.hash==r.Str("hash"));prefs.stars.Remove(r.Str("hash"));prefs.files=plates.Select(p=>p.path).ToList();Save();Queue();}return;
    case "stop":Stop(i);return;
    case "watch":Lan.Check(u);_=Watch(i,u);return;
   }
@@ -253,10 +258,11 @@ partial class Studio:Form{
    if(action=="forget"){Stop(i);prefs.units[i]=u with{key=""};Save();Devices();return;}
    var d=await Lan.Detail(u);
    if(action=="upload"){
+    if(loading)throw new Exception("Wait for the queue to finish loading.");
     if(cooldown[i]>DateTime.Now)throw new Exception("Check the printer for the previous transfer before sending again.");
-    var p=plates.Single(t=>t.hash==r.Str("hash"));cooldown[i]=DateTime.Now.AddSeconds(45);
-    await p.Upload(u,d,r);cooldown[i]=DateTime.Now.AddSeconds(45);
-    Log(u.name+" • "+(r.Yes("start")?"Upload accepted with start requested":"Uploaded only")+" • "+p.name);
+    var p=plates.SingleOrDefault(t=>t.hash==r.Str("hash"))??throw new Exception("Plate left the queue. Reopen it from Sent if needed.");
+    cooldown[i]=DateTime.Now.AddSeconds(45);
+    await SendPlate(p,u,d,r);cooldown[i]=DateTime.Now.AddSeconds(45);
    }else{
     if(action is not ("on" or "off" or "enableCamera")&&(r.Str("job")!=d.Str("printFileName")||r.Str("state")!=d.Str("status")))throw new Exception("Job changed. Review the new status.");
     var payload=Lan.Payload(action,int.TryParse(r.Str("value"),out int value)?value:-1,d.Str("status"));

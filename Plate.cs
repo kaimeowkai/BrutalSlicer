@@ -80,6 +80,10 @@ record Plate(string path,string hash,string name,string image,string nozzle,stri
    return (object)new{toolId=t.id,slotId=ids[i],materialName=t.type,toolMaterialColor=t.color,slotMaterialColor=s.Str("materialColor")};
   }).ToArray();
  }
+ public string UploadName(){
+  string safe=Regex.Replace(name,"[^a-zA-Z0-9_-]+","_");
+  return safe[..Math.Min(42,safe.Length)]+"_"+hash[..6]+".3mf";
+ }
  public async Task Upload(Unit u,JsonNode d,JsonNode req){
   if(!direct)throw new Exception("The selected machine requires its own transfer workflow.");
   if(d.Str("status")!="ready"||d.Str("errorCode") is not ("" or "0" or "00000000"))throw new Exception("Printer must report Ready with no faults.");
@@ -89,7 +93,7 @@ record Plate(string path,string hash,string name,string image,string nozzle,stri
   using var file=File.OpenRead(path);
   if(Convert.ToHexString(await SHA256.HashDataAsync(file))!=hash)throw new Exception("The file changed. Add it to the queue again.");
   file.Position=0;
-  string safe=Regex.Replace(name,"[^a-zA-Z0-9_-]+","_");safe=safe[..Math.Min(42,safe.Length)]+"_"+hash[..6]+".3mf";
+  string safe=UploadName();
   using var body=new MultipartFormDataContent();
   var part=new StreamContent(file);part.Headers.ContentType=new("application/octet-stream");
   body.Add(part,"gcodeFile",safe);
@@ -97,6 +101,8 @@ record Plate(string path,string hash,string name,string image,string nozzle,stri
   Header("serialNumber",u.serial);Header("checkCode",u.Code());Header("fileSize",file.Length);Header("printNow",now);
   Header("levelingBeforePrint",req.Yes("level"));Header("flowCalibration",false);Header("firstLayerInspection",false);Header("timeLapseVideo",req.Yes("timelapse"));
   Header("useMatlStation",true);Header("gcodeToolCnt",tools.Length);Header("materialMappings",Convert.ToBase64String(JsonSerializer.SerializeToUtf8Bytes(mapping)));
-  await Lan.Post(u,"uploadGcode",file:body);
+  var reply=await Lan.Post(u,"uploadGcode",file:body);
+  if((reply.Str("code")!="0"&&reply.Str("err")!="0")||reply.Str("err") is not ("" or "0"))
+   throw new Exception("Transfer unconfirmed. Check the printer before retrying.");
  }
 }

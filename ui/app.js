@@ -52,7 +52,7 @@ function card(i){
   if(['watch','stop'].includes(button.dataset.do)&&!video&&!hw.camera)button.hidden=true;
   if(['on','off'].includes(button.dataset.do)&&!hw.light)button.hidden=true;
  }
- q('.values',el).innerHTML=`<div class="reading"><div class="stat"><div class="job" title="${esc(d?.job)}">${esc(err?'Printer error '+d.error:d?.job||(connect?'No active job':!paired?'Awaiting pairing':'Waiting for status'))}</div><b>${d?p+'%':'—'}</b></div><div class="track"><div style="width:${p}%"></div></div><div class="metrics">${[['Nozzle',temp(d?.nozzle,d?.hot)],['Bed',temp(d?.bed,d?.platform)],['Layer',d?.layers>0?d.layer+' / '+d.layers:'—'],['Remaining',mins(d?.eta)]].map(([k,v])=>`<div><span>${k}</span><strong>${esc(v)}</strong></div>`).join('')}</div></div>${run&&+d.eta>0?'<div class="finishLine">Estimated finish <strong>'+esc(new Date(Date.now()+1000*+d.eta).toLocaleString(undefined,{weekday:'short',hour:'numeric',minute:'2-digit'}))+'</strong></div>':''}<div class="ifs"><span class="mono">IFS</span>${[1,2,3,4].map(n=>{let s=d?.slots.find(a=>+a.id===n);return `<div class="slot">${n} ${swatch(s?.color)}${s?.loaded?esc(s.material):s?'Empty':'—'}</div>`}).join('')}</div>`;
+ q('.values',el).innerHTML=`<div class="reading"><div class="stat"><div class="job" title="${esc(d?.job)}">${esc(err?'Printer error '+d.error:d?.job||(connect?'No active job':!paired?'Awaiting pairing':'Waiting for status'))}</div><b>${d?p+'%':'—'}</b></div><div class="track"><div style="width:${p}%"></div></div><div class="metrics">${[['Nozzle',temp(d?.nozzle,d?.hot)],['Bed',temp(d?.bed,d?.platform)],['Layer',d?.layers>0?d.layer+' / '+d.layers:'—'],['Remaining',mins(d?.eta)]].map(([k,v])=>`<div><span>${k}</span><strong>${esc(v)}</strong></div>`).join('')}</div></div>${run&&+d.eta>0?'<div class="finishLine">Estimated finish <strong>'+esc(new Date(Date.now()+1000*+d.eta).toLocaleString(undefined,{weekday:'short',hour:'numeric',minute:'2-digit'}))+'</strong></div>':''}${ifsCard(d,paired)}`;
  $('summary').textContent=statusData.filter(Boolean).length+' / 2 connected   •   '+found.length+' discovered on Wi-Fi';
 }
 function pair(i){
@@ -197,18 +197,19 @@ $('batchCopy').onclick=async()=>{try{await navigator.clipboard.writeText(batchTe
 
 
 function queue(){
+ renderSent();
  $('count').textContent=files.length;
- const rows=files.map((f,n)=>`<div class="plate" data-index="${n}"><img src="${f.image}" alt="Plate"><div class="grow clip"><b class="clip" title="${esc(f.name)}">${esc(f.name)}</b><div class="muted">${esc(f.machine)+" · "+esc(f.tools.map(t=>t.type).join(' / '))} &nbsp;·&nbsp; ${esc(f.nozzle)} mm &nbsp;·&nbsp; ${mins(f.time)} &nbsp;·&nbsp; ${Math.ceil(+f.weight)} g &nbsp;·&nbsp; $${materialCost(f).toFixed(2)}</div>${f.warnings.length?'<span style="color:var(--a);font-size:12px">Review slicer warnings</span>':''}</div>${btn('layers','Preview')}${f.direct?btn('review','Review & send'):btn('saveJob','Export 3MF')}${btn('remove','✕','sub')}</div>`);
+ const rows=files.map((f,n)=>`<div class="plate" data-index="${n}">${plateStar(f.hash)}<img src="${f.image}" alt="Plate"><div class="grow clip"><b class="clip" title="${esc(f.name)}">${esc(f.name)}</b><div class="muted">${esc(f.machine)+" · "+esc(f.tools.map(t=>t.type).join(' / '))} &nbsp;·&nbsp; ${esc(f.nozzle)} mm &nbsp;·&nbsp; ${mins(f.time)} &nbsp;·&nbsp; ${Math.ceil(+f.weight)} g &nbsp;·&nbsp; $${materialCost(f).toFixed(2)}</div>${f.warnings.length?'<span style="color:var(--a);font-size:12px">Review slicer warnings</span>':''}</div>${btn('layers','Preview')}${f.direct?btn('review','Review & send'):btn('saveJob','Export 3MF')}${btn('remove','✕','sub')}</div>`);
  const term=$('queueSearch').value.trim().toLowerCase(),sort=$('queueSort').value;
- const picked=files.map((f,n)=>({f,n})).filter(({f})=>(!$('warnOnly').checked||f.warnings.length)&&[f.name,f.machine,...f.tools.flatMap(t=>[t.type,t.color,t.preset]),...f.warnings].join(' ').toLowerCase().includes(term));
+ const picked=files.map((f,n)=>({f,n})).filter(({f})=>(!$('starOnly').checked||keepSet.has(f.hash))&&(!$('warnOnly').checked||f.warnings.length)&&[f.name,f.machine,...f.tools.flatMap(t=>[t.type,t.color,t.preset]),...f.warnings].join(' ').toLowerCase().includes(term));
  picked.sort((a,b)=>sort==='name'?a.f.name.localeCompare(b.f.name,undefined,{numeric:true}):sort==='time'?+a.f.time-b.f.time:sort==='weight'?+a.f.weight-b.f.weight:sort==='old'?a.n-b.n:b.n-a.n);
  visibleBatch=picked;$('batchOpen').disabled=!picked.length;
  const grams=picked.reduce((v,{f})=>v+Number(f.weight||0),0),seconds=picked.reduce((v,{f})=>v+Number(f.time||0),0);
  $('queueTotals').textContent=picked.length+' of '+files.length+' plates   ·   '+mins(seconds)+' total   ·   '+grams.toFixed(1)+' g   ·   $'+picked.reduce((sum,{f})=>sum+materialCost(f),0).toFixed(2)+' material';
- $('list').innerHTML=picked.map(({n})=>rows[n]).join('')||(files.length?'<div class="empty">No plates match these filters.</div>':'<div class="empty">No sliced plates yet. Use Quick slice for a trusted Orca 3MF project or import a sliced 3MF.</div>');
+ $('list').innerHTML=picked.map(({n})=>rows[n]).join('')||(files.length?'<div class="empty">No plates match these filters.</div>':'<div class="empty">Queue empty. Add a sliced plate or restore one from Sent.</div>');
  $('short').innerHTML=rows.at(-1)||`<div class="empty">No plates in the queue. ${btn('edit','Open with advanced editor','sub',false,'open')}</div>`;
 }
-$('queueSearch').oninput=$('warnOnly').onchange=$('queueSort').onchange=queue;
+$('queueSearch').oninput=$('warnOnly').onchange=$('starOnly').onchange=$('queueSort').onchange=queue;
 let historyRows=[];
 function filterEvents(){
  const term=$('eventSearch').value.trim().toLowerCase();
@@ -237,7 +238,7 @@ function refreshDestination(){
 function review(n){
  selection=files[n];const f=selection;if(!f?.direct)return toast('Use Export 3MF for this machine.');
  dialog('Review & send',`<h3>${esc(f.name)}</h3><p>${esc(f.nozzle)} mm nozzle &nbsp; · &nbsp; ${mins(f.time)} &nbsp; · &nbsp; ${esc(f.weight)} g</p>${f.warnings.map(w=>`<div class="warn">Slicer warning — ${esc(w==='bed temperature too high than filament'?'Check bed temperature against the filament profile.':w)}</div>`).join('')}
- <label>Destination<select id="target">${units.map((u,i)=>`<option value="${i}" ${canSend(statusData[i])?'':'disabled'}>${esc(label(i))} • ${esc(u.serial.slice(-4))} • ${esc(statusData[i]?.state||'Offline')}</option>`).join('')}</select></label><div id="map"></div>`);
+ ${plateStar(f.hash,true)}<label>Destination<select id="target">${units.map((u,i)=>`<option value="${i}" ${canSend(statusData[i])?'':'disabled'}>${esc(label(i))} • ${esc(u.serial.slice(-4))} • ${esc(statusData[i]?.state||'Offline')}</option>`).join('')}</select></label><div id="map"></div>`);
  $('target').onchange=()=>{$('issue').textContent='';map()};map();
 }
 function map(){
@@ -269,7 +270,7 @@ function map(){
   stockCheck()
  };
  let stored=JSON.parse(localStorage.getItem(key)||'{}');
- rows.innerHTML='<p>PLA / material left in grams · optional manual estimates</p><div class="row">'+[1,2,3,4].map(n=>'<label>Slot '+n+'<input type="number" min="0" max="5000" placeholder="Unknown" value="'+esc(stored[n]??'')+'"></label>').join('')+'</div><p class="balance"></p>';
+ rows.innerHTML='<p>PLA / material left in grams · optional manual estimates</p><div class="row">'+[1,2,3,4].map(n=>'<label>Slot '+n+'<input type="number" min="0" max="5000" placeholder="Unknown" value="'+esc(stored[n]??'')+'"></label>').join('')+'</div><p class="refillHint"></p><p class="balance"></p>';
  $('map').insertBefore(rows,$('mode').parentElement);
  function stockCheck(){
   const required={};let issues=[];
@@ -277,6 +278,7 @@ function map(){
   if(Object.keys(required).length<picks.filter(s=>s.value).length)issues.push('Multiple colors are mapped to the same spool.');
   for(const [n,grams] of Object.entries(required))if(stored[n]!=null&&stored[n]!==''&&+stored[n]<grams)issues.push('Slot '+n+' needs '+Math.ceil(grams)+' g. Load enough material before starting.');
   const balances=Object.entries(required).map(([slot,need])=>'Slot '+slot+' · '+need.toFixed(1)+' g needed'+(stored[slot]!=null&&stored[slot]!==''?' · '+(+stored[slot]-need).toFixed(1)+' g left':''));
+  q('.refillHint',rows).textContent=refillHint(d,Object.keys(required));
   q('.balance',rows).textContent=[...balances,issues.join(' ')||'Check remaining filament before printing.',...(f.tools.length>1?[loads&&extra>0?'Includes '+Number(extra.toFixed(5))+' g extra per incoming switch'+(observed!==null?' from this printer’s readings.':'.'):'Internal IFS purge may be extra. Open Preview and add a measured allowance in Compare.']:[])].join('  /  ');
   q('.balance',rows).classList.toggle('warn',issues.length>0);$('checked').checked=false;
  }
@@ -324,6 +326,8 @@ function click(b){
   case 'stop':watch[i]=false;card(i);return send('stop',{i});
   case 'expand':preview=i;dialog(label(i)+' • '+units[i].serial.slice(-4)+' • Camera','<div class="expandedFeed"><img id="full" alt="Waiting for next frame"><span class="frameAge" id="expandedAge"></span></div>',i,true);if($('feed'+i)?.getAttribute('src'))$('full').src=$('feed'+i).src;cameraAge(i);return;
   case 'tune':return tune(i);
+  case 'star':return send('starPlate',{hash:b.dataset.hash,keep:!keepSet.has(b.dataset.hash)});
+  case 'restoreSent':return send('restorePlate',{hash:b.dataset.hash});
   case 'remove':if(confirm('Remove '+files[n].name+' from the queue? The file stays on your computer.'))send('remove',{hash:files[n].hash});return;
   case 'saveJob':return send('exportPlate',{hash:files[n].hash});case 'layers':return window.viewPlate(files[n].hash);case 'review':return review(n);
   case 'upload':{
@@ -352,12 +356,14 @@ document.addEventListener('click',e=>{let b=e.target.closest('button');if(b&&!b.
 const receive=m=>{
  let i=m.i;
  switch(m.type){
-  case 'devices':units=m.units;style=JSON.parse(m.style||'{}');apply();units.forEach((_,i)=>card(i));break;
+  case 'devices':
+   m.units.forEach((u,n)=>{if(units[n]&&(units[n].serial!==u.serial||(units[n].paired&&!u.paired)))statusData[n]=null});
+   units=m.units;style=JSON.parse(m.style||'{}');apply();units.forEach((_,i)=>card(i));break;
   case 'found':found=m.items;units.forEach((_,i)=>card(i));break;
   case 'scanEnd':$('scan').disabled=false;break;
   case 'history':historyRows=m.events;filterEvents();break;
   case 'note':toast(m.text);break;
-  case 'queue':files=m.plates;queue();break;
+  case 'queue':receiveQueue(m);break;
   case 'busy':busy[i]=m.value;card(i);if(!m.value&&q('[data-do=connect]'))q('[data-do=connect]').disabled=false;break;
   case 'error':problem(m.text);if(q('[data-do=connect]'))q('[data-do=connect]').disabled=false;$('scan').disabled=false;break;
   case 'paired':if($('modal').open&&active===i)$('modal').close();

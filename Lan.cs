@@ -79,12 +79,25 @@ static class Lan {
   if(d.Str("pid") is not ("" or "0026" or "38" or "0x26"))throw new Exception("This device did not identify as an AD5X.");
   return d;
  }
+ static JsonNode? Station(JsonNode d)=>d["matlStationInfo"]??d["MatlStationInfo"];
+ static bool? Sensor(JsonNode? n,string key)=>n.Str(key).ToLowerInvariant() switch{
+  "1" or "true"=>true,"0" or "false"=>false,_=>null
+ };
  public static JsonArray Slots(JsonNode d){
-  var m=d["matlStationInfo"]??d["MatlStationInfo"];return (m?["slotInfos"]??m?["SlotInfos"]) as JsonArray??new();
+  var m=Station(d);
+  if(Sensor(d,"hasMatlStation")==false||m is not JsonObject)return new();
+  return (m["slotInfos"]??m["SlotInfos"]) as JsonArray??new();
+ }
+ static object Feed(JsonNode d){
+  var m=Station(d) as JsonObject;
+  int Number(string key)=>int.TryParse(m.Str(key),out var v)?v:0;
+  return new{connected=Sensor(d,"hasMatlStation"),current=Number("currentSlot"),
+   loading=Number("currentLoadSlot"),action=Number("stateAction"),atHead=Sensor(d,"hasRightFilament"),
+   unknown=Slots(d).Where(s=>Sensor(s,"hasFilament")==null).Select(s=>s.Str("slotId"))};
  }
  public static object Info(JsonNode d)=>Slots(d).Select(s=>new{id=s.Str("slotId"),loaded=s.Yes("hasFilament"),material=s.Str("materialName"),color=s.Str("materialColor")}).ToArray();
  public static string Signature(JsonNode d)=>Convert.ToHexString(SHA256.HashData(System.Text.Json.JsonSerializer.SerializeToUtf8Bytes(Info(d))));
- public static object Status(JsonNode d)=>new{label=d.Str("name"),state=d.Str("status"),job=d.Str("printFileName"),progress=d.Str("printProgress"),eta=d.Str("estimatedTime"),elapsed=d.Str("printDuration"),layer=d.Str("printLayer"),layers=d.Str("targetPrintLayer"),nozzle=d.Str("rightTemp"),hot=d.Str("rightTargetTemp"),bed=d.Str("platTemp"),platform=d.Str("platTargetTemp"),light=d.Str("lightStatus"),speed=d.Str("printSpeedAdjust"),fan=d.Str("coolingFanSpeed"),error=d.Str("errorCode"),firmware=d.Str("firmwareVersion"),camera=d.Str("cameraStreamUrl")!="",slots=Info(d),signature=Signature(d)};
+ public static object Status(JsonNode d)=>new{label=d.Str("name"),state=d.Str("status"),job=d.Str("printFileName"),progress=d.Str("printProgress"),eta=d.Str("estimatedTime"),elapsed=d.Str("printDuration"),layer=d.Str("printLayer"),layers=d.Str("targetPrintLayer"),nozzle=d.Str("rightTemp"),hot=d.Str("rightTargetTemp"),bed=d.Str("platTemp"),platform=d.Str("platTargetTemp"),light=d.Str("lightStatus"),speed=d.Str("printSpeedAdjust"),fan=d.Str("coolingFanSpeed"),error=d.Str("errorCode"),firmware=d.Str("firmwareVersion"),camera=d.Str("cameraStreamUrl")!="",feed=Feed(d),slots=Info(d),signature=Signature(d)};
  public static object Payload(string action,int value,string state){
   object Body(string cmd,object args)=>new{cmd,args};
   bool running=state=="printing",paused=state is "pause" or "paused";

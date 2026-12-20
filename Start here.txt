@@ -1,4 +1,4 @@
-BRUTAL SLICER     /     Windows local preview 0.7.0
+BRUTAL SLICER     /     Windows local preview 0.7.1
 
 Start with Design & slice for the original AD5X quick workflow. The default
 remains 0.4 mm PLA. Your original acceleration values still apply. For a
@@ -564,6 +564,22 @@ the printer's file list. Start printing immediately requires an additional
 confirmation. Do not send a second copy if an upload times out without
 first checking the printer. The Activity tab records local operations
 and observed state changes, up to 200 entries. Type to filter the list.
+
+On Printers, read each IFS slot's material and configured color. Selected
+means the printer has picked a slot but the head sensor is clear. Loaded
+or In use means it also reports filament at the head. Backup means a
+present spool matches the current material and color code exactly.
+The printer controls refills. Check the actual rolls and refill settings.
+Review & send lists matches for your chosen slots, excluding other slots
+already assigned to this plate.
+
+Use the star in Queue or Review & send to keep a plate after transfer.
+The star survives a restart. Unstar to remove it on the next accepted
+transfer. Both upload modes move unstarred plates to Queue > Sent.
+Failed or unconfirmed transfers stay queued. Check the printer before
+retrying. Sent shows the last 30 distinct accepted plates, including
+starred plates. Restore to queue checks that the original file exists
+and is unchanged. It never starts a print.
 
 05    Local data
 
