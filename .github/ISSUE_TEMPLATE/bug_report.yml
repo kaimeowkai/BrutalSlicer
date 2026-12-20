@@ -1,0 +1,33 @@
+name: Report a bug
+description: Tell us what went wrong in Brutal Slicer so we can reproduce it.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check [existing issues](https://github.com/kaimeowkai/BrutalSlicer/issues) for the same problem. If you find it, add a comment there.
+
+        **Reports are public.** Remove Printer IDs, serial numbers, IP addresses and keys from screenshots and error messages. Keep your Local folder private.
+  - type: input
+    id: version
+    attributes:
+      label: Brutal Slicer version
+      description: Look at the bottom of the app window.
+      placeholder: "For example, 0.7.0"
+  - type: input
+    id: printer
+    attributes:
+      label: Printer model and nozzle size, if relevant
+      placeholder: "For example, FlashForge AD5X with a 0.4 mm nozzle"
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Tell us what you expected, what you saw instead and any error message.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce it?
+      description: If you know the steps, list them in order. Include any important settings or file type.

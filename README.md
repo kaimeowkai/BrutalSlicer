@@ -6,6 +6,12 @@ Windows desktop CAD, slicing and toolpath preview for multicolor 3D printing. De
 
 **[Full feature list](#features)** · [New in 0.7.1](#new-in-071) · [All 427 profile controls](#all-427-profile-controls) · [Printer coverage](Printer-coverage.csv)
 
+### Help improve Brutal Slicer
+
+**[Leave feedback](https://github.com/kaimeowkai/BrutalSlicer/discussions/1)** · [Share a feature idea](https://github.com/kaimeowkai/BrutalSlicer/discussions/new?category=ideas) · [Report a bug](https://github.com/kaimeowkai/BrutalSlicer/issues/new?template=bug_report.yml) · [Ask a question](https://github.com/kaimeowkai/BrutalSlicer/discussions/new?category=q-a)
+
+What worked well? What got in your way? Sign in to GitHub to comment or [browse existing discussions](https://github.com/kaimeowkai/BrutalSlicer/discussions) and vote on ideas. Posts are public. Please remove printer IDs, serial numbers, network addresses and keys from screenshots.
+
 > **Public preview.** Direct printer uploads are limited to the FlashForge AD5X workflow. Additional profiles support offline slicing and export with varying compatibility. Early color changes are simulated. This release does not enable automatic purge-free printing or install printer firmware.
 
 ![Brutal Slicer preview of a four-color AD5X plate and its toolpaths](docs/four-color-preview.png)

@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Leave feedback
+    url: https://github.com/kaimeowkai/BrutalSlicer/discussions/1
+    about: Add a comment about your experience with Brutal Slicer.
+  - name: Share a feature idea
+    url: https://github.com/kaimeowkai/BrutalSlicer/discussions/categories/ideas
+    about: Suggest an improvement or vote on an existing idea.
+  - name: Ask a question
+    url: https://github.com/kaimeowkai/BrutalSlicer/discussions/categories/q-a
+    about: Get help with setup, modeling, slicing or printing.
