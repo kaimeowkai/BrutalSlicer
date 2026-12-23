@@ -131,3 +131,27 @@ third-party firmware. The app downloads no firmware on startup, during
 test mode or during slicing. The Z-Mod file tool contacts GitHub only
 when the user requests preparation. The separate guide link opens the
 project documentation in a browser.
+
+WORKSHOP AND OPTIONAL UPDATES IN 0.8.1
+
+Run npm ci --ignore-scripts in workshop with Node 24. Run npm test and
+npm run build. Copy the fresh contents of workshop/dist to ui/workshop.
+In workshop run node build-parts.mjs to regenerate ../generated/plateParts.mjs.
+Rebuild studio.src.js with the esbuild command above. Publish the EXE.
+Set BRUTAL_WORKSHOP_ONLY=1 and BRUTAL_TEST_CAD=1 during --verify in a
+separate folder with the portable engine to test transfers and exports.
+
+To build the separate community companion set COMMUNITY_OUTPUT to a new
+absolute www path under the runtime folder from community/README.md.
+Run npm run build -- --mode creality in workshop, then unset COMMUNITY_OUTPUT.
+Place community/serve_handoff.cjs and Node 24 plus its LICENSE beside www.
+Run node community/check.cjs <www> <private-test-spool> <binary-stl>.
+
+For an optional Windows update, prepare a clean package folder containing
+Brutal Slicer.exe, ui, Notices, Start here.txt and complete Source.zip.
+Run Sign-AppUpdate.ps1 -PackageRoot <folder> -SigningKey <private DPAPI
+key file> -OutputDirectory <new folder> in PowerShell 7. Publish the two
+BrutalSlicer-win-x64 files on the matching vX.Y.Z stable GitHub release.
+The local signing key must remain private and outside all release folders.
+The updater accepts only the pinned public key. Independent forks must set
+their own releaseBase and verificationKey. No release is created by the script.

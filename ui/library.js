@@ -80,6 +80,15 @@
  let rows=[],checks={},schema={},models=new Map(),current=null,values={},ticket=0,pending=false,working=false,changes={},favorites=new Set(read('favorites',[])),recipes=read('recipes',[]);
  const defaults={default_acceleration:'4500',outer_wall_acceleration:'2550',inner_wall_acceleration:'2550',bridge_acceleration:'500',sparse_infill_acceleration:'500',internal_solid_infill_acceleration:'3500',initial_layer_acceleration:'250',initial_layer_travel_acceleration:'500',top_surface_acceleration:'500',travel_acceleration:'4500',accel_to_decel_enable:'0'};
  const ad5=()=>current?.model==='Flashforge AD5X';
+ let hollow;
+ const adDefaults=()=>({...defaults,sparse_infill_density:'15%',sparse_infill_pattern:'grid',...(current.nozzle==='0.4'?hollow:{})});
+ get('applyTrees').onclick=()=>{
+  if(!ad5()||current.nozzle!=='0.4'||pending||working)return;
+  const manual=(changes.support_type??values.support_type)?.endsWith('(manual)');
+  Object.assign(changes,hollow,{enable_support:'1',support_type:manual?'tree(manual)':'tree(auto)',support_object_first_layer_gap:get('treeGap').value});
+  get('settingSearch').value='';get('settingCategory').value='Support';render();storeActivePlate();
+  toast('Hollow trees enabled · '+changes.support_object_first_layer_gap+' mm base clearance')
+ };
  const dual=()=>['Bambu Lab H2D','Bambu Lab H2D Pro','Bambu Lab X2D'].includes(current?.model);
  const h2c=()=>current?.model==='Bambu Lab H2C';
  const creator=()=>/^Flashforge Creator 5( Pro)?$/.test(current?.model);
@@ -252,7 +261,7 @@
   let term=get('modelSearch').value.toLowerCase().trim().split(/\s+/),vendor=get('vendor').value;
   const filtered=[...models.values()].filter(a=>{
    const m=a[0];
-   return (!vendor||m.vendor===vendor)&&(!get('starred').checked||favorites.has(m.model))&&(!get('passedOnly').checked||a.some(r=>checks[r.machine]))&&term.every(t=>(m.vendor+' '+m.model).toLowerCase().includes(t))
+   return (!vendor||m.vendor===vendor)&&(!get('starred').checked||favorites.has(m.model))&&(!get('passedOnly').checked||a.some(r=>checks[r.machine]))&&term.every(t=>(m.vendor+' '+m.model+' '+m.model.replace('Adventurer ','AD').replace('Creator ','C').replaceAll(' ','')+' '+m.model.replaceAll(' ','')).toLowerCase().includes(t))
   }).sort((a,b)=>Number(favorites.has(b[0].model))-Number(favorites.has(a[0].model))||a[0].model.localeCompare(b[0].model,undefined,{numeric:true}));
   get('inventory').textContent=filtered.length+' of '+models.size+' models · '+rows.length+' presets';
   get('modelRows').replaceChildren(...filtered.map(a=>{
@@ -268,6 +277,10 @@
   if(window.boundPrinter && window.boundPrinter.machine!==variant)window.designBridge?.use(null);
   stockList=[];current=a.find(r=>r.machine===variant)||a.find(r=>checks[r.machine])||a[0];
   get('printerName').textContent=name;
+  const capabilities=[current.editor?'Editor handoff':current.externalBase?'Local Flash Studio preset required':checks[current.machine]?'Test slice passed':'Editor profile',ad5()?'Wi-Fi send · AD5X':'Export only · no direct send'];
+  if(ad5()||creator())capabilities.push('Up to 4 PLA colors');
+  get('profileCapabilities').replaceChildren(...capabilities.map(label=>{const node=document.createElement('span');node.textContent=label;return node}));
+  get('loadedRecipe').hidden=true;
   get('favorite').textContent=favorites.has(name)?'★ Saved':'☆ Favorite';
   select(get('variant'),a.map(r=>[r.name.replace(name,'').trim()+(checks[r.machine]?'':' · editor'),r.machine]),current.machine);
   get('editorFlash').hidden=current.vendor!=='Flashforge';get('editorLegacy').hidden=current.vendor!=='Flashforge';get('editorBambu').hidden=current.vendor!=='Bambu Lab';
@@ -281,7 +294,7 @@
   write('selected',current.machine);refresh()
  }
  function refresh(override){
-  changes=override||{...ad5()?defaults:{}};values={};pending=!current.editor;ticket++;
+  changes=override||(ad5()?adDefaults():{});values={};pending=!current.editor;ticket++;
   get('limits').textContent='';get('runProfile').disabled=true;get('shareCopies').disabled=get('compareFaces').disabled=get('compareTower').disabled=true;stockBadge();
   if(!current.editor)send('values',{...profile(),ticket:String(ticket)});
   render();savedList()
@@ -297,6 +310,10 @@
  };
  function ready(){nozzleChoice();stockBadge();get('shareCopies').disabled=get('compareFaces').disabled=get('compareTower').disabled=get('runProfile').disabled=!checks[current?.machine]||pending||working}
  function render(){
+  get('treePreset').hidden=!ad5()||current.nozzle!=='0.4';
+  get('applyTrees').disabled=pending||working;
+  const gap=changes.support_object_first_layer_gap??values.support_object_first_layer_gap;
+  get('treeGap').value=['0.2','0.6','0.8','1'].includes(String(+gap))?String(+gap):hollow.support_object_first_layer_gap;
   get('edits').textContent=Object.keys(changes).length+' overrides';
   const search=get('settingSearch').value.toLowerCase().trim().split(/\s+/),cat=get('settingCategory').value;
   let keys=Object.keys(schema).filter(k=>search[0]?search.every(t=>(k+' '+schema[k].label+' '+schema[k].group).toLowerCase().includes(t)):cat==='Changed'?Object.hasOwn(changes,k):schema[k].group===cat);
@@ -307,7 +324,7 @@
    row.title=k;const v=values[k],modified=Object.hasOwn(changes,k);
    const n=document.createElement('span');n.textContent=d.label+(d.unit?' · '+d.unit.replaceAll('\\u2103','°C'):'');
    const text=document.createElement('small');text.textContent=k.replaceAll('_',' ');n.append(text);
-   const choices=d.typ.startsWith('Bool')?['0','1']:d.choices;
+   const choices=d.typ.startsWith('Bool')?['0','1']:['support_top_z_distance','support_interface_bottom_layers'].includes(k)?[]:d.choices;
    const input=document.createElement(choices.length?'select':'input');
    input.dataset.key=k;input.setAttribute('aria-label',d.label);
    if(choices.length)select(input,[['Preset'+(v!=null?' · '+v:''),''],...choices.map(t=>[d.typ.startsWith('Bool')?(t==='1'?'On':'Off'):t,t])],changes[k]||'');
@@ -415,11 +432,83 @@
  function savedList(){
   select(get('savedRecipes'),[['Saved settings for this nozzle',''],...recipes.map((r,i)=>[r.name,String(i),r]).filter(r=>r[2].machine===current.machine)])
  }
- get('storeRecipe').onclick=safe(()=>{const name=prompt('Name these slice settings')?.trim();if(!name)return;
-  recipes.push({name:name.slice(0,60),...profile(),changes:{...changes}});write('recipes',recipes);savedList();get('savedRecipes').value=String(recipes.length-1)});
- get('restoreRecipe').onclick=()=>{const r=recipes[get('savedRecipes').value];if(!r)return;get('processType').value=r.process;get('stock').value=r.filament;get('bedKind').value=r.bed;refresh({...r.changes})};
+ const vault=get('profileVault'),profileFields=['Name','Brand','Type','Product','Tip','Note'];
+ let draftProfile,sourceProfile;
+ const machineFor=r=>rows.find(p=>p.machine===r.machine);
+ const descriptor=r=>[r.brand,r.type,r.product,r.tip].filter(Boolean).join(' · ');
+ function drawProfiles(){
+  const terms=get('vaultSearch').value.toLowerCase().trim().split(/\s+/);
+  const box=get('vaultRows');box.replaceChildren();
+  const fresh=document.createElement('button');fresh.textContent='+ Save current settings';fresh.onclick=()=>showProfile(null);box.append(fresh);
+  for(const r of [...recipes].reverse()){
+   const machine=machineFor(r),description=[machine?.name||'Unavailable preset',descriptor(r)].filter(Boolean).join(' · ');
+   if(!terms.every(term=>(r.name+' '+description+' '+(r.note||'')).toLowerCase().includes(term)))continue;
+   const b=document.createElement('button');b.classList.toggle('chosen',sourceProfile===r);
+   const t=document.createElement('strong'),caption=document.createElement('small');t.textContent=r.name;caption.textContent=description;
+   b.append(t,caption);b.onclick=()=>showProfile(r);box.append(b)
+  }
+ }
+ function showProfile(r){
+  sourceProfile=r;draftProfile=r||{...profile(),changes:{...changes},towerMode:get('towerMode').value,manualTools:get('manualTools').checked};
+  const m=machineFor(draftProfile);
+  get('vaultMachine').textContent=m?.name||'Profile unavailable';
+  get('vaultBase').textContent=[m?.process.find(o=>o[1]===draftProfile.process)?.[0],m?.filament.find(o=>o[1]===draftProfile.filament)?.[0],draftProfile.bed].filter(Boolean).join(' · ');
+  for(const k of profileFields)get('vp'+k).value=draftProfile[k.toLowerCase()]||(k==='Tip'?'Unspecified':'');
+  get('vpLoad').hidden=get('vpDelete').hidden=!r;
+  get('vpSave').textContent=r?'Save details':'Save profile';
+  get('vaultError').textContent='';
+  const fields=Object.entries(draftProfile.changes);
+  const box=get('vaultValues');box.replaceChildren();
+  for(const [key,value] of fields){
+   const node=document.createElement('div'),v=document.createElement('strong');v.textContent=value+' '+(schema[key]?.unit||'');
+   node.textContent=schema[key]?.label||key;node.append(v);box.append(node)
+  }
+  if(!fields.length)box.textContent='Using the base presets without overrides.';
+  drawProfiles()
+ }
+ function openVault(currentSettings){
+  get('vaultSearch').value='';
+  showProfile(currentSettings?null:recipes[get('savedRecipes').value]||recipes.find(r=>r.machine===current.machine)||recipes[0]||null);
+  vault.showModal();if(currentSettings)get('vpName').focus()
+ }
+ get('vaultSearch').oninput=drawProfiles;
+ get('myProfiles').onclick=()=>openVault(false);
+ get('storeRecipe').onclick=()=>openVault(true);
+ get('vaultClose').onclick=()=>vault.close();
+ get('vaultForm').onsubmit=e=>{
+  e.preventDefault();
+  try{
+   const r={...draftProfile};
+   for(const k of profileFields)r[k.toLowerCase()]=get('vp'+k).value.trim();
+   if(!r.name)throw Error('Enter a name.');
+   const i=sourceProfile?recipes.indexOf(sourceProfile):recipes.length;
+   const next=[...recipes];next[i]=r;write('recipes',next);recipes=next;
+   savedList();if(r.machine===current.machine)get('savedRecipes').value=String(i);
+   vault.close();toast('Saved '+r.name+' on this PC.')
+  }catch(err){get('vaultError').textContent=err.message}
+ };
+ get('vpDelete').onclick=()=>{
+  if(!sourceProfile||!confirm('Delete '+sourceProfile.name+'?'))return;
+  const next=recipes.filter(r=>r!==sourceProfile);write('recipes',next);recipes=next;savedList();showProfile(null)
+ };
+ function loadRecipe(r){
+  if(!r)return;
+  const entry={towerMode:'standard',manualTools:false,...r};
+  const m=window.plateProfiles.validate(entry);
+  if(m.machine!==current.machine&&!confirm('Switch Profiles to '+m.name+'? Check the installed nozzle before printing.'))return;
+  if(current.machine!==m.machine)choose(m.model,m.machine);
+  get('processType').value=r.process;get('stock').value=r.filament;get('bedKind').value=r.bed;
+  get('towerMode').value=entry.towerMode;get('towerMode').onchange();get('manualTools').checked=!!entry.manualTools;
+  refresh({...r.changes});get('savedRecipes').value=String(recipes.indexOf(r));
+  const active=get('loadedRecipe');active.hidden=false;
+  active.textContent=['Loaded from '+r.name,m.nozzle+' mm',descriptor(r),r.note].filter(Boolean).join(' · ');
+  window.designBridge?.persist();if(vault.open)vault.close();
+  toast('Profile loaded. Check per-color overrides and apply to Design when ready.')
+ }
+ get('vpLoad').onclick=()=>{try{loadRecipe(sourceProfile)}catch(err){get('vaultError').textContent=err.message}};
+ get('restoreRecipe').onclick=safe(()=>loadRecipe(recipes[get('savedRecipes').value]));
  get('removeRecipe').onclick=()=>{const i=get('savedRecipes').value;if(i!==''&&confirm('Remove this saved preset?')){recipes.splice(+i,1);write('recipes',recipes);savedList()}};
- get('resetChanges').onclick=()=>{changes=ad5()?{...defaults}:{};render()};
+ get('resetChanges').onclick=()=>{changes=ad5()?adDefaults():{};render()};
  get('variant').onchange=e=>choose(current.model,e.target.value);
  get('processType').onchange=get('stock').onchange=()=>refresh({...changes});
  get('settingCategory').onchange=()=>{get('settingSearch').value='';render()};get('settingSearch').oninput=render;
@@ -451,7 +540,7 @@
   defaultAD(){
    const row=rows.find(p=>p.model==='Flashforge AD5X'&&p.nozzle==='0.4');
    const [processLabel,process]=row.process.find(([k])=>k.startsWith('0.20'))||row.process[0];
-   return {machine:row.machine,label:row.name,processLabel,process,bed:row.bed,filament:row.filament[0][1],changes:{...defaults},towerMode:'standard',manualTools:false}
+   return {machine:row.machine,label:row.name,processLabel,process,bed:row.bed,filament:row.filament[0][1],changes:{...defaults,...hollow,sparse_infill_density:'15%',sparse_infill_pattern:'grid'},towerMode:'standard',manualTools:false}
   },
   capture(){
    if(!window.boundPrinter)return null;
@@ -755,7 +844,8 @@
   if(m.type==='slicing'){working=m.active;ready();if(shareBox.open)get('tryGrid').disabled=working||get('runProfile').disabled;get('runProfile').textContent=working?'Slicing…':'Slice current design'}
   if(m.type==='designError')toast(m.text)
  });
- Promise.all(['profiles','checks','controls','vendorOnly','beds'].map(n=>fetch(n+'.json').then(r=>r.json()))).then(([r,c,s,v,beds])=>{
+ Promise.all(['profiles','checks','controls','vendorOnly','beds','easy-trees'].map(n=>fetch(n+'.json').then(r=>r.json()))).then(([r,c,s,v,beds,trees])=>{
+  hollow=Object.freeze(trees);
   for(const row of r)if(beds[row.machine])row.envelope=beds[row.machine];
   rows=[...r,...v];checks=c;schema=s;
   for(const a of rows){if(!models.has(a.model))models.set(a.model,[]);models.get(a.model).push(a)}

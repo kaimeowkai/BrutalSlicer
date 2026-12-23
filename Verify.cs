@@ -71,6 +71,193 @@ partial class Studio {
    await Task.Delay(480);
    using var f=File.Create(Path.Combine(root,name+".png"));await core.CapturePreviewAsync(CoreWebView2CapturePreviewImageFormat.Png,f);
   }
+  if(Environment.GetEnvironmentVariable("BRUTAL_TEST_SIGNED_PACKAGE") is string folder){
+   var bytes=File.ReadAllBytes(Path.Combine(folder,"BrutalSlicer-win-x64.json"));
+   var info=ReadManifest(bytes);
+   using var signedZip=File.OpenRead(Path.Combine(folder,"BrutalSlicer-win-x64.zip"));
+   ValidateBundle(signedZip,info);
+   try{ReadManifest(JsonSerializer.SerializeToUtf8Bytes(info with {version="97.0.0"}));throw new Exception("Tampered version accepted.");}
+   catch(InvalidDataException){}
+   try{ValidateBundle(signedZip,info with {sha256=new string('0',64)});throw new Exception("Tampered payload accepted.");}
+   catch(InvalidDataException){}
+   signedZip.Position=0;
+   string Temp()=>Directory.CreateDirectory(Path.Combine(home,"Test-"+Guid.NewGuid())).FullName;
+   string stage=Temp(),install=Temp(),backup=Temp();
+   UnpackApp(signedZip,stage);
+   Expect(System.Diagnostics.FileVersionInfo.GetVersionInfo(Path.Combine(stage,"Brutal Slicer.exe")).FileVersion==info.version+".0","Manifest version does not match the app");
+   File.WriteAllText(Path.Combine(install,"Brutal Slicer.exe"),"old image");
+   Directory.CreateDirectory(Path.Combine(install,"Local"));
+   File.WriteAllText(Path.Combine(install,"Local","fixture.txt"),"intact");
+   Directory.CreateDirectory(Path.Combine(install,"ui"));
+   File.WriteAllText(Path.Combine(install,"ui","index.html"),"old UI");
+   using(var locked=new FileStream(Path.Combine(install,"Brutal Slicer.exe"),FileMode.Open,FileAccess.Read,FileShare.None)){
+    try{ReplaceApp(install,stage,backup);throw new Exception("Lock not enforced");}catch(IOException){}
+    Expect(File.ReadAllText(Path.Combine(install,"ui","index.html"))=="old UI","Rollback failed");
+   }
+   ReplaceApp(install,stage,backup);
+   Expect(File.ReadAllText(Path.Combine(install,"Local","fixture.txt"))=="intact"&&File.Exists(Path.Combine(install,"ui","workshop","index.html")),"Update staging failed");
+   File.WriteAllText(Path.Combine(root,"updatePassed.txt"),"Verified signature, hash, extraction, rollback and replacement in a private fixture.");
+   return;
+  }
+  if(Environment.GetEnvironmentVariable("BRUTAL_WORKSHOP_ONLY")=="1"){
+
+   async Task WaitWorkshop(string js){
+    for(int n=0;n<160;n++){if(await core.ExecuteScriptAsync(js)=="true")return;await Task.Delay(150);}
+    await Snap("workshopProblem");
+    throw new Exception(js+" timed out "+await core.ExecuteScriptAsync("[$('workshopInfo').textContent,$('modelHint').textContent,$('toast').textContent,window.cadError]"));
+   }
+   await WaitWorkshop("!!window.studioTest");
+   await core.ExecuteScriptAsync("indexedDB.deleteDatabase('brutal-workbench').onsuccess=()=>switchTo('design')");
+   await WaitWorkshop("window.cadReady===true && studioTest.solid");
+   await Snap("workshopStart");
+   await Check("$('plateByline').offsetWidth>0&&$('plateByline').textContent.includes('OrryZA1')&&$('plateByline').textContent.includes('jwapps-app')");
+   foreach(var (i,heading,min) in new[]{(0,"Trays",6),(1,"Boxes & lids",8),(2,"Jigs & fixtures",9),(3,"Organizers",4),(4,"Components",6),(5,"Advanced tools",12)}){
+    var point=JsonSerializer.Deserialize<double[]>(await core.ExecuteScriptAsync("(()=>{const r=document.querySelectorAll('#plateTools [data-kits]')["+i+"].getBoundingClientRect();return [r.x+r.width/2,r.y+r.height/2]})()"))!;
+    foreach(var kind in new[]{"mousePressed","mouseReleased"})
+     await core.CallDevToolsProtocolMethodAsync("Input.dispatchMouseEvent",JsonSerializer.Serialize(new{type=kind,x=point[0],y=point[1],button="left",buttons=kind=="mousePressed"?1:0,clickCount=1,pointerType="mouse"}));
+    await Check("$('kitMenu').open&&$('kitHeading').textContent==='"+heading+"'&&$('kitGrid').children.length>="+min+"&&$('kitGrid').firstChild.offsetWidth>0&&($('kitPanel').hidden===("+i+"===5))");
+    if(i<5)await Check("$('kitMenu').contains($('kitFields'))&&$('kitFields').querySelector('input').offsetWidth>0&&$('kitApply').offsetWidth>0&&!$('kitApply').disabled&&$('nativeInspector').offsetWidth>0&&$('kitCanvas').getContext('2d').getImageData(0,0,600,450).data.some(c=>c>0)");
+    await Snap("menu"+i);
+    await Check("$('kitCancel').click();!$('kitMenu').open&&$('kitPanel').hidden&&studioTest.snapshot().items.length===7");
+   }
+   await core.ExecuteScriptAsync("window.kitVol=studioTest.volume;document.querySelector('#plateTools [data-kits=tray]').click()");
+   await Snap("inlineTray");
+   var spin=JsonSerializer.Deserialize<double[]>(await core.ExecuteScriptAsync("(()=>{const c=$('kitCanvas'),r=c.getBoundingClientRect();window.trayView=c.toDataURL();return [r.x+r.width/2,r.y+r.height/2]})()"))!;
+   foreach(var (eventName,dx) in new[]{("mousePressed",0),("mouseMoved",28),("mouseMoved",54),("mouseReleased",54)})
+    await core.CallDevToolsProtocolMethodAsync("Input.dispatchMouseEvent",JsonSerializer.Serialize(new{type=eventName,x=spin[0]+dx,y=spin[1],button="left",buttons=eventName=="mouseReleased"?0:1,clickCount=1,pointerType="mouse"}));
+   await Check("window.trayView!==$('kitCanvas').toDataURL()&&studioTest.snapshot().items.length===7");
+   await core.ExecuteScriptAsync("window.firstWidth=document.querySelector('#kitFields [data-param=width]');firstWidth.value='83';firstWidth.dispatchEvent(new Event('input'));$('kitTabs').children[2].click();$('kitTabs').children[0].click()");
+   await Check("document.querySelector('#kitFields [data-param=width]').value==='83'&&$('kitMenu').open");
+
+   await core.ExecuteScriptAsync("window.trayInput=document.querySelector('#kitFields [data-param=width]');trayInput.value='1';trayInput.dispatchEvent(new Event('input'))");
+   await WaitWorkshop("$('kitNote').classList.contains('kitError')&&$('kitApply').disabled");
+   await core.ExecuteScriptAsync("trayInput.value='80';trayInput.dispatchEvent(new Event('input'))");
+   await WaitWorkshop("!$('kitApply').disabled");
+   await Check("$('kitMenu').open&&!$('kitPanel').hidden&&$('nativeInspector').offsetWidth>0&&!$('kitApply').disabled&&!$('workshop').open");
+   await Check("$('kitApply').click();studioTest.solid&&studioTest.snapshot().items.length===8&&$('kitEdit')!==null&&Math.abs(studioTest.volume-window.kitVol-20480)<1");
+   await core.ExecuteScriptAsync("$('kitEdit').click();const field=document.querySelector('#kitFields [data-param=width]');field.value='76';field.dispatchEvent(new Event('input'))");
+   await WaitWorkshop("!$('kitApply').disabled");
+   await Check("$('kitApply').click();studioTest.snapshot().items[7].w===76&&studioTest.solid");
+   await Check("$('kitLid').click();document.querySelector('#kitFields [data-param=width]').value==='76'&&!$('kitApply').disabled");
+   await Check("$('kitApply').click();studioTest.solid&&studioTest.snapshot().items.length===9&&studioTest.snapshot().items[8].kit.kind==='lid'");
+   await Snap("fittedPair");
+   await Check("for(let i=0;i<3;i++)$('undoD').click();studioTest.snapshot().items.length===7&&Math.abs(studioTest.volume-window.kitVol)<1");
+   foreach(var kind in new[]{"organizer","drill","pcb","cradle","comb","plug","guide","clamp","pogo","panel","enclosure"}){
+    await core.ExecuteScriptAsync("document.querySelector('#plateTools [data-kits*=\""+kind+"\"]').click();document.querySelector('#kitGrid [data-kind=\""+kind+"\"]').click()");
+    if((await core.ExecuteScriptAsync("$('kitApply').disabled"))=="true")throw new Exception(kind+" "+await core.ExecuteScriptAsync("$('kitNote').textContent"));
+    if(kind=="organizer")await Snap("inlineOrganizer");
+    await Check("$('kitApply').click();studioTest.solid&&studioTest.snapshot().items[7].kit.kind==='"+kind+"'");
+    if(kind=="organizer"){
+     await Check("$('kitLid').click();Number(document.querySelector('#kitFields [data-param=lipDepth]').value)<2&&!$('kitApply').disabled");
+     await Check("$('kitCancel').click();$('kitPanel').hidden");
+    }
+    await Check("$('undoD').click();Math.abs(studioTest.volume-window.kitVol)<1");
+   }
+   await Check("document.querySelector('#plateTools [data-kits*=drill]').click();$('kitMenu').open&&$('kitGrid').children.length===9");
+   await Snap("toolChoices");
+   await Check("document.querySelector('#kitGrid [data-kind=pcb]').click();$('kitMenu').open&&$('kitTitle').textContent==='PCB holder'&&!$('kitApply').disabled");
+   await core.ExecuteScriptAsync("$('kitCancel').click();$('saveSTL').click()");
+   await Snap("exportFormats");
+   foreach(string fmt in new[]{"ascii","obj","ply","off","amf","step","glb","gltf","svg","dxf"}){
+    await core.ExecuteScriptAsync("window.outModel=null;studioTest.exportGeometry('"+fmt+"').then(async v=>{const b=new Blob([v]);const a=new Uint8Array(await b.arrayBuffer());let s='';for(let i=0;i<a.length;i+=24000)s+=String.fromCharCode(...a.subarray(i,i+24000));window.outModel=btoa(s)}).catch(e=>window.outModel='!'+e.message)");
+    await WaitWorkshop("!!window.outModel");
+    var encoded=JsonSerializer.Deserialize<string>(await core.ExecuteScriptAsync("window.outModel"))!;
+    if(encoded.StartsWith('!'))throw new Exception(fmt+" "+encoded);
+    File.WriteAllBytes(Path.Combine(root,"model."+(fmt=="ascii"?"stl":fmt)),Convert.FromBase64String(encoded));
+   }
+   await core.ExecuteScriptAsync("$('exportClose').click()");
+   await WaitWorkshop("window.libraryReady===true");
+   await core.ExecuteScriptAsync("switchTo('library');$('modelSearch').value='ad5m';$('modelSearch').oninput()");
+   await Check("$('modelRows').children.length===2");
+   await core.ExecuteScriptAsync("$('modelSearch').value='';$('modelSearch').oninput();$('storeRecipe').click();$('vpName').value='Test print profile';$('vpBrand').value='Test brand';$('vpTip').value='Ruby';$('vpType').value='PLA';$('vpSave').click();$('myProfiles').click()");
+   await Check("$('vpBrand').value==='Test brand'&&$('vpTip').value==='Ruby'");
+   await Snap("profileVault");
+   await core.ExecuteScriptAsync("$('vpLoad').click()");
+   await Check("!$('profileVault').open&&$('loadedRecipe').textContent.includes('Ruby')");
+   await Snap("profileDesk");
+   await core.ExecuteScriptAsync("$('updatesOpen').click()");
+   await WaitWorkshop("$('noUpdates').checked");
+   await Snap("updates");
+   await core.ExecuteScriptAsync("$('noUpdates').click()");
+   await WaitWorkshop("$('updateState').textContent.includes('test mode')");
+   await core.ExecuteScriptAsync("$('noUpdates').click()");
+   await WaitWorkshop("$('updateState').textContent.includes('disabled')");
+   await core.ExecuteScriptAsync("$('updatesClose').click();switchTo('design')");
+   Expect(!prefs.automaticUpdates&&!new Settings().automaticUpdates,"Update opt-in");
+   Expect(!AppEntry("../Local/studio.json")&&!AppEntry("ui/../../file")&&!AppEntry("Local/file")&&AppEntry("ui/app.js"),"Update allowlist");
+   await core.ExecuteScriptAsync("document.querySelector('#plateTools [data-kits*=drill]').click();document.querySelector('#kitGrid [data-action=pcb]').click();$('kitExtra').click()");
+   await WaitWorkshop("$('workshop').open&&!$('workshopImport').disabled");
+   await Task.Delay(600);
+   if(cadFrame==null||await cadFrame.ExecuteScriptAsync("!!document.querySelector('.ad5x-workshop-simple input[aria-label*=Board]') || !!document.querySelector('.ad5x-workshop-simple input[aria-label*=PCB]')")!="true"){await Snap("missingPCB");throw new Exception("PCB holder did not open");}
+   await Snap("pcbDialog");
+   await core.ExecuteScriptAsync("$('workshopBack').click()");
+   await Task.Delay(250);
+   await core.ExecuteScriptAsync("document.querySelector('#plateTools [data-kits=advanced]').click();document.querySelector('#kitGrid [data-action=Shell]').click()");
+   await Task.Delay(350);
+   if(await cadFrame.ExecuteScriptAsync("document.querySelectorAll('[role=dialog]').length===1&&!!document.querySelector('[aria-label=\"Advanced Design tools\"]')")!="true"){await Snap("staleDialog");throw new Exception("Wrong tool after returning from a jig");}
+   await cadFrame.ExecuteScriptAsync("document.querySelector('button[aria-label=\"Close advanced tools\"]').click()");
+   await core.ExecuteScriptAsync("$('workshopBack').click()");
+   await Task.Delay(250);
+   await core.ExecuteScriptAsync("window.v0=studioTest.volume; $('workshopOpen').click()");
+   await WaitWorkshop("$('workshop').open&&!$('workshopImport').disabled");
+   await core.ExecuteScriptAsync("$('workshopImport').click()");
+   await WaitWorkshop("$('workshopInfo').textContent.includes('one mesh')&&!$('workshopSelection').disabled");
+   await Task.Delay(1800);
+   await Snap("workshop");
+   if(cadFrame==null)throw new Exception("No Workshop frame");
+   string frameState=await cadFrame.ExecuteScriptAsync("JSON.stringify({overflow:document.documentElement.scrollWidth>innerWidth,requests:performance.getEntriesByType('resource').map(e=>e.name).filter(n=>!n.startsWith(location.origin+'/')&&!n.startsWith('blob:')&&!n.startsWith('data:')),buttons:document.querySelectorAll('.workshopTools button').length})");
+   File.WriteAllText(Path.Combine(root,"offlineCheck.txt"),frameState);
+   await cadFrame.ExecuteScriptAsync("document.querySelector('.workshopTools button').click()");
+   await Snap("trayTools");
+   if(await cadFrame.ExecuteScriptAsync("!!document.querySelector('.ad5x-workshop-simple')")!="true")throw new Exception("Tray dialog");
+   await cadFrame.ExecuteScriptAsync("document.querySelector('.ad5x-workshop-simple button[aria-label*=Close]')?.click()");
+
+   await core.ExecuteScriptAsync("$('workshopSelection').click()");
+   await WaitWorkshop("!$('workshop').open");
+   await Check("studioTest.solid && Math.abs(2*v0-studioTest.volume)<1 && studioTest.snapshot().items.length===8 && !studioTest.project().book?.others?.length");
+   await Snap("workshopPlate");
+   await Check("studioTest.snapshot().items[7].source.rootOrder.length===1");
+   await core.ExecuteScriptAsync("$('advancedEdit').click()");
+   await WaitWorkshop("$('workshop').open&&!$('workshopReplace').disabled");
+   await Task.Delay(500);
+   await Snap("editAdvanced");
+   await core.ExecuteScriptAsync("$('workshopReplace').click()");
+   await WaitWorkshop("!$('workshop').open");
+   await Check("studioTest.solid&&studioTest.snapshot().items.length===8&&Math.abs(2*v0-studioTest.volume)<1");
+   await Check("$('undoD').click();studioTest.snapshot().items.length===8&&Math.abs(2*v0-studioTest.volume)<1");
+
+   await Check("$('undoD').click();document.querySelector('#plateTools [data-kits=tray]').click();$('kitApply').click();studioTest.snapshot().items.length===8 && studioTest.solid");
+   await Snap("combinedPlate");
+   await Check("$('plateCheckOpen').click();$('plateCheck').open&&$('plateCheckResult').textContent.includes('All bodies reach the bed')");
+   await Snap("checkPlate");
+   await core.ExecuteScriptAsync("$('plateCheckClose').click()");
+   await core.ExecuteScriptAsync("window.reopened=false;window.oldConfirm=window.confirm;window.confirm=()=>true;studioTest.importFile(new File([JSON.stringify(studioTest.project())],'shared.brutal')).then(()=>window.reopened=true).finally(()=>window.confirm=window.oldConfirm)");
+   await WaitWorkshop("window.reopened");
+   await Check("document.querySelector('#parts [data-id=\"7\"]').click();$('kitEdit').click();$('kitMenu').open&&$('kitTitle').textContent.includes('Hollow tray')&&studioTest.snapshot().items[7].kit.params.width===80&&!$('kitApply').disabled");
+   await core.ExecuteScriptAsync("$('kitCancel').click();$('advancedEdit').click()");
+   await WaitWorkshop("$('workshop').open&&!$('workshopReplace').disabled");
+   await core.ExecuteScriptAsync("$('workshopBack').click()");
+   await WaitWorkshop("!$('workshop').open&&!$('partFrame')");
+   await Check("studioTest.snapshot().items[7].kit.kind==='tray'&&studioTest.solid");
+   await core.ExecuteScriptAsync("window.beforeDividers=studioTest.volume;document.querySelector('#plateTools [data-kits=tray]').click();document.querySelector('#kitGrid [data-action=Dividers]').click()");
+   await WaitWorkshop("$('workshop').open&&!$('workshopReplace').disabled");
+   await Task.Delay(450);
+   await Snap("trayDivider");
+   if(await cadFrame.ExecuteScriptAsync("!!document.querySelector('.design-advanced-apply')")!="true")throw new Exception("Divider dialog missing");
+   await cadFrame.ExecuteScriptAsync("document.querySelector('.design-advanced-apply').click()");
+   await Task.Delay(400);
+   await Snap("trayDivided");
+   await core.ExecuteScriptAsync("window.confirm=()=>true;$('workshopReplace').click()");
+   await WaitWorkshop("!$('workshop').open");
+   await Check("window.confirm=window.oldConfirm;studioTest.snapshot().items.length===8&&studioTest.solid&&studioTest.volume>window.beforeDividers+1000");
+   await Snap("appliedGrid");
+   await Check("$('undoD').click();studioTest.snapshot().items[7].kit.kind==='tray'&&Math.abs(studioTest.volume-window.beforeDividers)<1");
+   await core.ExecuteScriptAsync("studioTest.slice()");
+   await WaitWorkshop("window.studioTest.ready3");
+   await Snap("workshopPaths");
+   File.WriteAllText(Path.Combine(root,"workshopPassed.txt"),"Popup dimensions, rotation, input validation, switching tools, tray edits, plate copy, solid validation, undo and toolpaths passed.");
+   return;
+  }
   // Test the PC-preparation boundary using only local fixtures.
   {
    var meta=new JsonObject{
@@ -132,6 +319,44 @@ partial class Studio {
   Expect(frame!=null&&frame.SequenceEqual(jpg.ToArray()),"JPEG boundaries");
   var d=JsonNode.Parse("""{"status":"ready","rightTemp":26,"platTemp":25,"lightStatus":"open","matlStationInfo":{"slotInfos":[{"slotId":1,"hasFilament":true,"materialName":"PETG","materialColor":"#dd5599"},{"slotId":2,"hasFilament":true,"materialName":"PLA","materialColor":"#909090"}]}}""")!;
   var file=Environment.GetEnvironmentVariable("BRUTAL_TEST_PLATE");
+  var clearance=new Footprint{type=Footprint.Kind.Part};
+  clearance.Add(0,0,10,0,.5);
+  clearance.type=Footprint.Kind.Brim;clearance.Add(0,1.1,10,1.1,.5);
+  clearance.type=Footprint.Kind.Support;clearance.Add(1,1.5,8,1.5,.5);
+  var detail=clearance.Measure(default)!;
+  Expect(detail.gap==1&&detail.brim<0&&detail.lines.Length==3,"Brim and part must have separate clearances");
+  clearance.Add(5,-1,5,2,.5);
+  Expect(clearance.Measure(default)!.gap<0,"Crossing support paths");
+  if(Environment.GetEnvironmentVariable("BRUTAL_TEST_BASES") is string bases){
+   async Task UntilBase(string expr){
+    for(int j=0;j<210;j++){if(await core.ExecuteScriptAsync(expr)=="true")return;await Task.Delay(150);}
+    await Check(expr);
+   }
+   await UntilBase("!!window.libraryReady && !!window.viewPlate && !$('runProfile').disabled");
+   var savedTrees=JsonNode.Parse(File.ReadAllText(Path.Combine(presetDir,"easy-trees.json")))!.AsObject();
+   Expect(JsonNode.DeepEquals(savedTrees,EasyTrees.Value),"Designer and library share tree defaults");
+   var treeRecipe=new JsonObject();
+   ApplyRecipe(savedTrees,treeRecipe,"process",new JsonObject());
+   Expect(treeRecipe.Str("support_top_z_distance")=="0.24"&&treeRecipe.Str("support_object_first_layer_gap")=="0.2"&&treeRecipe.Str("support_interface_top_layers")=="2","Easy tree process overrides");
+   var treeCommand=new System.Diagnostics.ProcessStartInfo();
+   ContourTrees(treeCommand,true);
+   Expect(treeCommand.ArgumentList.Contains("--support-type=tree(manual)")&&!treeCommand.ArgumentList.Any(x=>x.StartsWith("--enable-support")),"Keep manual support selection");
+   await core.ExecuteScriptAsync("switchTo('library');$('resetChanges').click()");
+   await Check("Object.entries("+savedTrees.ToJsonString()+").every(([k,v])=>plateProfiles.adRecipe().changes[k]===v&&plateProfiles.defaultAD().changes[k]===v)&&!plateProfiles.adRecipe().changes.enable_support&&$('treeGap').value==='0.2'");
+   await core.ExecuteScriptAsync("$('treeGap').value='1';$('applyTrees').click()");
+   await Check("plateProfiles.adRecipe().changes.support_object_first_layer_gap==='1'");
+   await core.ExecuteScriptAsync("$('resetChanges').click();$('applyTrees').click()");
+   await Check("plateProfiles.adRecipe().changes.support_object_first_layer_gap==='0.2'&&plateProfiles.adRecipe().changes.support_critical_regions_only==='1'");
+   await Check("!$('treePreset').hidden&&plateProfiles.adRecipe().changes.support_base_pattern==='hollow'&&plateProfiles.adRecipe().changes.enable_support==='1'&&plateProfiles.adRecipe().changes.sparse_infill_pattern==='grid'");
+   await Add(bases,true);
+   await core.ExecuteScriptAsync("window.viewPlate(window.desk.plates()[0].hash)");
+   await UntilBase("!$('footReview').hidden&&$('footLabel').textContent.includes('mm')");
+   await core.ExecuteScriptAsync("$('footReview').open=true");
+   await Check("!$('footMap').hidden");
+   await Snap("tree-bases");
+   File.WriteAllText(Path.Combine(root,"bases-result.txt"),await core.ExecuteScriptAsync("[$('footLabel').textContent,$('footNote').textContent]"));
+   return;
+  }
   prefs.units=[p with {key=""},new("AD5X","192.168.1.81","TEST2954")];Devices();
   Send(new{type="found",items=prefs.units.Select(u=>new{u.serial,u.ip,label=u.name})});
   if(!string.IsNullOrEmpty(file)){
@@ -309,7 +534,7 @@ partial class Studio {
     await core.CallDevToolsProtocolMethodAsync("Input.dispatchMouseEvent",JsonSerializer.Serialize(input));
    }
    async Task<(double x,double y)> Center(string css){
-    var json=await core.ExecuteScriptAsync("(()=>{let r=document.querySelector("+JsonSerializer.Serialize(css)+").getBoundingClientRect();return [r.left+r.width/2,r.top+r.height/2]})()");
+    var json=await core.ExecuteScriptAsync("(()=>{let t=document.querySelector("+JsonSerializer.Serialize(css)+"),r=t.getBoundingClientRect();if(t.closest('.inspector')&&!t.contains(document.elementFromPoint(r.left+r.width/2,r.top+r.height/2))){t.scrollIntoView({block:'center',behavior:'instant'});r=t.getBoundingClientRect()}return [r.left+r.width/2,r.top+r.height/2]})()");
     var xy=JsonSerializer.Deserialize<double[]>(json)!;return(xy[0],xy[1]);
    }
    async Task ClickAt(double x,double y,string button="left"){

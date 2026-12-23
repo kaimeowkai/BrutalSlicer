@@ -1,0 +1,351 @@
+{
+  "id": "fixture",
+  "name": "Experimental indexed adjustable clamp",
+  "version": 1,
+  "rootOrder": [
+    "root"
+  ],
+  "nodes": {
+    "b161d0c5-db54-4ac6-be35-1d56aa4112e9": {
+      "id": "b161d0c5-db54-4ac6-be35-1d56aa4112e9",
+      "kind": "box",
+      "params": {
+        "w": 100,
+        "d": 50,
+        "h": 6,
+        "radius": 0
+      },
+      "position": [
+        0,
+        0,
+        3
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "solid",
+      "color": "#e05d5d",
+      "label": "Indexed clamp base"
+    },
+    "2d6e752c-ddeb-41cb-92b7-7b1137524440": {
+      "id": "2d6e752c-ddeb-41cb-92b7-7b1137524440",
+      "kind": "box",
+      "params": {
+        "w": 8,
+        "d": 42,
+        "h": 12.4,
+        "radius": 0
+      },
+      "position": [
+        -42,
+        0,
+        11.8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "solid",
+      "color": "#e05d5d",
+      "label": "Fixed clamp jaw"
+    },
+    "19c14b4f-6fe5-4ab1-ad61-0250e0ba92e5": {
+      "id": "19c14b4f-6fe5-4ab1-ad61-0250e0ba92e5",
+      "kind": "cylinder",
+      "params": {
+        "r": 2.65,
+        "h": 8,
+        "segments": 64,
+        "bevel": 0
+      },
+      "position": [
+        -22,
+        0,
+        3
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "hole",
+      "color": "#5d8fe0",
+      "label": "Clamp index bore 1"
+    },
+    "62116d53-3b42-41e9-a436-7fe54a4429b6": {
+      "id": "62116d53-3b42-41e9-a436-7fe54a4429b6",
+      "kind": "cylinder",
+      "params": {
+        "r": 2.65,
+        "h": 8,
+        "segments": 64,
+        "bevel": 0
+      },
+      "position": [
+        -12,
+        0,
+        3
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "hole",
+      "color": "#5d8fe0",
+      "label": "Clamp index bore 2"
+    },
+    "c8ed044a-7bb7-4159-9af5-0f9d0d722f97": {
+      "id": "c8ed044a-7bb7-4159-9af5-0f9d0d722f97",
+      "kind": "cylinder",
+      "params": {
+        "r": 2.65,
+        "h": 8,
+        "segments": 64,
+        "bevel": 0
+      },
+      "position": [
+        -2,
+        0,
+        3
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "hole",
+      "color": "#5d8fe0",
+      "label": "Clamp index bore 3"
+    },
+    "25d20b16-0526-44fd-bdab-d7b84856b1c4": {
+      "id": "25d20b16-0526-44fd-bdab-d7b84856b1c4",
+      "kind": "cylinder",
+      "params": {
+        "r": 2.65,
+        "h": 8,
+        "segments": 64,
+        "bevel": 0
+      },
+      "position": [
+        8,
+        0,
+        3
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "hole",
+      "color": "#5d8fe0",
+      "label": "Clamp index bore 4"
+    },
+    "a22a0e3e-f122-4b74-8147-9c00cc8bea1c": {
+      "id": "a22a0e3e-f122-4b74-8147-9c00cc8bea1c",
+      "kind": "cylinder",
+      "params": {
+        "r": 2.65,
+        "h": 8,
+        "segments": 64,
+        "bevel": 0
+      },
+      "position": [
+        18,
+        0,
+        3
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "hole",
+      "color": "#5d8fe0",
+      "label": "Clamp index bore 5"
+    },
+    "8b548145-ba4c-4a1c-a899-340cf3de4d11": {
+      "id": "8b548145-ba4c-4a1c-a899-340cf3de4d11",
+      "kind": "cylinder",
+      "params": {
+        "r": 2.65,
+        "h": 8,
+        "segments": 64,
+        "bevel": 0
+      },
+      "position": [
+        28,
+        0,
+        3
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "hole",
+      "color": "#5d8fe0",
+      "label": "Clamp index bore 6"
+    },
+    "b9716094-d46c-4f32-839b-38e293df9adb": {
+      "id": "b9716094-d46c-4f32-839b-38e293df9adb",
+      "kind": "cylinder",
+      "params": {
+        "r": 2.65,
+        "h": 8,
+        "segments": 64,
+        "bevel": 0
+      },
+      "position": [
+        38,
+        0,
+        3
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "hole",
+      "color": "#5d8fe0",
+      "label": "Clamp index bore 7"
+    },
+    "52d1f82c-9881-4842-92d1-84367e96c5e7": {
+      "id": "52d1f82c-9881-4842-92d1-84367e96c5e7",
+      "kind": "box",
+      "params": {
+        "w": 8,
+        "d": 38,
+        "h": 12,
+        "radius": 0
+      },
+      "position": [
+        62,
+        0,
+        12
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "solid",
+      "color": "#e05d5d",
+      "label": "Removable indexed jaw (print separately)"
+    },
+    "b3d42103-2bb0-4169-ab81-94c598e195cc": {
+      "id": "b3d42103-2bb0-4169-ab81-94c598e195cc",
+      "kind": "cylinder",
+      "params": {
+        "r": 2.5,
+        "h": 6.4,
+        "segments": 64,
+        "bevel": 0
+      },
+      "position": [
+        62,
+        0,
+        3.2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "solid",
+      "color": "#5d8fe0",
+      "label": "Removable jaw locating peg"
+    },
+    "root": {
+      "id": "root",
+      "type": "group",
+      "label": "Experimental indexed adjustable clamp",
+      "childIds": [
+        "b161d0c5-db54-4ac6-be35-1d56aa4112e9",
+        "2d6e752c-ddeb-41cb-92b7-7b1137524440",
+        "19c14b4f-6fe5-4ab1-ad61-0250e0ba92e5",
+        "62116d53-3b42-41e9-a436-7fe54a4429b6",
+        "c8ed044a-7bb7-4159-9af5-0f9d0d722f97",
+        "25d20b16-0526-44fd-bdab-d7b84856b1c4",
+        "a22a0e3e-f122-4b74-8147-9c00cc8bea1c",
+        "8b548145-ba4c-4a1c-a899-340cf3de4d11",
+        "b9716094-d46c-4f32-839b-38e293df9adb",
+        "52d1f82c-9881-4842-92d1-84367e96c5e7",
+        "b3d42103-2bb0-4169-ab81-94c598e195cc"
+      ],
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "id": "banana-plug-fixture",
+  "version": 1,
+  "name": "Measured banana-plug fixture",
+  "rootOrder": [
+    "banana_holder_root"
+  ],
+  "nodes": {
+    "5a8e8581-bbee-46d9-9fa1-da380f44dd74": {
+      "id": "5a8e8581-bbee-46d9-9fa1-da380f44dd74",
+      "kind": "box",
+      "params": {
+        "w": 100,
+        "d": 60,
+        "h": 8,
+        "radius": 0
+      },
+      "position": [
+        0,
+        0,
+        4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "solid",
+      "color": "#e05d5d",
+      "label": "Banana-plug holding plate"
+    },
+    "414b8acc-ed2c-41bd-a417-2ff924617b77": {
+      "id": "414b8acc-ed2c-41bd-a417-2ff924617b77",
+      "kind": "cylinder",
+      "params": {
+        "r": 4,
+        "h": 10,
+        "segments": 64,
+        "bevel": 0
+      },
+      "position": [
+        -15,
+        0,
+        4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "hole",
+      "color": "#5d8fe0",
+      "label": "Banana plug 1 holder opening"
+    },
+    "194e0ba0-89a3-459a-8f0e-2c35c425e582": {
+      "id": "194e0ba0-89a3-459a-8f0e-2c35c425e582",
+      "kind": "cylinder",
+      "params": {
+        "r": 4,
+        "h": 10,
+        "segments": 64,
+        "bevel": 0
+      },
+      "position": [
+        15,
+        0,
+        4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "hole",
+      "color": "#5d8fe0",
+      "label": "Banana plug 2 holder opening"
+    },
+    "banana_holder_root": {
+      "id": "banana_holder_root",
+      "type": "group",
+      "label": "Banana-plug assembly holder",
+      "childIds": [
+        "5a8e8581-bbee-46d9-9fa1-da380f44dd74",
+        "414b8acc-ed2c-41bd-a417-2ff924617b77",
+        "194e0ba0-89a3-459a-8f0e-2c35c425e582"
+      ],
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  }
+}

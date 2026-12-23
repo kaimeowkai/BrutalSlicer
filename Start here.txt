@@ -1,8 +1,50 @@
-BRUTAL SLICER     /     Windows local preview 0.7.1
+BRUTAL SLICER     /     Windows x64 0.8.1
 
 Start with Design & slice for the original AD5X quick workflow. The default
-remains 0.4 mm PLA. Your original acceleration values still apply. For a
+remains 0.4 mm PLA. The AD5X acceleration defaults still apply. For a
 different printer or more settings, select Profiles.
+
+EASY-RELEASE SUPPORTS
+
+With an AD5X and 0.4 mm nozzle, select Profiles > Easy-release hollow
+trees to enable the PLA preset. It uses slim, single-wall trees from the
+bed, a 0.24 mm contact gap and two top interface layers. Review coverage
+in Preview. Critical regions only can leave some overhangs unsupported.
+Adjust base clearance for tight plates. Quick slice lets you keep the
+support settings in an existing project by unchecking the tree option.
+
+WORKSHOP CAD AND PROFILES
+
+In Design & slice, click Trays, Boxes & lids, Jigs & fixtures, Organizers,
+or Components. Enter dimensions in the pop-up and drag the preview to rotate.
+Switch between templates without losing your entries while the pop-up is open.
+For example, click Trays, enter the size and choose Add to plate. With that tray
+selected, choose Trays > Add dividers, set rows and columns, click Add dividers
+and then Apply to part. Use Undo to get the original tray controls back.
+
+Jigs & fixtures opens the drill jig. Choose PCB holder to enter rail and
+base dimensions. Full jig options opens the editor with mounting holes.
+Use Workshop CAD for the complete editor. Add selection here and Add all to
+plate keep the existing plate. Selection to new plate and New plate create a
+separate plate. Copy plate in brings in one merged mesh.
+A fitted lid copies dimensions once. Regenerate it after changing the box.
+Right-click a solid and choose Edit in advanced tools. Group changes into
+one solid, then Apply to part. Back cancels. A native shape converted this
+way becomes an advanced model. Undo restores its original controls.
+Save design keeps your plates and editable parts together in a .brutal file.
+The folder menu in Advanced tools also saves a separate Workshop JSON.
+Use Check model for build volume and bed contact. Review materials,
+supports and toolpaths before printing.
+
+Workshop tools are based on AD5X Design by OrryZA1 and Sculpo by jwapps-app.
+
+Profiles > Save as records the current preset and overrides. Name the spool,
+material and nozzle tip. Profiles > My profiles loads a saved setup. Choose
+Use in Design to link the active plate. Per-color overrides stay separate.
+
+Settings > App updates starts with Disable automatic updates checked.
+Uncheck to allow signed app downloads from GitHub and installation on exit.
+No account, firmware change or Internet connection is needed to design or slice.
 
 USING LESS PLA ON AN AD5X
 

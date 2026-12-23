@@ -1,0 +1,169 @@
+{
+  "id": "banana-box",
+  "name": "Banana plugs into the box",
+  "version": 1,
+  "nodes": {
+    "5d15c563-2abe-41ae-965e-425e8a7353e7": {
+      "id": "5d15c563-2abe-41ae-965e-425e8a7353e7",
+      "kind": "box",
+      "params": {
+        "w": 80,
+        "d": 60,
+        "h": 22,
+        "radius": 0
+      },
+      "position": [
+        0,
+        0,
+        11
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "solid",
+      "color": "#e05d5d"
+    },
+    "3a444ac0-be36-4da2-ae08-37c2ab83804e": {
+      "id": "3a444ac0-be36-4da2-ae08-37c2ab83804e",
+      "kind": "box",
+      "params": {
+        "w": 76,
+        "d": 56,
+        "h": 22,
+        "radius": 0
+      },
+      "position": [
+        0,
+        0,
+        13
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "hole",
+      "color": "#e05d5d"
+    },
+    "shell": {
+      "id": "shell",
+      "type": "group",
+      "label": "Hollow box",
+      "childIds": [
+        "5d15c563-2abe-41ae-965e-425e8a7353e7",
+        "3a444ac0-be36-4da2-ae08-37c2ab83804e"
+      ],
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "7b39d136-eaed-4982-8895-6b972bfd2ac1": {
+      "id": "7b39d136-eaed-4982-8895-6b972bfd2ac1",
+      "kind": "cylinder",
+      "params": {
+        "r": 4,
+        "h": 4,
+        "segments": 64,
+        "bevel": 0
+      },
+      "position": [
+        -15,
+        -29,
+        12
+      ],
+      "rotation": [
+        1.5707963267948966,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "hole",
+      "color": "#5d8fe0",
+      "label": "Banana plug 1 - front opening"
+    },
+    "f65dd6af-335a-4916-8c37-ae8885007f89": {
+      "id": "f65dd6af-335a-4916-8c37-ae8885007f89",
+      "kind": "cylinder",
+      "params": {
+        "r": 4,
+        "h": 4,
+        "segments": 64,
+        "bevel": 0
+      },
+      "position": [
+        15,
+        -29,
+        12
+      ],
+      "rotation": [
+        1.5707963267948966,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "hole",
+      "color": "#5d8fe0",
+      "label": "Banana plug 2 - front opening"
+    },
+    "d1beef2b-7817-4dd0-9a1f-5a16462ede04": {
+      "id": "d1beef2b-7817-4dd0-9a1f-5a16462ede04",
+      "type": "group",
+      "label": "Box with banana-plug holes",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "childIds": [
+        "shell",
+        "7b39d136-eaed-4982-8895-6b972bfd2ac1",
+        "f65dd6af-335a-4916-8c37-ae8885007f89"
+      ]
+    }
+  },
+  "rootOrder": [
+    "d1beef2b-7817-4dd0-9a1f-5a16462ede04"
+  ]
+}

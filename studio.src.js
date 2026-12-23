@@ -384,7 +384,7 @@ function holePanel(s){
  return '<div class="drillBox"><button id="snapHole">Place on face</button>'+
  '<h3>Hole direction</h3><div class="axisChoice">'+
  [['x','X','Left to right'],['y','Y','Front to back'],['z','Z','Vertical'],['face','Face','Perpendicular to the picked face']].map(([k,label,title])=>'<button data-axis="'+k+'" title="'+title+'" '+(k==='face'&&!face?'disabled':'')+'>'+label+'</button>').join('')+'</div>'+
- (active?'<div class="dimensions">'+angle('heading','Heading °',s.rz,-360,360)+angle('slope','Slope °',90-s.ry,-90,90)+'</div><div class="axisHelp">Slope 0° is horizontal. Positive angles go up, negative angles go down.</div><label><input type="checkbox" id="fullBore" '+(s.blind?'':'checked')+'>Through all solids</label>':'<div class="axisHelp">Pick a face to aim inward, or choose an axis for a through hole.</div>')+'</div>'
+ (active?'<label><input type="checkbox" id="fullBore" '+(s.blind?'':'checked')+'>Through all solids</label><div class="dimensions">'+angle('heading','Heading °',s.rz,-360,360)+angle('slope','Slope °',90-s.ry,-90,90)+'</div><div class="axisHelp">Slope 0° is horizontal. Positive angles go up, negative angles go down.</div>':'<div class="axisHelp">Pick a face to aim inward, or choose an axis for a through hole.</div>')+'</div>'
 }
 function connectHole(s){
  on('snapHole',()=>begin('move',null));
@@ -1243,9 +1243,11 @@ function drawGroup(){
 function hideMenu(){menu.hidden=true;menu.replaceChildren()}
 function showSelection(i,others=[],anchor=i){
  if(action)return;
+ plateKit.close();
  hideMenu();setSelection(i,others,anchor);edit(true);drawOutlines();drawPanel();render()
 }
 function selectPart(i,event={}){
+ plateKit.close();
  if(!items[i])return;
  if(event.shiftKey&&items[rangeAnchor]){
   const first=Math.min(i,rangeAnchor),last=Math.max(i,rangeAnchor);
@@ -1325,6 +1327,9 @@ function openTools(x,y,hits=[],inList=false){
    });
    if(threadable(s))row('thread',s.thread?'Edit threads':'Add threads',openThreads);
    if(s.thread)row('clone',female(s)?'Add matching post':'Make a round nut',()=>addMate(true)).id='roundMate';
+   if(!s.cut&&meshGood)row('edit','Edit in advanced tools',()=>openWorkshop(null,s));
+   if(isKit(s))row('edit','Edit Workshop dimensions',()=>plateKit.edit(s));
+   if(hasLid(s))row('clone','Make fitted lid',()=>plateKit.lid(s));
    row('clone','Clone',()=>addCopy(),'Ctrl+D');
    row('stack','Repeat pattern',()=>openPattern());
    sub('edit','Mesh tools',()=>{
@@ -1398,7 +1403,7 @@ function grip(s,u,v){
 }
 function drawHandles(){
  const s=items[idx];
- handles.hidden=measuring||painting||!!action||!!peers.size||!s||drilled(s)||!targets[idx]||el('props').hidden||!!(s.rx||s.ry)||s.type==='Sketch'&&!s.points;
+ handles.hidden=!el('kitPanel').hidden||measuring||painting||!!action||!!peers.size||!s||drilled(s)||!targets[idx]||el('props').hidden||!!(s.rx||s.ry)||s.type==='Sketch'&&!s.points;
  if(handles.hidden)return;
  for(const b of handles.children){
   let p=project(grip(s,+b.dataset.u,+b.dataset.v));
@@ -2318,6 +2323,7 @@ function drawOutlines(){
  }
 }
 function build(){
+ plateKit.close();
  if(measuring)ruleMode(false);
  if(!ready)return;
  hideMenu();finish();for(const t of targets)dispose(t);targets=[];
@@ -2400,6 +2406,17 @@ function drawPanel(){
  <h3>Rotation · degrees</h3><div class="dimensions triple">${['rx','ry','rz'].map(k=>dim(k,k[1].toUpperCase(),-360,360,1)).join('')}</div>
  <div class="row"><button id="turnX">X +90°</button><button id="turnY">Y +90°</button><button id="turnZ">Z +90°</button></div>
  <p class="muted">Right-click for tools. Drag the top or blue handle for height. Drag corners to stretch. All cuts subtract from the combined solids.</p>`;
+ if(!s.cut&&meshGood){
+  const b=document.createElement('button');b.id='advancedEdit';b.className='kitEdit';b.textContent='Edit in advanced tools';b.onclick=()=>openWorkshop(null,s);
+  if(s.source)el('props').prepend(b);else el('props').append(b)
+ }
+ if(isKit(s)){
+  const b=document.createElement('button');b.id='kitEdit';b.className='kitEdit';b.textContent='Edit Workshop dimensions';b.onclick=()=>plateKit.edit(s);
+  el('props').prepend(b);
+  if(hasLid(s)){
+   const lid=document.createElement('button');lid.id='kitLid';lid.className='kitEdit';lid.textContent='Make fitted lid';lid.onclick=()=>plateKit.lid(s);b.after(lid)
+  }
+ }
  connectPlacement();
  if(threadable(s))on('threadEdit',openThreads);
  if(el('threadMate'))on('threadMate',()=>addMate());
@@ -2488,7 +2505,17 @@ on('newPart',()=>{if(!items.length||confirm('Start an empty design? Save a separ
 on('loadPart',()=>el('designFile').click());
 on('undoD',()=>undo(history,future));on('redoD',()=>undo(future,history));
 on('savePart',()=>send('designSave',{design:deckDocument(),name:el('partName').value}));
-on('saveSTL',()=>send('designSave',{stl:stl(false),mesh:true,name:el('partName').value}));
+import {exportMenu} from './model-export.js';
+const exportGeometry=exportMenu({get:el,send,encode,decode,readModel:()=>({model,bounds}),stl,section:z=>{
+ const tmp=[],keep=o=>{tmp.push(o);return o};
+ try{
+  const pos=[],neg=[];
+  for(const s of items)(s.cut?neg:pos).push(makeSolid(s,keep));
+  const solid=keep(M.union(pos));
+  const final=neg.length?keep(M.difference([solid,...neg])):solid;
+  return keep(final.slice(z)).toPolygons()
+ }finally{for(const o of tmp.reverse())o.delete()}
+}});
 el('partName').onchange=saveDraft;el('sliceFields').onchange=saveDraft;
 for(let [id,k] of [['iso','iso'],['fit','fit'],['topView','top']])on(id,()=>frame(k));
 window.addEventListener('keydown',e=>{
@@ -2621,6 +2648,245 @@ on('modelApply',()=>{
   el('modelPick').close();edit(true);build();saveDraft();frame('fit');
   toast('Imported '+shapes.length+' parts at original scale. Check the hardware plan in Manage colors.')
  }catch(e){el('modelError').textContent=e.message}
+});
+
+import {mountWorkshop} from './workshop-bridge.js';
+import {mountPlateTools,workshopSource,kitScale,isKit,hasLid} from './plate-tools.js';
+// Render a temporary, local view of the part without moving the plate camera.
+let kitPreview=null,kitScene,kitCam,kitOrbit;
+function paintKit(){
+ if(!kitPreview)return;
+ const src=renderer.domElement,out=el('kitCanvas'),ctx=out.getContext('2d');
+ const h=Math.min(src.height,src.width*.75),w=h*4/3;
+ if(!h)return;
+ const half=1.14*src.height/h;
+ kitCam.top=half;kitCam.bottom=-half;kitCam.right=half*src.width/src.height;kitCam.left=-kitCam.right;
+ kitCam.updateProjectionMatrix();
+ try{
+  renderer.render(kitScene,kitCam);
+  ctx.clearRect(0,0,out.width,out.height);
+  ctx.drawImage(src,(src.width-w)/2,(src.height-h)/2,w,h,0,0,out.width,out.height)
+ }finally{render()}
+}
+function clearPreview(){
+ if(kitPreview){
+  kitScene.remove(kitPreview);kitPreview.geometry.dispose();kitPreview.material.dispose();kitPreview=null;
+  el('kitCanvas').getContext('2d').clearRect(0,0,600,450)
+ }
+ if(ready)render()
+}
+function previewPart(solid){
+ if(!kitScene){
+  kitScene=new T.Scene();
+  for(const light of scene.children.filter(o=>o.isLight))kitScene.add(light.clone());
+  kitCam=new T.OrthographicCamera(-1,1,1,-1,.01,20);
+  kitCam.position.set(3,-5,4);kitCam.up.set(0,0,1);
+  kitOrbit=new OrbitControls(kitCam,el('kitCanvas'));
+  kitOrbit.enablePan=kitOrbit.enableZoom=false;
+  kitOrbit.addEventListener('change',paintKit);kitOrbit.update()
+ }
+ const g=geometry(solid),size=g.boundingBox.getSize(new T.Vector3());
+ g.center();
+ kitPreview=new T.Mesh(g,new T.MeshStandardMaterial({color:0x52c8b0,flatShading:true,roughness:.65}));
+ kitPreview.scale.setScalar(2/Math.max(.01,Math.hypot(size.x*.75,size.y,size.z)));
+ kitScene.add(kitPreview);paintKit()
+}
+function placeWorkshop(box){
+ const [width,depth,height]=dims(),size=box.getSize(new T.Vector3());
+ if(size.z>height+.0001||size.x>width+.0001||size.y>depth+.0001)throw Error('Reduce the size to fit the active printer.');
+ const obstacles=targets.filter(Boolean).map(t=>t.geometry.boundingBox).filter(Boolean);
+ const xs=new Set([0]),ys=new Set([0]),gap=3;
+ for(const b of obstacles){
+  xs.add(b.min.x-gap-box.max.x);xs.add(b.max.x+gap-box.min.x);
+  ys.add(b.min.y-gap-box.max.y);ys.add(b.max.y+gap-box.min.y)
+ }
+ const candidates=[];
+ const possible=(x,y)=>Math.abs(x)<=width&&Math.abs(y)<=depth&&x+box.min.x>=-width/2&&x+box.max.x<=width/2&&y+box.min.y>=-depth/2&&y+box.max.y<=depth/2;
+ for(const x of xs)for(const y of ys)if(possible(x,y))candidates.push([x,y]);
+ candidates.sort(([x,y],[u,v])=>x*x+y*y-u*u-v*v);
+ const fits=([x,y])=>obstacles.every(b=>x+box.min.x>=b.max.x+gap-.0001||x+box.max.x<=b.min.x-gap+.0001||y+box.min.y>=b.max.y+gap-.0001||y+box.max.y<=b.min.y-gap+.0001)&&fitsBedBox(box.min,box.max,x,y);
+ for(const point of candidates)if(fits(point))return point;
+ if(usableBed)for(let x=-width/2-box.min.x;x<=width/2-box.max.x;x+=Math.max(2,width/35))
+  for(let y=-depth/2-box.min.y;y<=depth/2-box.max.y;y+=Math.max(2,depth/35))if(fits([x,y]))return [x,y];
+ throw Error('No clear space on this plate. Move a part, reduce the size or add a plate.')
+}
+function prepareFeature(stages,kit,label,previous){
+ const trash=[],keep=o=>{trash.push(o);return o};
+ try{
+  let body;
+  for(const stage of stages){
+   const solids=body?[body]:[],tools=[];
+   for(const n of stage){
+    const {w,d,h,r}=n.params;
+    const base=n.kind==='box'?M.cube([w,d,h],true):n.kind==='cylinder'?M.cylinder(h,r,r,96,true):null;
+    if(!base)throw Error('Unsupported Workshop shape.');
+    const solid=keep(keep(base).translate(n.position));
+    (n.role==='hole'?tools:solids).push(solid)
+   }
+   body=solids.length===1?solids[0]:keep(M.union(solids));
+   if(tools.length)body=keep(M.difference([body,...tools]));
+   if(body.isEmpty()||body.status()!=='NoError'||body.volume()<=0)throw Error('Check these dimensions.')
+  }
+  const geo=geometry(body);
+  const [w,d,h]=geo.boundingBox.getSize(new T.Vector3()).toArray().map(n=>Math.round(n*10000)/10000);
+  geo.center();geo.scale(1/w,1/d,1/h);
+  kit.nominal=[w,d,h];
+  const [sx,sy,sz]=kitScale(previous);
+  const part=newPart('Mesh',{name:label,channel:0,...previous,w:w*sx,d:d*sy,h:h*sz,kit,mesh:encode(new Uint8Array(geo.attributes.position.array.buffer))});
+  geo.dispose();
+  if(!previous){
+   [part.x,part.y]=placeWorkshop(new T.Box3(new T.Vector3(-w/2,-d/2,0),new T.Vector3(w/2,d/2,h)));
+  }
+  const fitted=makeSolid(part,keep),bb=fitted.boundingBox();
+  if(fitted.status()!=='NoError'||fitted.isEmpty()||fitted.volume()<=0)throw Error('The generated shape is not a closed solid.');
+  if(bb.min[2]<-.0001||bb.max[2]>dims()[2]+.0001||!fitsBedBox(new T.Vector3(...bb.min),new T.Vector3(...bb.max),0,0))throw Error('Part crosses the printable area. Reduce its size or move it first.');
+  if(previous){
+   const solids=[],cuts=[];
+   for(const item of items)(item.cut?cuts:solids).push(item===previous?fitted:makeSolid(item,keep));
+   if(!solids.length)throw Error('Select a solid to edit.');
+   let display=keep(M.union(solids));
+   if(cuts.length)display=keep(M.difference([display,...cuts]));
+   if(display.isEmpty()||display.status()!=='NoError')throw Error('Check the cuts on this part.')
+  }
+  previewPart(fitted);
+  return part
+ }finally{for(const o of trash.reverse())o.delete()}
+}
+function commitWorkshop(parts,previous=null){
+ if(active||deckJob||!ready)throw Error('Wait for the active job.');
+ if(previous&&!items.includes(previous))throw Error('Select the original part again.');
+ const next=previous?items.map(s=>s===previous?parts[0]:s):[...items,...parts];
+ if(next.length>200)throw Error('This plate supports 200 parts.');
+ const offset=previous?items.indexOf(previous):items.length;
+ const doc=deckDocument();doc.items=next;validatedParts(doc);
+ if(JSON.stringify(doc).length>120000000)throw Error('The combined project is too large. Save the current project before starting another.');
+ if(measuring)ruleMode(false);if(painting)endPainting();
+ const before=historyState(),redo=future.slice(),past=history.slice();
+ plateKit.close();
+ transact(next,offset,parts.slice(1).map((_,i)=>offset+i+1));
+ if(!meshGood){
+  const reason=error;
+  items=before.items;setSelection(before.idx,before.others,before.rangeAnchor);history.splice(0,history.length,...past);future.splice(0,future.length,...redo);
+  build();saveDraft();throw Error(reason||'Check the build volume.')
+ }
+ edit(true);frame('fit');
+}
+el('plateCheckClose').onclick=()=>el('plateCheck').close();
+function checkWorkshopPlate(){
+ if(!ready||active||deckJob)return toast('Wait for the current operation to finish.');
+ const report=el('plateCheckResult'),trash=[],keep=v=>{trash.push(v);return v};
+ report.replaceChildren();
+ function row(name,value){
+  const line=document.createElement('div'),label=document.createElement('span'),v=document.createElement('strong');
+  label.textContent=name;v.textContent=value;line.append(label,v);report.append(line)
+ }
+ try{
+  row('Printable area',dims().join(' × ')+' mm');
+  if(!meshGood)throw Error(error||'Add a closed solid on the plate.');
+  const adds=[],cuts=[];
+  for(const item of items)(item.cut?cuts:adds).push(makeSolid(item,keep));
+  const union=keep(M.union(adds)),body=cuts.length?keep(M.difference([union,...cuts])):union;
+  if(body.status()!=='NoError'||body.isEmpty())throw Error('Check intersecting faces or cuts.');
+  const pieces=body.decompose().map(keep).filter(v=>v.volume()>0);
+  const floating=pieces.filter(v=>v.boundingBox().min[2]>.01);
+  row('Model size',bounds.getSize(new T.Vector3()).toArray().map(fmt).join(' × ')+' mm');
+  row('Solid volume',fmt(volume/1000)+' cm³');
+  row('Parts and cuts',adds.length+' solid · '+cuts.length+' cut');
+  row('Separate bodies',String(pieces.length));
+  row('Build volume','Fits the active plate');
+  if(floating.length)throw Error(floating.length+' bodies above the bed. Check placement and supports.');
+  row('Bed contact','All bodies reach the bed')
+ }catch(e){row('Review',e.message);report.lastChild.className='plateWarning'}
+ finally{for(const v of trash.reverse())v.delete()}
+ el('plateCheck').showModal()
+}
+const plateKit=mountPlateTools({
+ check:checkWorkshopPlate,
+ toast,preview:prepareFeature,clear:clearPreview,selection:()=>!peers.size?items[idx]:null,
+ begin(){
+  if(!ready||deckJob||active)return false;
+  if(measuring)ruleMode(false);if(painting)endPainting();finish();hideMenu();edit(true);return true
+ },
+ apply:(part,previous)=>commitWorkshop([part],previous),
+ advanced:(which,s)=>openWorkshop(which,s)
+});
+window.addEventListener('studioPage',()=>plateKit.close());
+for(const id of ['workshopOpen','openVersions'])el(id).addEventListener('click',()=>plateKit.close(),true);
+
+function workshopPlate({parts,name},here=false,previous=null){
+ if(!here&&decks.length>=20)throw Error('This design already has 20 plates.');
+ if(!Array.isArray(parts)||!parts.length||parts.length>200)throw Error('Choose 1 to 200 parts.');
+ let total=0;
+ const box=new T.Box3(), meshes=[],trash=[];
+ try{
+  for(const part of parts){
+   const data=part.buffer;
+   if(!(data instanceof ArrayBuffer)||data.byteLength<134||(total+=data.byteLength)>35000000||
+     84+50*new DataView(data).getUint32(80,true)!==data.byteLength)throw Error('Invalid or oversized binary STL.');
+   const geo=new STLLoader().parse(data);trash.push(geo);
+   if(geo.attributes.position.array.some(n=>!Number.isFinite(n)))throw Error('Invalid model coordinates.');
+   geo.computeBoundingBox();box.union(geo.boundingBox);
+   meshes.push({geo,source:part.source,name:String(part.name||'Part').slice(0,48)})
+  }
+  const origin=box.getCenter(new T.Vector3());origin.z=box.min.z;
+  const solids=meshes.map(({geo,name,source})=>{
+   const center=geo.boundingBox.getCenter(new T.Vector3()).sub(origin);
+   const {x:w,y:d,z:h}=geo.boundingBox.getSize(new T.Vector3());
+   if(Math.min(w,d,h)<.01||Math.max(w,d,h)>5000)throw Error('Check the size of '+name+'.');
+   geo.center();geo.scale(1/w,1/d,1/h);
+   const s=newPart('Mesh',{name,source,nominal:[w,d,h],w,d,h,x:center.x,y:center.y,z:center.z-h/2,channel:0,
+    mesh:encode(new Uint8Array(geo.attributes.position.array.buffer))});
+   const temp=[];
+   try{
+    const body=makeSolid(s,o=>{temp.push(o);return o});
+    if(body.status()!=='NoError'||body.isEmpty()||body.volume()<=0)throw Error();
+   }catch{throw Error(name+' must be a closed solid. Check holes and intersections in Workshop.')}
+   finally{for(const o of temp.reverse())o.delete()}
+   return s
+  });
+  if(previous){
+   const s=solids[0];
+   if(solids.length!==1||!s.source||!items.includes(previous))throw Error('Select a single part again.');
+   const {x,y,z,rx,ry,rz,flipx,flipy,flipz,channel,name}=previous;
+   Object.assign(s,{x,y,z,rx,ry,rz,flipx,flipy,flipz,channel,name});
+   if(previous.kit?.nominal||previous.source&&previous.nominal)for(const [i,key] of ['w','d','h'].entries())s[key]*=previous[key]/(previous.kit?.nominal||previous.nominal)[i];
+   commitWorkshop([s],previous);return
+  }
+  if(here){
+   box.translate(origin.clone().negate());
+   const [dx,dy]=placeWorkshop(box);
+   for(const s of solids){s.x+=dx;s.y+=dy}
+   commitWorkshop(solids);return
+  }
+  const priorDeck=deckIndex;
+  if(measuring)ruleMode(false);if(painting)endPainting();
+  collectDecks();
+  const doc={...decks[priorDeck].doc,items:solids,name:String(name||'Workshop').slice(0,48)};
+  validatedParts(doc);
+  if(JSON.stringify(decks.map(d=>d.doc)).length+JSON.stringify(doc).length>120000000)
+   throw Error('Save this workspace and start a smaller project first.');
+  decks.push({doc});
+  try{
+   loadDeck(decks.length-1);
+   if(!meshGood)throw Error(error||'Check the active build volume.');
+   frame('iso');saveDraft()
+  }catch(e){decks.pop();loadDeck(priorDeck);throw e}
+ }finally{for(const g of trash)g.dispose()}
+}
+const openWorkshop=mountWorkshop({
+ workshopSource,
+ ready:copy=>ready&&!active&&!deckJob&&(!copy||meshGood),
+ copy(part){
+  if(!part)return {name:el('partName').value,buffer:decode(stl(false)).buffer};
+  const trash=[];
+  let g;
+  try{
+   const local={...part,x:0,y:0,z:0,rx:0,ry:0,rz:0,flipx:false,flipy:false,flipz:false};
+   g=geometry(makeSolid(local,o=>{trash.push(o);return o}));
+   return {name:part.name,buffer:decode(stl(false,g)).buffer}
+  }finally{g?.dispose();for(const o of trash.reverse())o.delete()}
+ },
+ receive:workshopPlate,toast
 });
 
 async function importFile(file){
@@ -3566,14 +3832,35 @@ window.viewPlate=hash=>{
  changeView(true);status3d('Reading G-code…');
  el('toPrinter').hidden=!p.direct;el('viewTitle').textContent=p.name;el('layerLabel').textContent='Reading G-code…';el('layerInfo').textContent='';el('arcNote').textContent='';ctx.clearRect(-1e5,-1e5,2e5,2e5);
  el('viewStats').innerHTML=[['Printer',p.machine],['Filament',p.tools.map(t=>t.type).join(', ')],['Weight',(+p.weight).toFixed(2)+' g'],['Time',window.desk.duration(p.time)],['Material cost','$'+window.desk.materialCost(p).toFixed(2)],['Nozzle',p.nozzle+' mm']].map(([k,v])=>'<div class="stat"><span>'+k+'</span><b>'+esc(v)+'</b></div>').join('')+p.warnings.map(w=>'<div class="warn">'+esc(w==='bed temperature too high than filament'?'Check bed temperature against the filament profile.':w)+'</div>').join('');
+ el('footReview').hidden=true;el('footReview').open=false;
  send('layers',{hash,ticket});
 };
+function showBases(report){
+ const box=el('footReview'),c=el('footMap'),key=el('footKey');
+ box.hidden=!report;if(!report)return;
+ const {limited,gap,brim,x,y,lines}=report;
+ el('footLabel').textContent='Support bases · '+(limited?'Check manually':gap==null?'Over 2 mm':gap<=0?'Possible contact':gap.toFixed(2)+' mm');
+ box.open=gap!=null&&gap<.15;
+ c.hidden=!lines.length;c.style.display=lines.length?'block':'none';
+ key.textContent=lines.length?'Blue part · Green support · Gray brim or skirt':'';
+ el('footNote').textContent=limited?'Large first layer. Inspect paths manually.':
+  'First layer · estimated edge gap using sliced line widths. '+(brim==null?'':brim<=0?'Base touches brim or skirt. ':'Brim or skirt gap '+brim.toFixed(2)+' mm. ')+
+  (lines.length?'8 mm detail at X '+x.toFixed(1)+' Y '+y.toFixed(1)+'.':'');
+ if(!lines.length)return;
+ const g=c.getContext('2d');g.fillStyle='#101b23';g.fillRect(0,0,c.width,c.height);g.lineCap='round';
+ for(const [ax,ay,bx,by,w,k] of lines){
+  g.strokeStyle=['','#79bbff','#788592','#5ed7aa'][k];g.lineWidth=w*60;
+  g.beginPath();g.moveTo(240+(ax-x)*60,180-(ay-y)*60);g.lineTo(240+(bx-x)*60,180-(by-y)*60);g.stroke()
+ }
+ g.strokeStyle='#fff';g.lineWidth=2;g.beginPath();g.arc(240,180,11,0,Math.PI*2);g.stroke()
+}
 window.chrome.webview.addEventListener('message',e=>{
  const m=e.data;
  if(m.type==='letterPaths')return markReply(m);
  if(view==='preview'&&m.ticket===ticket&&m.hash===plateHash){
   if(m.type==='readProgress')status3d('Reading G-code · '+m.percent+'%');
   if(m.type==='stack'){
+   showBases(m.clearance);
    const [x,y]=[0,1].map(i=>m.area.map(v=>v[i])),w=Math.max(...x)-Math.min(...x),h=Math.max(...y)-Math.min(...y);
    pan=[0,0];scale=1;preview={...m,dim:[Math.min(...x)+w/2,Math.min(...y)+h/2,w,h],count:m.ends.length,ready:false,pts:new Uint16Array()};
    el('range').max=el('layerN').max=preview.count;
@@ -3603,7 +3890,7 @@ window.chrome.webview.addEventListener('message',e=>{
  if(m.type==='designError'){el('resultNote').textContent=m.text;toast(m.text);el('sliceLocal').disabled=!meshGood}
  if(m.type==='error'&&view==='preview'&&!preview?.ready){status3d(m.text);el('layerLabel').textContent='Preview unavailable'}
 });
-window.studioTest={checkBeds:async()=>{
+window.studioTest={exportGeometry,checkBeds:async()=>{
  const beds=await fetch('beds.json').then(r=>r.json()),failed=[];
  for(const [k,b] of Object.entries(beds))try{withBedShape(b,({open,keep})=>{const disk=keep(open.extrude(.1));if(disk.isEmpty()||disk.status()!=='NoError')throw Error(k)})}catch{failed.push(k)}
  return [Object.keys(beds).length,failed]
@@ -3728,6 +4015,10 @@ function findMatches(){
    if(painting)endPainting();if(measuring)ruleMode(false);edit(true);
    run()
   })
+ }
+ design('Workshop CAD','Full editor and shape library','gear torus wedge roof pyramid connectors octagon star sketch revolve',()=>{plateKit.close();openWorkshop(null)});
+ for(const [group,actions] of plateKit.catalog){
+  for(const [id,title,hint] of actions)design(title,group+' / '+hint,'workshop '+group,()=>plateKit.launch(id))
  }
  design('Measure distance','Two points in mm and inches · Q','ruler length angle',()=>ruleMode(true));
  design('Cut design','Keep a side or both pieces','recovery 50 mm height slice plane split',chooseCut);

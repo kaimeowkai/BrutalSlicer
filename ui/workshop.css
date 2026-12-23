@@ -1,0 +1,93 @@
+#workshop[open]{position:fixed;inset:0;width:100vw;height:100vh;max-width:none;max-height:none;border:0;margin:0;padding:0;border-radius:0;background:var(--back);color:var(--ink);display:flex;flex-direction:column;overflow:hidden}
+#workshop .workshopBar{display:flex;align-items:center;gap:9px;flex-wrap:wrap;padding:8px 14px;border-bottom:1px solid var(--line)}
+#workshop .workshopIdentity{display:flex;flex-direction:column;gap:2px;line-height:1.22}
+#workshop .workshopIdentity strong{font-size:14px}
+#workshopCredit{font:12px/1.3 "Segoe UI",sans-serif;color:var(--grey)}
+#workshopCredit b{font-weight:600;color:var(--ink)}
+#workshopInfo{flex:1;min-width:100px;color:var(--grey);font-size:12px;line-height:1.35}
+#workshopInfo.warn{color:var(--a)}
+#workshop iframe{background:var(--tile);border:0;width:100%;flex:1;min-height:0}
+@media(max-width:1150px){
+ #workshop .workshopBar{gap:5px 8px}
+ #workshop .workshopIdentity{margin-right:auto}
+ #workshop .workshopBar button{font-size:12px;padding-inline:7px}
+ #workshopInfo{order:1;flex-basis:100%}
+}
+
+#workshop .workshopBar button{width:auto;margin:0;flex:none}
+#workshopInfo.warn{padding:3px 8px;margin:0}
+
+#design #plateTools{display:flex;align-items:center;flex-wrap:wrap;gap:3px 5px;padding:4px 6px;background:var(--tile);border:1px solid var(--line);border-radius:8px;margin-bottom:9px}
+#design #plateTools button{font-size:13px;font-weight:550;min-height:30px;line-height:1.2;background:transparent;border:1px solid transparent;color:var(--ink);padding:5px 9px}
+#design #plateTools button:hover,#design #plateTools button.kitActive{background:var(--button);color:var(--a);border-color:var(--line)}
+#plateByline{margin-left:auto;padding:2px 6px;font:12px/1.4 "Segoe UI",sans-serif;color:var(--grey)}
+#plateByline b{color:var(--ink)}
+#design:has(#plateTools) .bench{height:calc(100vh - 217px)}
+#props .kitEdit{width:100%;min-width:0;color:var(--a);margin-bottom:6px}
+@media(max-width:1180px){
+ #design #plateTools button{font-size:12px;padding-inline:6px}
+ #design:has(#plateTools) .bench{height:calc(100vh - 237px)}
+}
+
+#design #plateTools .withMenu::after{content:'▾';margin-left:7px;color:var(--grey)}
+#kitMenu{width:min(834px,94vw);max-height:92vh;padding:0;background:var(--tile);color:var(--ink);border:1px solid var(--line);border-radius:12px;box-shadow:0 18px 60px #0007;overflow:auto}
+#kitMenu[open]{display:flex;flex-direction:column}
+#kitMenu .kitTop,#kitBottom,#kitTabs,#kitGrid,.kitSubhead{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+#kitMenu .kitTop,#kitBottom{justify-content:space-between;padding:12px 20px;flex-wrap:nowrap}
+#kitHeading{font-size:18px}
+#kitTabs{border-block:1px solid var(--line);padding:8px 14px;gap:4px}
+#kitMenu button{font-size:13px;font-weight:500;min-height:32px;line-height:1.3;padding:6px 10px;width:auto;margin:0}
+#kitMenu button:not(.primary){border:1px solid transparent}
+#kitTabs button{background:transparent}
+#kitBody{padding:18px 20px;overflow-y:auto;min-height:135px}
+#kitGrid:not(.kitDetailed){margin-bottom:17px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+#kitGrid:not(.kitDetailed) strong{font-weight:500}
+#kitGrid.kitDetailed{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+#kitGrid.kitDetailed button{display:flex;align-items:stretch;justify-content:flex-start;flex-direction:column;text-align:left;gap:6px;background:var(--back);border-color:var(--line);padding:13px;min-height:88px;white-space:normal}
+#kitGrid span,.kitSubhead span,#kitDescription,#kitNote,.kitView span{font-size:12px;font-weight:400;color:var(--grey);line-height:1.45}
+#kitMenu button:not(.primary):hover,#kitMenu button[aria-pressed=true]{color:var(--a);border-color:var(--a);background:color-mix(in srgb,var(--a) 9%,var(--tile))}
+#kitPanel{display:grid;grid-template-columns:minmax(0,1fr) 30%;gap:20px;align-items:center}
+.kitSubhead{justify-content:space-between}
+#kitTitle{font-size:16px}
+#kitDescription{margin:5px 0 12px}
+#kitFields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 12px}
+#kitFields label{margin:0;min-width:0;color:var(--ink);font-size:13px}
+#kitFields input,#kitFields select{width:100%;min-width:0;margin:5px 0 0;font-size:14px;padding:7px 9px}
+.kitView{min-width:0;position:sticky;top:0;padding:4px 5px 10px;border-radius:9px;background:var(--back);border:1px solid var(--line);text-align:center}
+#kitCanvas{display:block;width:100%;height:auto;cursor:grab;touch-action:none}
+#kitCanvas:active{cursor:grabbing}
+#kitBottom{border-top:1px solid var(--line)}
+#kitNote{margin-right:auto;overflow-wrap:anywhere;font-size:13px}
+#kitNote.kitError{color:var(--danger,#fa817c)}
+#kitBottom button{flex-shrink:0}
+#kitBottom #kitApply{padding-inline:20px;min-height:37px;font-weight:600}
+#kitBottom #kitExtra{color:var(--a)}
+@media(max-width:730px){
+ #kitFields{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #kitGrid.kitDetailed{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #kitBottom{flex-wrap:wrap}
+ #kitNote{flex-basis:100%}
+}
+#design #plateTools button{padding-inline:7px}
+#design .designHead .row{min-width:0}
+#design .designHead #partName{min-width:72px;max-width:22vw}
+#design .designHead button{white-space:nowrap}
+@media(max-width:1160px){
+ #design .designHead #draft{display:none}
+ #design .designHead button{padding-inline:6px;font-size:12px}
+ #design #plateTools button{padding-inline:4px}
+}
+@media(max-width:750px){#kitGrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+#kitFields input:disabled{opacity:.7}
+
+#workshop [hidden]{display:none!important}
+
+#plateCheck{width:min(470px,92vw);padding:20px}
+#plateCheck h3{margin:0}
+#plateCheckResult>div{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:10px 0;border-bottom:1px solid var(--line);color:var(--grey);font-size:14px}
+#plateCheckResult strong{color:var(--ink);font-weight:550;text-align:right}
+#plateCheckResult .plateWarning strong{color:var(--a)}
+#plateCheck .muted{margin:15px 0 0;line-height:1.5}
+
+#monitor .workshopByline{font-size:12px;color:var(--grey);margin:0 16px 0 auto;line-height:1.4;text-align:right}
+#monitor .workshopByline b{color:var(--ink);font-weight:550}

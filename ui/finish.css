@@ -1,0 +1,72 @@
+/* Desktop layout, shared theme tokens */
+body{font-variant-numeric:tabular-nums}
+body>header{height:62px;padding-inline:2.4%;backdrop-filter:none;background:var(--tile)}
+body>main{padding:22px 2.4% 14px}
+header .brand{font-size:16px}
+header .brand img,header .brand svg{max-height:42px}
+body>main h1{font-size:clamp(22px,2vw,28px);font-weight:600;letter-spacing:-.6px}
+main .title>.eyebrow,main .title>div>.eyebrow{font-family:var(--font);font-weight:500;font-size:12px;letter-spacing:.2px;color:var(--grey);margin-bottom:2px;text-transform:none}
+main .title{margin-bottom:16px}
+#cards{gap:16px;align-items:start}
+#cards .card,.well,.bin,.plate,.entry{border-radius:9px}
+#cards .head{padding:13px 16px;margin:0}
+#cards .head h2{font-size:18px;font-weight:600}
+#cards .online:not(.viewing) .camera{height:128px;background:color-mix(in srgb,var(--back) 77%,var(--tile));color:var(--ink);border-block:1px solid var(--line)}
+#cards .online .setup{justify-content:start;gap:20px;background:none;padding:6px 15px}
+#cards .online .setup img{height:108px;width:115px;filter:none}
+#cards .online .setup div{max-width:calc(100% - 135px)}
+#cards .online .setup h3{font-size:16px}
+#cards .online .setup p{color:var(--grey);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin:3px 0 8px}
+#cards .online .setup button{font-size:12px;min-height:28px;padding-block:4px}
+#cards .metrics{padding-block:11px}
+#cards .metrics strong{font-weight:550;font-size:18px}
+#cards .feedSlot{border-radius:5px;padding:7px 9px}
+#cards .index{font-family:var(--font);height:30px;width:30px;border:1px solid var(--line);color:var(--grey);background:none}
+#cards .feedNote{line-height:1.35}
+#design .bench{height:calc(100vh - 169px)}
+#design .designHead{margin-bottom:11px;gap:7px}
+#design .designHead .row{gap:6px;flex-wrap:wrap}
+#design #tools button{background:transparent;border:1px solid transparent}
+#design #tools button:hover{background:var(--button);border-color:var(--line);color:var(--a)}
+#design .toolbin .eyebrow{font:600 13px var(--font);text-transform:none;letter-spacing:.3px;color:var(--ink)}
+#design #tools{gap:3px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+#design .bin{padding:13px}
+#design #parts{max-height:none}
+#profileCapabilities{display:flex;flex-wrap:wrap;gap:6px 14px;margin:6px 0;color:var(--ink);font-size:13px}
+#profileCapabilities span{border-left:2px solid var(--a);padding-left:8px}
+#recipe .recipes{flex-wrap:wrap;gap:6px}
+#recipe .recipes select{flex:1;min-width:145px}
+#loadedRecipe,#updateState,#vaultError{font-size:13px;color:var(--a);margin:10px 0;overflow-wrap:anywhere}
+#profileVault{width:min(910px,95vw);padding:20px}
+.vaultLayout{display:grid;grid-template-columns:minmax(205px,1fr) 2fr;gap:22px;margin-top:15px}
+.vaultLayout aside{padding-right:14px;border-right:1px solid var(--line)}
+#vaultRows{max-height:54vh;overflow:auto}
+#vaultRows button{display:block;width:100%;text-align:left;padding:10px;margin-top:6px;white-space:normal;overflow-wrap:anywhere}
+#vaultRows button.chosen{border-color:var(--a)}
+#vaultRows small{display:block;margin-top:3px;color:var(--grey);font-weight:400}
+#vaultForm p,#updates p{line-height:1.45;font-size:13px;color:var(--grey);margin:8px 0 12px}
+.vaultGrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
+.vaultGrid .span2{grid-column:1/-1}
+.vaultGrid label{color:var(--grey);font-size:13px;min-width:0}
+.vaultGrid :is(input,select),#vaultSearch{width:100%;display:block;margin-top:4px}
+#vaultValues{max-height:145px;overflow:auto;font-size:13px;margin-top:8px}
+#vaultValues>div{display:flex;justify-content:space-between;gap:8px;border-bottom:1px solid var(--line);padding:4px 0}
+#vaultValues strong{font-weight:500;color:var(--a)}
+#vaultForm summary{cursor:pointer}
+.updatePref{display:flex;align-items:center;gap:9px;font-weight:600;padding:13px 0;border-block:1px solid var(--line)}
+#updatesOpen{font-size:12px;color:var(--grey)}
+@media(max-width:1150px){body>header{padding-inline:1.3%}body>main{padding-inline:1.6%}#design .bench{height:calc(100vh - 206px)}#design .bin{padding:10px}}
+
+
+#profileVault .vaultLayout form>.row{position:sticky;bottom:-20px;margin-bottom:-10px;padding:10px 0;background:var(--tile);border-top:1px solid var(--line)}
+#vaultValues{max-height:95px}
+#library>.title>.row{flex-wrap:wrap;justify-content:end}
+#profileVault .vaultLayout{margin-top:10px}
+#profileVault #vaultForm p{font-size:12px}
+#profileVault .vaultGrid{gap:6px 12px}
+
+#formats label{font-size:13px;color:var(--grey)}
+#formats select,#formats input{width:100%;margin-block:6px 12px}
+#formats p{font-size:13px;line-height:1.5;margin:12px 0;color:var(--grey)}
+#formats #exportHint{color:var(--ink)}
+#exportWarning{color:var(--danger);margin-bottom:10px}

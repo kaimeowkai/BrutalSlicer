@@ -1,0 +1,264 @@
+{
+  "id": "fixture",
+  "name": "Open wire positioning comb",
+  "version": 1,
+  "rootOrder": [
+    "root"
+  ],
+  "nodes": {
+    "542c0492-eeea-4f2f-b2d8-dbb591ea6183": {
+      "id": "542c0492-eeea-4f2f-b2d8-dbb591ea6183",
+      "kind": "box",
+      "params": {
+        "w": 48,
+        "d": 40,
+        "h": 5,
+        "radius": 0
+      },
+      "position": [
+        0,
+        0,
+        2.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "solid",
+      "color": "#e05d5d",
+      "label": "Wire comb base plate"
+    },
+    "9969636a-cd80-429a-b46c-905b4b5ad47c": {
+      "id": "9969636a-cd80-429a-b46c-905b4b5ad47c",
+      "kind": "box",
+      "params": {
+        "w": 46,
+        "d": 6,
+        "h": 10.4,
+        "radius": 0
+      },
+      "position": [
+        0,
+        0,
+        9.8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "solid",
+      "color": "#e05d5d",
+      "label": "Wire comb raised guide"
+    },
+    "20882be1-e36a-4060-9428-2fd5501cebcf": {
+      "id": "20882be1-e36a-4060-9428-2fd5501cebcf",
+      "kind": "box",
+      "params": {
+        "w": 2,
+        "d": 8,
+        "h": 7,
+        "radius": 0
+      },
+      "position": [
+        -15,
+        0,
+        12.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "hole",
+      "color": "#e05d5d",
+      "label": "Open wire slot 1"
+    },
+    "7c1f9fe5-343d-43f9-b8d4-a3c0a25c3c38": {
+      "id": "7c1f9fe5-343d-43f9-b8d4-a3c0a25c3c38",
+      "kind": "box",
+      "params": {
+        "w": 2,
+        "d": 8,
+        "h": 7,
+        "radius": 0
+      },
+      "position": [
+        -9,
+        0,
+        12.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "hole",
+      "color": "#e05d5d",
+      "label": "Open wire slot 2"
+    },
+    "ff22e4ff-1a0b-4090-a79c-90adc8788ce6": {
+      "id": "ff22e4ff-1a0b-4090-a79c-90adc8788ce6",
+      "kind": "box",
+      "params": {
+        "w": 2,
+        "d": 8,
+        "h": 7,
+        "radius": 0
+      },
+      "position": [
+        -3,
+        0,
+        12.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "hole",
+      "color": "#e05d5d",
+      "label": "Open wire slot 3"
+    },
+    "c23ca13f-a59d-4587-97b7-c87f4ac91dc9": {
+      "id": "c23ca13f-a59d-4587-97b7-c87f4ac91dc9",
+      "kind": "box",
+      "params": {
+        "w": 2,
+        "d": 8,
+        "h": 7,
+        "radius": 0
+      },
+      "position": [
+        3,
+        0,
+        12.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "hole",
+      "color": "#e05d5d",
+      "label": "Open wire slot 4"
+    },
+    "365b52ea-475d-4a47-97cd-1a80f2262be9": {
+      "id": "365b52ea-475d-4a47-97cd-1a80f2262be9",
+      "kind": "box",
+      "params": {
+        "w": 2,
+        "d": 8,
+        "h": 7,
+        "radius": 0
+      },
+      "position": [
+        9,
+        0,
+        12.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "hole",
+      "color": "#e05d5d",
+      "label": "Open wire slot 5"
+    },
+    "99149dfe-ba4f-4611-940f-31fd850769d3": {
+      "id": "99149dfe-ba4f-4611-940f-31fd850769d3",
+      "kind": "box",
+      "params": {
+        "w": 2,
+        "d": 8,
+        "h": 7,
+        "radius": 0
+      },
+      "position": [
+        15,
+        0,
+        12.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "hole",
+      "color": "#e05d5d",
+      "label": "Open wire slot 6"
+    },
+    "root": {
+      "id": "root",
+      "type": "group",
+      "label": "Open wire positioning comb",
+      "childIds": [
+        "542c0492-eeea-4f2f-b2d8-dbb591ea6183",
+        "9969636a-cd80-429a-b46c-905b4b5ad47c",
+        "20882be1-e36a-4060-9428-2fd5501cebcf",
+        "7c1f9fe5-343d-43f9-b8d4-a3c0a25c3c38",
+        "ff22e4ff-1a0b-4090-a79c-90adc8788ce6",
+        "c23ca13f-a59d-4587-97b7-c87f4ac91dc9",
+        "365b52ea-475d-4a47-97cd-1a80f2262be9",
+        "99149dfe-ba4f-4611-940f-31fd850769d3"
+      ],
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  }
+}

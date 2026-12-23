@@ -1,0 +1,169 @@
+{
+  "id": "size-check",
+  "version": 1,
+  "name": "Size fixture",
+  "rootOrder": [
+    "8c9f9c3c-a6ff-490b-b00b-a79a112d1977"
+  ],
+  "nodes": {
+    "f8501823-bade-464e-8e15-e804d0982d87": {
+      "id": "f8501823-bade-464e-8e15-e804d0982d87",
+      "kind": "box",
+      "params": {
+        "w": 80,
+        "d": 60,
+        "h": 22,
+        "radius": 0
+      },
+      "position": [
+        0,
+        0,
+        11
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "solid",
+      "color": "#e05d5d"
+    },
+    "36f31862-5b0e-4f41-879d-dbf32b10a81b": {
+      "id": "36f31862-5b0e-4f41-879d-dbf32b10a81b",
+      "kind": "box",
+      "params": {
+        "w": 76,
+        "d": 56,
+        "h": 22,
+        "radius": 0
+      },
+      "position": [
+        0,
+        0,
+        13
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "hole",
+      "color": "#e05d5d"
+    },
+    "hollow": {
+      "id": "hollow",
+      "type": "group",
+      "label": "Hollow box",
+      "childIds": [
+        "f8501823-bade-464e-8e15-e804d0982d87",
+        "36f31862-5b0e-4f41-879d-dbf32b10a81b"
+      ],
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "56ac448a-91f7-44a6-a64b-b8932b6ab6c1": {
+      "id": "56ac448a-91f7-44a6-a64b-b8932b6ab6c1",
+      "kind": "cylinder",
+      "params": {
+        "r": 4.75,
+        "h": 4,
+        "segments": 64,
+        "bevel": 0
+      },
+      "position": [
+        -15,
+        -29,
+        12
+      ],
+      "rotation": [
+        1.5707963267948966,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "hole",
+      "color": "#5d8fe0",
+      "label": "Banana plug 1 - front opening"
+    },
+    "bcdbf64f-b597-4b37-a191-196b24e5bea7": {
+      "id": "bcdbf64f-b597-4b37-a191-196b24e5bea7",
+      "kind": "cylinder",
+      "params": {
+        "r": 4.75,
+        "h": 4,
+        "segments": 64,
+        "bevel": 0
+      },
+      "position": [
+        15,
+        -29,
+        12
+      ],
+      "rotation": [
+        1.5707963267948966,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "hole",
+      "color": "#5d8fe0",
+      "label": "Banana plug 2 - front opening"
+    },
+    "8c9f9c3c-a6ff-490b-b00b-a79a112d1977": {
+      "id": "8c9f9c3c-a6ff-490b-b00b-a79a112d1977",
+      "type": "group",
+      "label": "Box with banana-plug holes",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "childIds": [
+        "hollow",
+        "56ac448a-91f7-44a6-a64b-b8932b6ab6c1",
+        "bcdbf64f-b597-4b37-a191-196b24e5bea7"
+      ]
+    }
+  }
+}

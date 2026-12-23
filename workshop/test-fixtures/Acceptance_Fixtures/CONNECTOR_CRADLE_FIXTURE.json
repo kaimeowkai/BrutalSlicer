@@ -1,0 +1,148 @@
+{
+  "id": "fixture",
+  "name": "Connector soldering cradle",
+  "version": 1,
+  "rootOrder": [
+    "root"
+  ],
+  "nodes": {
+    "f1d8dc3d-2d8d-4e4a-8af4-fd369fe20729": {
+      "id": "f1d8dc3d-2d8d-4e4a-8af4-fd369fe20729",
+      "kind": "box",
+      "params": {
+        "w": 32.8,
+        "d": 38.8,
+        "h": 5,
+        "radius": 0
+      },
+      "position": [
+        0,
+        2,
+        2.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "solid",
+      "color": "#e05d5d",
+      "label": "Connector soldering cradle base"
+    },
+    "2077fdfa-d6a4-485c-b552-f8754b26eeae": {
+      "id": "2077fdfa-d6a4-485c-b552-f8754b26eeae",
+      "kind": "box",
+      "params": {
+        "w": 4,
+        "d": 23.2,
+        "h": 7.35,
+        "radius": 0
+      },
+      "position": [
+        -8.4,
+        0,
+        8.325
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "solid",
+      "color": "#e05d5d",
+      "label": "Connector left guide"
+    },
+    "37e3dd94-6a30-4855-a7fe-814b754cb824": {
+      "id": "37e3dd94-6a30-4855-a7fe-814b754cb824",
+      "kind": "box",
+      "params": {
+        "w": 4,
+        "d": 23.2,
+        "h": 7.35,
+        "radius": 0
+      },
+      "position": [
+        8.4,
+        0,
+        8.325
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "solid",
+      "color": "#e05d5d",
+      "label": "Connector right guide"
+    },
+    "a5cc4886-befe-4dbe-9bba-927002a91c6f": {
+      "id": "a5cc4886-befe-4dbe-9bba-927002a91c6f",
+      "kind": "box",
+      "params": {
+        "w": 20.8,
+        "d": 4,
+        "h": 6.35,
+        "radius": 0
+      },
+      "position": [
+        0,
+        13.4,
+        7.825
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "solid",
+      "color": "#e05d5d",
+      "label": "Connector rear locating stop"
+    },
+    "root": {
+      "id": "root",
+      "type": "group",
+      "label": "Connector soldering cradle",
+      "childIds": [
+        "f1d8dc3d-2d8d-4e4a-8af4-fd369fe20729",
+        "2077fdfa-d6a4-485c-b552-f8754b26eeae",
+        "37e3dd94-6a30-4855-a7fe-814b754cb824",
+        "a5cc4886-befe-4dbe-9bba-927002a91c6f"
+      ],
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  }
+}

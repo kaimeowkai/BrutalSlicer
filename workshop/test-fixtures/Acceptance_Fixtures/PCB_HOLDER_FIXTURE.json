@@ -1,0 +1,148 @@
+{
+  "id": "fixture",
+  "name": "PCB edge locating holder",
+  "version": 1,
+  "rootOrder": [
+    "root"
+  ],
+  "nodes": {
+    "98e41649-5b67-4972-b555-bf77eedaed40": {
+      "id": "98e41649-5b67-4972-b555-bf77eedaed40",
+      "kind": "box",
+      "params": {
+        "w": 78.8,
+        "d": 54.8,
+        "h": 5,
+        "radius": 0
+      },
+      "position": [
+        0,
+        2,
+        2.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "solid",
+      "color": "#e05d5d",
+      "label": "PCB fixture base"
+    },
+    "20034731-e92b-44f0-8512-0b7b0298701e": {
+      "id": "20034731-e92b-44f0-8512-0b7b0298701e",
+      "kind": "box",
+      "params": {
+        "w": 4,
+        "d": 41.199999999999996,
+        "h": 3.35,
+        "radius": 0
+      },
+      "position": [
+        -32.4,
+        0,
+        6.325
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "solid",
+      "color": "#e05d5d",
+      "label": "PCB left locating rail"
+    },
+    "4d2fd0e0-6857-4777-9232-2cd4bc66a0c5": {
+      "id": "4d2fd0e0-6857-4777-9232-2cd4bc66a0c5",
+      "kind": "box",
+      "params": {
+        "w": 4,
+        "d": 41.199999999999996,
+        "h": 3.35,
+        "radius": 0
+      },
+      "position": [
+        32.4,
+        0,
+        6.325
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "solid",
+      "color": "#e05d5d",
+      "label": "PCB right locating rail"
+    },
+    "615dad8e-a55d-4d57-a8d3-73ff34c991e0": {
+      "id": "615dad8e-a55d-4d57-a8d3-73ff34c991e0",
+      "kind": "box",
+      "params": {
+        "w": 68.8,
+        "d": 4,
+        "h": 5.35,
+        "radius": 0
+      },
+      "position": [
+        0,
+        22.4,
+        7.325
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "solid",
+      "color": "#e05d5d",
+      "label": "PCB rear locating stop"
+    },
+    "root": {
+      "id": "root",
+      "type": "group",
+      "label": "PCB edge locating holder",
+      "childIds": [
+        "98e41649-5b67-4972-b555-bf77eedaed40",
+        "20034731-e92b-44f0-8512-0b7b0298701e",
+        "4d2fd0e0-6857-4777-9232-2cd4bc66a0c5",
+        "615dad8e-a55d-4d57-a8d3-73ff34c991e0"
+      ],
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  }
+}

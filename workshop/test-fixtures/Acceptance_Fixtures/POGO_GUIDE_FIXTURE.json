@@ -1,0 +1,293 @@
+{
+  "id": "fixture",
+  "name": "Pogo-pin guide",
+  "version": 1,
+  "rootOrder": [
+    "root"
+  ],
+  "nodes": {
+    "d6ffc3d4-1756-4583-bfd6-3a0fdb5ad6aa": {
+      "id": "d6ffc3d4-1756-4583-bfd6-3a0fdb5ad6aa",
+      "kind": "box",
+      "params": {
+        "w": 100,
+        "d": 65,
+        "h": 8,
+        "radius": 0
+      },
+      "position": [
+        0,
+        0,
+        4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "solid",
+      "color": "#e05d5d",
+      "label": "Pogo-pin test guide plate"
+    },
+    "02add4b9-c708-4c91-922e-c5cb13383f7d": {
+      "id": "02add4b9-c708-4c91-922e-c5cb13383f7d",
+      "kind": "cylinder",
+      "params": {
+        "r": 0.6,
+        "h": 10,
+        "segments": 64,
+        "bevel": 0
+      },
+      "position": [
+        -18,
+        -6,
+        4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "hole",
+      "color": "#5d8fe0",
+      "label": "Pogo-pin guide bore"
+    },
+    "507968b0-2687-442f-8995-34f7acf2cc99": {
+      "id": "507968b0-2687-442f-8995-34f7acf2cc99",
+      "kind": "cylinder",
+      "params": {
+        "r": 0.6,
+        "h": 10,
+        "segments": 64,
+        "bevel": 0
+      },
+      "position": [
+        -18,
+        6,
+        4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "hole",
+      "color": "#5d8fe0",
+      "label": "Pogo-pin guide bore"
+    },
+    "b42a7b77-8662-4f76-b190-10cbf455d153": {
+      "id": "b42a7b77-8662-4f76-b190-10cbf455d153",
+      "kind": "cylinder",
+      "params": {
+        "r": 0.6,
+        "h": 10,
+        "segments": 64,
+        "bevel": 0
+      },
+      "position": [
+        -6,
+        -6,
+        4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "hole",
+      "color": "#5d8fe0",
+      "label": "Pogo-pin guide bore"
+    },
+    "e84951c3-df9a-45b5-844a-7a3dfe5e2ce3": {
+      "id": "e84951c3-df9a-45b5-844a-7a3dfe5e2ce3",
+      "kind": "cylinder",
+      "params": {
+        "r": 0.6,
+        "h": 10,
+        "segments": 64,
+        "bevel": 0
+      },
+      "position": [
+        -6,
+        6,
+        4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "hole",
+      "color": "#5d8fe0",
+      "label": "Pogo-pin guide bore"
+    },
+    "46007eda-f55c-485a-98d2-c4f929476190": {
+      "id": "46007eda-f55c-485a-98d2-c4f929476190",
+      "kind": "cylinder",
+      "params": {
+        "r": 0.6,
+        "h": 10,
+        "segments": 64,
+        "bevel": 0
+      },
+      "position": [
+        6,
+        -6,
+        4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "hole",
+      "color": "#5d8fe0",
+      "label": "Pogo-pin guide bore"
+    },
+    "23bbc1bc-2858-454a-9172-4f59edde6840": {
+      "id": "23bbc1bc-2858-454a-9172-4f59edde6840",
+      "kind": "cylinder",
+      "params": {
+        "r": 0.6,
+        "h": 10,
+        "segments": 64,
+        "bevel": 0
+      },
+      "position": [
+        6,
+        6,
+        4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "hole",
+      "color": "#5d8fe0",
+      "label": "Pogo-pin guide bore"
+    },
+    "59b47c52-25a7-447a-a9f5-dab547a12839": {
+      "id": "59b47c52-25a7-447a-a9f5-dab547a12839",
+      "kind": "cylinder",
+      "params": {
+        "r": 0.6,
+        "h": 10,
+        "segments": 64,
+        "bevel": 0
+      },
+      "position": [
+        18,
+        -6,
+        4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "hole",
+      "color": "#5d8fe0",
+      "label": "Pogo-pin guide bore"
+    },
+    "a75da351-9fc7-4231-b228-764e037e6569": {
+      "id": "a75da351-9fc7-4231-b228-764e037e6569",
+      "kind": "cylinder",
+      "params": {
+        "r": 0.6,
+        "h": 10,
+        "segments": 64,
+        "bevel": 0
+      },
+      "position": [
+        18,
+        6,
+        4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "hole",
+      "color": "#5d8fe0",
+      "label": "Pogo-pin guide bore"
+    },
+    "root": {
+      "id": "root",
+      "type": "group",
+      "label": "Pogo-pin guide",
+      "childIds": [
+        "d6ffc3d4-1756-4583-bfd6-3a0fdb5ad6aa",
+        "02add4b9-c708-4c91-922e-c5cb13383f7d",
+        "507968b0-2687-442f-8995-34f7acf2cc99",
+        "b42a7b77-8662-4f76-b190-10cbf455d153",
+        "e84951c3-df9a-45b5-844a-7a3dfe5e2ce3",
+        "46007eda-f55c-485a-98d2-c4f929476190",
+        "23bbc1bc-2858-454a-9172-4f59edde6840",
+        "59b47c52-25a7-447a-a9f5-dab547a12839",
+        "a75da351-9fc7-4231-b228-764e037e6569"
+      ],
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  }
+}

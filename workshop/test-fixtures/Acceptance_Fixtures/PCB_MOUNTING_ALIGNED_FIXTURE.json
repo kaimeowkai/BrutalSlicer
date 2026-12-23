@@ -1,0 +1,264 @@
+{
+  "id": "fixture",
+  "name": "PCB holder with measured bores",
+  "version": 1,
+  "rootOrder": [
+    "root"
+  ],
+  "nodes": {
+    "7f80ce89-bbd0-4bf6-b08a-4ba102b8e3d8": {
+      "id": "7f80ce89-bbd0-4bf6-b08a-4ba102b8e3d8",
+      "kind": "box",
+      "params": {
+        "w": 78.8,
+        "d": 54.8,
+        "h": 5,
+        "radius": 0
+      },
+      "position": [
+        0,
+        2,
+        2.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "solid",
+      "color": "#e05d5d",
+      "label": "PCB fixture base"
+    },
+    "294e06f6-390b-4237-9c73-df855ca1471a": {
+      "id": "294e06f6-390b-4237-9c73-df855ca1471a",
+      "kind": "box",
+      "params": {
+        "w": 4,
+        "d": 41.199999999999996,
+        "h": 3.35,
+        "radius": 0
+      },
+      "position": [
+        -32.4,
+        0,
+        6.325
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "solid",
+      "color": "#e05d5d",
+      "label": "PCB left locating rail"
+    },
+    "b7d12e2f-64a1-4e0e-b09a-19788112ebbc": {
+      "id": "b7d12e2f-64a1-4e0e-b09a-19788112ebbc",
+      "kind": "box",
+      "params": {
+        "w": 4,
+        "d": 41.199999999999996,
+        "h": 3.35,
+        "radius": 0
+      },
+      "position": [
+        32.4,
+        0,
+        6.325
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "solid",
+      "color": "#e05d5d",
+      "label": "PCB right locating rail"
+    },
+    "e1e2f980-a4d8-453b-ac67-9f5948933610": {
+      "id": "e1e2f980-a4d8-453b-ac67-9f5948933610",
+      "kind": "box",
+      "params": {
+        "w": 68.8,
+        "d": 4,
+        "h": 5.35,
+        "radius": 0
+      },
+      "position": [
+        0,
+        22.4,
+        7.325
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "solid",
+      "color": "#e05d5d",
+      "label": "PCB rear locating stop"
+    },
+    "25f49f9d-2f59-4f40-9342-934d29e9cfe1": {
+      "id": "25f49f9d-2f59-4f40-9342-934d29e9cfe1",
+      "kind": "cylinder",
+      "params": {
+        "r": 1.5,
+        "h": 7,
+        "segments": 64,
+        "bevel": 0
+      },
+      "position": [
+        -20,
+        -10,
+        2.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "hole",
+      "color": "#5d8fe0",
+      "label": "PCB mounting bore 1"
+    },
+    "722a79a9-22a8-4f33-a3a9-1df072c9df65": {
+      "id": "722a79a9-22a8-4f33-a3a9-1df072c9df65",
+      "kind": "cylinder",
+      "params": {
+        "r": 1.5,
+        "h": 7,
+        "segments": 64,
+        "bevel": 0
+      },
+      "position": [
+        20,
+        -10,
+        2.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "hole",
+      "color": "#5d8fe0",
+      "label": "PCB mounting bore 2"
+    },
+    "c38ebf3e-f8c6-47ca-94b9-a4d5dff89005": {
+      "id": "c38ebf3e-f8c6-47ca-94b9-a4d5dff89005",
+      "kind": "cylinder",
+      "params": {
+        "r": 1.5,
+        "h": 7,
+        "segments": 64,
+        "bevel": 0
+      },
+      "position": [
+        -20,
+        10,
+        2.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "hole",
+      "color": "#5d8fe0",
+      "label": "PCB mounting bore 3"
+    },
+    "f1c66c0d-f88e-49b0-a663-cc2ef9d63485": {
+      "id": "f1c66c0d-f88e-49b0-a663-cc2ef9d63485",
+      "kind": "cylinder",
+      "params": {
+        "r": 1.5,
+        "h": 7,
+        "segments": 64,
+        "bevel": 0
+      },
+      "position": [
+        20,
+        10,
+        2.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "hole",
+      "color": "#5d8fe0",
+      "label": "PCB mounting bore 4"
+    },
+    "root": {
+      "id": "root",
+      "type": "group",
+      "label": "PCB holder with measured bores",
+      "childIds": [
+        "7f80ce89-bbd0-4bf6-b08a-4ba102b8e3d8",
+        "294e06f6-390b-4237-9c73-df855ca1471a",
+        "b7d12e2f-64a1-4e0e-b09a-19788112ebbc",
+        "e1e2f980-a4d8-453b-ac67-9f5948933610",
+        "25f49f9d-2f59-4f40-9342-934d29e9cfe1",
+        "722a79a9-22a8-4f33-a3a9-1df072c9df65",
+        "c38ebf3e-f8c6-47ca-94b9-a4d5dff89005",
+        "f1c66c0d-f88e-49b0-a663-cc2ef9d63485"
+      ],
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  }
+}

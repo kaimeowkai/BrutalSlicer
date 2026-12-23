@@ -115,7 +115,7 @@ function open(current){
  ${range('shade','Dim background',0,95)}<label><input type="checkbox" id="art">Show theme artwork</label><label><input type="checkbox" id="motion">Animate glow</label><p>Videos loop silently. Your background stays on this computer.</p></div>
  <div class="apPage"><label>PLA cost per kg in USD<input type="number" min="0" max="1000000" step=".01" id="price"></label><p>Cost estimates use the sliced weight.</p></div>
  </div><div class="apAside"><div id="sample"><div id="wallSample"></div><div id="mockPanel"><div class="eyebrow">DESIGN & SLICE</div><h2>Brutal Slicer</h2><p>60 mm · 2 mm pitch</p><button class="primary" tabindex="-1">Slice plate</button><button tabindex="-1">Open design</button></div></div><div id="sampleName"></div><div id="contrast"></div></div></div>
- <div class="apFooter"><button id="defaultLook">Reset appearance</button><button data-do="close">Cancel</button>${btn('save','Save preferences','primary')}</div>`);
+ <div class="apFooter"><button id="preferencesUpdates">App updates</button><button id="defaultLook">Reset appearance</button><button data-do="close">Cancel</button>${btn('save','Save preferences','primary')}</div>`);
  $('modal').classList.add('appearance');
  const all=s=>Array.from($('body').querySelectorAll(s));
  const tabs=all('[data-tab]'),pages=all('.apPage');
@@ -149,6 +149,7 @@ function open(current){
  for(const k of ['motion','art'])$(k).onchange=e=>{draft[k]=e.target.checked;refresh()};
  $('fitWall').onchange=e=>{draft.fit=e.target.value;refresh()};
  $('paletteReset').onclick=()=>{Object.assign(draft,palette(draft.theme));sync()};
+ $('preferencesUpdates').onclick=()=>$('updatesOpen').click();
  $('defaultLook').onclick=()=>{discardMedia();draft=normalize({price:draft.price});sync()};
  $('clearWall').onclick=()=>{discardMedia();draft.art=true;sync()};
  $('photo').onchange=async e=>{

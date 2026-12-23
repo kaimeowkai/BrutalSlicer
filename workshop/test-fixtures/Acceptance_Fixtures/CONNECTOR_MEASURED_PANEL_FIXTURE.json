@@ -1,0 +1,119 @@
+{
+  "id": "fixture",
+  "name": "Measured connector panel",
+  "version": 1,
+  "rootOrder": [
+    "root"
+  ],
+  "nodes": {
+    "7826c596-19a3-40c9-877b-1a59c0748980": {
+      "id": "7826c596-19a3-40c9-877b-1a59c0748980",
+      "kind": "box",
+      "params": {
+        "w": 100,
+        "d": 65,
+        "h": 8,
+        "radius": 0
+      },
+      "position": [
+        0,
+        0,
+        4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "solid",
+      "color": "#e05d5d",
+      "label": "Measured connector mounting panel"
+    },
+    "ead12256-41b0-47dd-913b-b78fed016ac4": {
+      "id": "ead12256-41b0-47dd-913b-b78fed016ac4",
+      "kind": "cylinder",
+      "params": {
+        "r": 3,
+        "h": 10,
+        "segments": 64,
+        "bevel": 0
+      },
+      "position": [
+        -20,
+        0,
+        4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "hole",
+      "color": "#5d8fe0",
+      "label": "Measured connector bore 1"
+    },
+    "295daae8-21fc-4553-9895-87a4b6f7987f": {
+      "id": "295daae8-21fc-4553-9895-87a4b6f7987f",
+      "kind": "cylinder",
+      "params": {
+        "r": 3,
+        "h": 10,
+        "segments": 64,
+        "bevel": 0
+      },
+      "position": [
+        20,
+        0,
+        4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "hole",
+      "color": "#5d8fe0",
+      "label": "Measured connector bore 2"
+    },
+    "root": {
+      "id": "root",
+      "type": "group",
+      "label": "Measured connector panel",
+      "childIds": [
+        "7826c596-19a3-40c9-877b-1a59c0748980",
+        "ead12256-41b0-47dd-913b-b78fed016ac4",
+        "295daae8-21fc-4553-9895-87a4b6f7987f"
+      ],
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  }
+}

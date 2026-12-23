@@ -61,13 +61,16 @@ partial class Studio{
    "--arrange","0","--orient","0","--outputdir",dir,"--export-3mf",filename,
    "--curr-bed-type","Textured PEI Plate","--layer-height",Num("layer",.1,.28),"--initial-layer-print-height","0.2",
    "--wall-loops",Num("walls",1,12),"--sparse-infill-density",Num("infill",0,100)+"%","--sparse-infill-pattern",pattern,
-   "--enable-support="+(opts.Yes("support")?"1":"0"),"--support-type",opts.Yes("tree")?"tree(auto)":"normal(auto)",
+   "--enable-support="+(opts.Yes("support")?"1":"0"),
    "--brim-type",opts.Yes("brim")?"outer_only":"no_brim","--brim-width","5",
    "--nozzle-temperature",Num("nozzle",190,230),"--nozzle-temperature-initial-layer",Num("first",190,230),
    "--textured-plate-temp",Num("bed",40,65),"--textured-plate-temp-initial-layer",Num("bed",40,65),
    "--outer-wall-speed",Num("outer",10,250),"--inner-wall-speed",Num("inner",10,300),
    "--top-shell-layers",Num("top",2,15),"--bottom-shell-layers",Num("bottom",2,15)};
-  foreach(var f in flags)a.ArgumentList.Add(f);ApplyAcceleration(a);a.ArgumentList.Add(stl);
+  foreach(var f in flags)a.ArgumentList.Add(f);
+  if(opts.Yes("support")&&opts.Yes("tree"))ContourTrees(a);
+  else {a.ArgumentList.Add("--support-type");a.ArgumentList.Add(opts.Yes("tree")?"tree(auto)":"normal(auto)");}
+  ApplyAcceleration(a);a.ArgumentList.Add(stl);
   var b=MeshData(r);
   double low=double.MaxValue;
   for(int k=84;k<b.Length;k+=50)for(int v=0;v<3;v++)for(int m=0;m<3;m++){

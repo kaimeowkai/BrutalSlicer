@@ -1,0 +1,140 @@
+{
+  "id": "panel",
+  "version": 1,
+  "name": "Round product-specific connectors",
+  "nodes": {
+    "77fbb643-177b-4978-b1d0-bc073c5d696d": {
+      "id": "77fbb643-177b-4978-b1d0-bc073c5d696d",
+      "kind": "box",
+      "params": {
+        "w": 80,
+        "d": 60,
+        "h": 22,
+        "radius": 0
+      },
+      "position": [
+        0,
+        0,
+        11
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "solid",
+      "color": "#e05d5d"
+    },
+    "880ce75f-5cc0-49de-821b-299e373e13de": {
+      "id": "880ce75f-5cc0-49de-821b-299e373e13de",
+      "kind": "box",
+      "params": {
+        "w": 76,
+        "d": 56,
+        "h": 22,
+        "radius": 0
+      },
+      "position": [
+        0,
+        0,
+        13
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "hole",
+      "color": "#e05d5d"
+    },
+    "shell": {
+      "id": "shell",
+      "type": "group",
+      "label": "Hollow box",
+      "childIds": [
+        "77fbb643-177b-4978-b1d0-bc073c5d696d",
+        "880ce75f-5cc0-49de-821b-299e373e13de"
+      ],
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "0e6c7d09-bd12-462a-af4b-d472a82fa475": {
+      "id": "0e6c7d09-bd12-462a-af4b-d472a82fa475",
+      "kind": "cylinder",
+      "params": {
+        "r": 11.2,
+        "h": 4,
+        "segments": 64,
+        "bevel": 0
+      },
+      "position": [
+        0,
+        0,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "hole",
+      "color": "#5d8fe0",
+      "label": "XT60 round panel mount (XT60-PAN-03) circular mounting opening"
+    },
+    "416b463d-be6e-4d9d-afa7-b7f6dd2f3fb7": {
+      "id": "416b463d-be6e-4d9d-afa7-b7f6dd2f3fb7",
+      "type": "group",
+      "label": "Box with XT60 round panel mount (XT60-PAN-03) opening",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "childIds": [
+        "shell",
+        "0e6c7d09-bd12-462a-af4b-d472a82fa475"
+      ]
+    }
+  },
+  "rootOrder": [
+    "416b463d-be6e-4d9d-afa7-b7f6dd2f3fb7"
+  ]
+}

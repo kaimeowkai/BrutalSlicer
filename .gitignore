@@ -21,3 +21,9 @@ pass.txt
 failure.txt
 *.brutal
 !fit.brutal
+
+!workshop/public/plates/*.stl
+!workshop/test-fixtures/**/*.stl
+!workshop/test-fixtures/*.stl
+!ui/workshop/plates/*.stl
+/workshop/*.tsbuildinfo

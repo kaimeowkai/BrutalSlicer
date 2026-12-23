@@ -7,6 +7,7 @@ using System.Text.RegularExpressions;
 
 record EventItem(string time,string text);
 record Settings{
+ public bool automaticUpdates{get;set;}
  public List<Observer> hosts{get;set;}=[];
  public Unit[] units{get;set;}=[new("Printer 1","",""),new("Printer 2","","")];
  public List<string> files{get;set;}=[];
@@ -30,17 +31,21 @@ partial class Studio:Form{
  readonly Dictionary<int,CancellationTokenSource> feeds=[];
  bool scanning,slicing,loading;
  readonly DateTime[] cooldown=[DateTime.MinValue,DateTime.MinValue];
+ CoreWebView2Frame? cadFrame;
  readonly bool test;
  [STAThread] static void Main(string[] args){
   ApplicationConfiguration.Initialize();
   using var mutex=new Mutex(true,"Local\\BrutalSlicerDesk2026"+(args.Contains("--verify")?"Test":""),out bool first);
   if(!first){MessageBox.Show("Brutal Slicer is already running. Select it on the taskbar.");return;}
-  Application.Run(new Studio(args.Contains("--verify")));
+  var app=new Studio(args.Contains("--verify"));
+  Application.Run(app);
+  app.FinishAppUpdate();
  }
  public Studio(bool verify){
   test=verify;Text="Brutal Slicer   /   Multi-printer workspace";BackColor=Color.FromArgb(19,21,25);
   StartPosition=FormStartPosition.CenterScreen;Size=new Size(1410,920);MinimumSize=new Size(940,680);
   if(File.Exists(Path.Combine(root,"ui","app.ico")))Icon=new Icon(Path.Combine(root,"ui","app.ico"));
+  if(test){ShowInTaskbar=false;StartPosition=FormStartPosition.Manual;Location=new Point(-5000,0);}
   Controls.Add(web);
   Shown+=async(_,_)=>{try{await Init();}catch(Exception ex){if(test)File.WriteAllText(Path.Combine(root,"failure.txt"),ex.ToString());else MessageBox.Show(ex.Message,"Startup");Close();}};
   FormClosing+=(_,e)=>{if(prepCancel!=null){prepCancel.Cancel();e.Cancel=true;return;}if((slicing||busy.Count!=0)&&!test){e.Cancel=true;MessageBox.Show("Please wait for the current operation to finish.");return;}foreach(var c in feeds.Values)c.Cancel();ReleaseLayers();};
@@ -53,6 +58,9 @@ partial class Studio:Form{
   var core=web.CoreWebView2;
   core.Settings.AreDefaultContextMenusEnabled=false;core.Settings.AreDevToolsEnabled=false;core.Settings.IsPasswordAutosaveEnabled=false;core.Settings.IsGeneralAutofillEnabled=false;
   core.SetVirtualHostNameToFolderMapping("studio.invalid",Path.Combine(root,"ui"),CoreWebView2HostResourceAccessKind.Deny);
+  core.SetVirtualHostNameToFolderMapping("workshop.invalid",Path.Combine(root,"ui","workshop"),CoreWebView2HostResourceAccessKind.DenyCors);
+  if(test)core.FrameCreated+=(_,e)=>cadFrame=e.Frame;
+  core.FrameNavigationStarting+=(_,e)=>e.Cancel=e.Uri!="https://workshop.invalid/index.html"&&e.Uri!="https://workshop.invalid/index.html?part=1"&&e.Uri!="about:blank";
   core.NavigationStarting+=(_,e)=>e.Cancel=e.Uri!="https://studio.invalid/index.html";
   core.NewWindowRequested+=(_,e)=>e.Handled=true;
   core.PermissionRequested+=(_,e)=>e.State=CoreWebView2PermissionState.Deny;
@@ -130,15 +138,18 @@ partial class Studio:Form{
   var a=new ProcessStartInfo(Engine){WorkingDirectory=home,UseShellExecute=false};
   a.ArgumentList.Add("--datadir");a.ArgumentList.Add(Path.Combine(home,"OrcaProfiles"));return a;
  }
- async Task Slice(int plate,bool defaults){
+ async Task Slice(int plate,bool defaults,bool contour){
   if(slicing||plate<1||plate>36)return;
   var path=Pick("Trusted Orca project (*.3mf)|*.3mf");if(path=="")return;
-  bool ad5x=false;
+  bool ad5x=false,useTrees=false,manual=false;
   using(var zip=System.IO.Compression.ZipFile.OpenRead(path)){
    var ent=zip.GetEntry("Metadata/project_settings.config");
    if(ent==null||ent.Length>5000000)throw new Exception("Open the file in OrcaSlicer and save with complete machine, process and filament presets.");
    using var stream=ent.Open();var j=JsonNode.Parse(stream);
    ad5x=Plate.IsAD5X(j.Str("printer_model"));
+   useTrees=contour&&ad5x&&j.Yes("enable_support")&&Scalar(j?["nozzle_diameter"],0)==.4
+    &&j?["filament_type"] is JsonArray materials&&materials.Count>0&&materials.All(t=>t?.ToString()=="PLA");
+   manual=j.Str("support_type").EndsWith("(manual)",StringComparison.Ordinal);
    if(string.IsNullOrWhiteSpace(j.Str("printer_model"))||j?["post_process"]?.ToString().Trim(' ','[',']','\r','\n','"') is {Length:>0})throw new Exception("Quick slice requires a trusted printer project without post-processing scripts.");
   }
   BeginSlice();
@@ -149,8 +160,9 @@ partial class Studio:Form{
    a.RedirectStandardOutput=true;a.RedirectStandardError=true;
    foreach(string arg in new[]{"--slice",plate.ToString(),"--outputdir",pathOut,"--export-3mf",name})a.ArgumentList.Add(arg);
    if(defaults&&ad5x)ApplyAcceleration(a);
+   if(useTrees)ContourTrees(a,manual);
    a.ArgumentList.Add(path);
-   Stage("Slicing project");
+   Stage(useTrees?"Shaping hollow tree bases around the first layer":"Slicing project");
    var (exit,result)=await EngineTask(a);
    File.WriteAllText(Path.Combine(pathOut,name+".log"),result);
    var sliced=Path.Combine(pathOut,name);
@@ -163,6 +175,9 @@ partial class Studio:Form{
   string action=r.Str("action");int i=int.TryParse(r.Str("i"),out int x)?x:0;
   if(i<0||i>1)return;
   var u=prefs.units[i];
+  if(action=="appUpdateStatus"){UpdateNotice();return;}
+  if(action=="appUpdatePreference"){SetUpdates(r.Yes("enable"));return;}
+  if(action=="appUpdateCheck"){await CheckRelease();return;}
   if(action=="cancelLocal"){CancelLocal(r);return;}
   if(action=="letterPaths"){
    int t=(int)Scalar(r["ticket"],0);
@@ -184,6 +199,8 @@ partial class Studio:Form{
   if(action=="init"){
    Devices();HostList();Send(new{type="history",events=prefs.events});
    if(test){try{await Verify();}catch(Exception e){File.WriteAllText(Path.Combine(root,"failure.txt"),e.ToString());}finally{Close();}return;}
+   if(Environment.GetCommandLineArgs().Contains("--workshop"))Send(new{type="openWorkshop"});
+   WatchUpdates();
    loading=true;try{foreach(var f in prefs.files.ToArray())try{await Add(f,true);}catch(Exception ex){Log("Unavailable plate • "+Path.GetFileName(f)+" • "+Explain(ex));}}finally{loading=false;}
    UpgradeQueue();Queue();await Find(true);await Task.WhenAll(Poll(0),Poll(1));return;
   }
@@ -213,6 +230,16 @@ partial class Studio:Form{
    case "exportParts":ExportParts(r);return;
    case "openEditor":Editor(r);return;
    case "gcodeExport":ExportGcode(r.Str("hash"));return;
+   case "exportGeometry":{
+    var format=r.Str("format");
+    if(format is not ("off" or "obj" or "amf" or "ply" or "step" or "svg" or "dxf" or "glb" or "gltf" or "stl"))throw new InvalidDataException();
+    byte[] content=Convert.FromBase64String(r.Str("bytes"));
+    if(content.Length is <1 or >100000000)throw new InvalidDataException("Choose a smaller model.");
+    using var dlg=new SaveFileDialog{FileName=ModelName(r.Str("name"))+"."+format,DefaultExt=format,RestoreDirectory=true,Filter=format.ToUpperInvariant()+"|*."+format};
+    if(dlg.ShowDialog(this)!=DialogResult.OK)return;
+    if(!Path.GetExtension(dlg.FileName).Equals("."+format,StringComparison.OrdinalIgnoreCase))throw new InvalidDataException("Keep the selected file extension.");
+    File.WriteAllBytes(dlg.FileName,content);Log("Exported "+Path.GetFileName(dlg.FileName));return;
+   }
    case "designSave":SaveDesign(r);return;
    case "layers":await LoadLayers(r.Str("hash"),int.Parse(r.Str("ticket")));return;
    case "earlyTrace":if(paths?.hash==r.Str("hash")&&paths.ticket==int.Parse(r.Str("ticket")))Send(paths.Trace(r));return;
@@ -230,7 +257,7 @@ partial class Studio:Form{
    case "orca":case "edit":{
     var a=Orca();if(action=="edit"){var path=Pick("Projects and models|*.3mf;*.stl;*.step;*.stp;*.obj;*.amf");if(path=="")return;a.ArgumentList.Add(path);}
     Process.Start(a);return;}
-   case "slice":await Slice(int.Parse(r.Str("plate")),r.Yes("defaults"));return;
+   case "slice":await Slice(int.Parse(r.Str("plate")),r.Yes("defaults"),r.Yes("contour"));return;
    case "add":if(!loading){var path=Pick("Sliced plate|*.3mf");if(path!="")await Add(path);}return;
    case "remove":if(!loading&&busy.Count==0){plates.RemoveAll(p=>p.hash==r.Str("hash"));prefs.stars.Remove(r.Str("hash"));prefs.files=plates.Select(p=>p.path).ToList();Save();Queue();}return;
    case "stop":Stop(i);return;

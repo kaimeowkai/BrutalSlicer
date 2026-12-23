@@ -1,16 +1,16 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self';"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Brutal Slicer</title><link rel="stylesheet" href="app.css"><link rel="stylesheet" href="bench.css?v=070"><link rel="stylesheet" href="themes.css?v=070"><link rel="stylesheet" href="library.css?v=070"><link rel="stylesheet" href="desk.css?v=070"><link rel="stylesheet" href="filament.css?v=071"></head><body><div id="wallpaper" aria-hidden="true"></div>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self'; frame-src https://workshop.invalid;"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Brutal Slicer</title><link rel="stylesheet" href="app.css"><link rel="stylesheet" href="bench.css?v=070"><link rel="stylesheet" href="themes.css?v=070"><link rel="stylesheet" href="library.css?v=070"><link rel="stylesheet" href="desk.css?v=070"><link rel="stylesheet" href="filament.css?v=071"><link rel="stylesheet" href="workshop.css?v=081"><link rel="stylesheet" href="finish.css?v=080"></head><body><div id="wallpaper" aria-hidden="true"></div>
 <header><div class="brand"><i role="img" aria-label="Brutal Game Studios"></i>BRUTAL <span>SLICER</span></div>
 <nav><button data-page="monitor" class="active" data-icon="grid">Printers</button><button data-page="design" data-icon="tune">Design &amp; slice</button><button data-page="library" data-icon="layers">Profiles</button><button data-page="plates" data-icon="layers">Queue <small id="count">0</small></button><button data-page="log" data-icon="clock">Activity</button></nav>
-<div class="row"><button id="finderOpen" class="sub" title="Find tools and settings (Ctrl+K)" aria-label="Find tools and settings"><svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2"><circle cx="10" cy="10" r="6.5"/><path d="M15 15L21 21"/></svg><span>Find</span></button><button data-do="options" class="sub" title="Themes and preferences" data-icon="gear">Themes</button><button data-do="orca" title="Open the separate full OrcaSlicer editor" data-icon="open">Advanced</button></div></header>
+<div class="row"><button id="finderOpen" class="sub" title="Find tools and settings (Ctrl+K)" aria-label="Find tools and settings"><svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2"><circle cx="10" cy="10" r="6.5"/><path d="M15 15L21 21"/></svg><span>Find</span></button><button data-do="options" class="sub" title="Themes and preferences" data-icon="gear">Settings</button><button data-do="orca" title="Open the separate full OrcaSlicer editor" data-icon="open">Advanced</button></div></header>
 <main><section id="library" hidden>
-<div class="title"><div><div class="eyebrow">LOCAL SLICING &nbsp; / &nbsp; ORCA 2.5.4</div><h1>Printer profiles</h1></div><div class="row"><button id="saveAssembly">Multipart 3MF</button><button id="partsPack">STL pack</button><button data-page="design">Design</button><button id="runProfile" class="primary" disabled>Slice current design</button></div></div>
+<div class="title"><div><div class="eyebrow">OrcaSlicer 2.5.4 · Local</div><h1>Printer profiles</h1></div><div class="row"><button id="myProfiles">My profiles</button><button id="saveAssembly">Multipart 3MF</button><button id="partsPack">STL pack</button><button data-page="design">Design</button><button id="runProfile" class="primary" disabled>Slice current design</button></div></div>
 <div id="catalogLayout"><aside class="well"><div id="inventory" class="muted">Loading profiles…</div>
-<input id="modelSearch" placeholder="Find a printer or brand" type="search" aria-label="Find printer"><select id="vendor" aria-label="Manufacturer"></select>
+<input id="modelSearch" placeholder="Search models, e.g. AD5M" type="search" aria-label="Find printer"><select id="vendor" aria-label="Manufacturer"></select>
 <div class="row"><label><input type="checkbox" id="starred"> Favorites</label><label><input type="checkbox" id="passedOnly"> Tested slice</label></div>
 <div id="modelRows"></div></aside>
 <div class="profileBody"><div class="well" id="choice">
 <div class="stat"><h2 id="printerName">Select a profile</h2><button id="favorite" class="sub">☆ Favorite</button></div>
-<div id="machineNote" class="muted"></div><div class="profileGrid">
+<div id="profileCapabilities"></div><div id="machineNote" class="muted"></div><div class="profileGrid">
 <label>Nozzle preset<select id="variant"></select></label><label>Build plate<select id="bedKind"></select></label>
 <label>Layer preset<select id="processType"></select></label><label>Filament<select id="stock"></select></label></div>
 <div id="limits"></div><div id="stockInline"><button id="editChannelStock" hidden>Filament by color</button><button id="matchNozzles" hidden></button></div><p id="connection"></p><div id="eco" hidden><label>AD5X multicolor<select id="towerMode"><option value="standard">Standard prime tower</option><option value="off">No tower · experimental</option><option value="inside">No tower · infill first · experimental</option></select></label><p id="ecoWarn" hidden>Test with a small print. Expect a risk of color bleed, weak restarts or infill showing through. The AD5X still controls IFS purging.</p><div id="ecoGrid">
@@ -23,19 +23,25 @@
 
 <label id="routeBox" hidden><input type="checkbox" id="manualTools"> Use the tool groups from Manage colors</label>
 <div class="row ledits"><button id="applyProfile" class="primary">Use in Design</button><button id="editorOrca">OrcaSlicer</button><button id="editorBambu">Bambu Studio</button><button id="editorFlash">Flash Studio</button><button id="editorLegacy">FlashPrint</button></div></div>
-<div class="well" id="recipe"><div class="stat"><h2>Process settings</h2><span id="edits" class="muted"></span></div>
+<div class="well" id="recipe"><div class="stat"><h2>Print settings</h2><span id="edits" class="muted"></span></div>
+<div id="treePreset" hidden>
+ <div class="row"><button id="applyTrees">Easy-release hollow trees</button>
+ <label>Base clearance<select id="treeGap"><option selected value="0.2">0.2 mm</option><option value="0.6">0.6 mm</option><option value="0.8">0.8 mm</option><option value="1">1.0 mm</option></select></label></div>
+ <p class="muted">Supports critical areas from the bed with a 0.24 mm contact gap. Check overhangs and base clearance in Preview. Brims may touch.</p>
+</div>
 <div class="row"><input id="settingSearch" type="search" placeholder="Search all settings" aria-label="Search all settings"><select id="settingCategory" aria-label="Setting category"></select><button id="compareRecipes" title="Compare, import or export process settings">Compare</button><button id="resetChanges">Reset</button></div>
 <div class="row recipes"><select id="savedRecipes" aria-label="Saved presets"></select><button id="storeRecipe">Save as</button><button id="restoreRecipe">Load</button><button id="removeRecipe">Remove</button></div>
-<div id="controlRows"></div><p class="muted">Empty fields use the preset. A percent sign sets a relative value where supported. Check the physical nozzle and filament before printing. Machine limits can only be lowered.</p></div></div></div></section>
+<div id="loadedRecipe" hidden></div><div id="controlRows"></div><p class="muted">Empty fields use the preset. A percent sign sets a relative value where supported. Check the physical nozzle and filament before printing. Machine limits can only be lowered.</p></div></div></div></section>
 <section hidden id="design">
-<div class="designHead"><div class="row"><input id="partName" aria-label="Part name" maxlength="48" value="Mounting plate"><span id="draft" class="mono"></span></div><div class="row"><button id="testOpen">Test plate</button><button id="bookOpen">Plates</button><button id="newPart">New</button><button id="loadPart">Open / import</button><input id="designFile" type="file" accept=".stl,.obj,.3mf,.svg,.brutal" hidden><button id="openVersions">Recovery</button><button id="savePart">Save design</button><button id="saveSTL">Export STL</button></div></div>
-<div class="bench"><div class="bin toolbin"><div class="eyebrow">ADD SHAPE</div><div id="tools"></div><div class="stat"><h3>Parts</h3><span class="muted" id="partCount"></span></div><div id="parts"></div><div class="row edits"><button id="duplicate">Clone</button><button class="danger" id="removePart">Remove</button></div></div>
+<div class="designHead"><div class="row"><input id="partName" aria-label="Part name" maxlength="48" value="Mounting plate"><span id="draft" class="mono"></span></div><div class="row"><button class="primary" id="workshopOpen" title="Based on AD5X Design by OrryZA1 and Sculpo by jwapps-app">Workshop CAD</button><button id="testOpen">Test plate</button><button id="bookOpen">Plates</button><button id="newPart">New</button><button id="loadPart">Open / import</button><input id="designFile" type="file" accept=".stl,.obj,.3mf,.svg,.brutal" hidden><button id="openVersions">Recovery</button><button id="savePart">Save design</button><button id="saveSTL">Export…</button></div></div>
+<div id="plateTools" role="toolbar" aria-label="Workshop CAD"></div>
+<div class="bench"><div class="bin toolbin"><div class="eyebrow">Shapes</div><div id="tools"></div><div class="stat"><h3>Parts</h3><span class="muted" id="partCount"></span></div><div id="parts"></div><div class="row edits"><button id="duplicate">Clone</button><button class="danger" id="removePart">Remove</button></div></div>
 <div id="partMenu" role="menu" aria-label="Component actions" hidden></div>
 <div id="viewport"><svg id="ruleLines" aria-hidden="true"></svg><div id="rulerTools" hidden>
  <div><label title="Hold Alt for a free point"><input type="checkbox" checked id="ruleSnap"> Snap to vertex</label><button id="ruleClear">Reset</button><button id="ruleClose">Done</button></div>
  <div id="ruleResult"></div>
 </div><div id="handles" hidden></div><div id="moveModes" hidden aria-label="Move constraint"><button data-mode="face">Face</button><button data-mode="xy">XY</button><button data-mode="xz">XZ</button><button data-mode="yz">YZ</button><button data-mode="z">Z only</button></div><div id="moveHint" hidden><strong></strong><span></span><div>Click to place · Esc to cancel</div></div><div class="viewBtns"><div class="row"><button id="undoD" title="Undo">↶</button><button id="redoD" title="Redo">↷</button></div><div class="row"><button id="cutOpen" title="Cut the design at a measured height or across X or Y">Cut</button><button id="ruleToggle" title="Measure distance (Q)">Measure</button><button id="iso">3D</button><button id="topView">Top</button><button id="fit">Fit</button></div></div><div id="modelHint">Loading the local geometry engine…</div><div id="measure"></div><div id="plateLabel">AD5X &nbsp; / &nbsp; 220 × 220 mm</div></div>
-<div class="bin inspector"><div class="switch"><button id="editTab" class="selected">Design</button><button id="sliceTab">Slice</button></div>
+<div id="nativeInspector" class="bin inspector"><div class="switch"><button id="editTab" class="selected">Design</button><button id="sliceTab">Slice</button></div>
 <div id="materialBadge"><button id="pickChannel">Part color</button><button id="openPalette">Manage colors</button><button id="paintToggle">Paint</button><button id="layoutOpen" class="layoutAction" title="Repeat or arrange parts">Layout</button></div>
 <div id="paintTools" hidden>
  <div class="paints"><select id="paintMode" aria-label="Paint method"><option value="brush">Brush</option><option value="plane">Plane fill</option><option value="band">Height band</option><option value="erase">Eraser</option></select><select id="paintChannel" aria-label="Paint color"></select></div>
@@ -44,8 +50,8 @@
 </div><div id="props"></div><div id="profileStatus" hidden><h3 id="activeMachine"></h3><p id="activeProcess"></p><p id="activeStock"></p><button data-page="library">Edit settings</button><button id="basicAD">Back to quick AD5X</button></div>
 <div hidden id="sliceFields"><div class="eyebrow">AD5X • 0.4 mm • PLA</div>
 <button class="chooseProfile" data-page="library">Nozzles, speed &amp; flow →</button><div id="settingsGrid"></div>
-<label>Infill pattern<select id="pattern"><option>Gyroid</option><option>Grid</option><option>Rectilinear</option><option>Honeycomb</option><option>Cubic</option></select></label>
-<label><input type="checkbox" id="support">Generate supports</label><label><input id="tree" type="checkbox" checked>Use tree supports when enabled</label><label><input type="checkbox" id="brim">Add 5 mm outer brim</label>
+<label>Infill pattern<select id="pattern"><option>Gyroid</option><option selected>Grid</option><option>Rectilinear</option><option>Honeycomb</option><option>Cubic</option></select></label>
+<label><input type="checkbox" id="support">Generate supports</label><label><input id="tree" type="checkbox" checked>Easy-release hollow trees · 0.24 mm contact gap</label><label><input type="checkbox" id="brim">Add 5 mm outer brim</label>
 <details><summary>Custom acceleration · mm/s²</summary><div id="accels"></div></details>
 <p class="muted">Textured PEI plate. Check the physical nozzle, material and support settings before printing.</p></div>
 <div class="dock"><button id="profileLink" data-page="library">Printer profiles</button><button id="sliceLocal" class="primary">Slice plate</button><div id="resultNote" class="muted">Local processing • no automatic start</div></div></div></div>
@@ -56,6 +62,9 @@
 <div class="row" id="pathViews"><button id="pathIso">Iso</button><button id="pathTop">Top</button><button id="pathFront">Front</button><button id="pathRight">Right</button><button id="pathFit">Fit</button></div><button hidden id="fit2D">Fit layer</button></div>
 <div id="viewLoading" role="status">Reading G-code…</div><div id="pathHelp">Drag to orbit · Right-drag to pan · Wheel to zoom</div></div>
 <div class="bin"><div class="eyebrow">TOOLPATH</div><h2 id="layerLabel">Reading G-code…</h2><p id="layerInfo"></p>
+<details hidden id="footReview" class="auditCard"><summary id="footLabel">Support bases</summary>
+ <canvas id="footMap" width="480" height="360" style="width:100%;display:block;border-radius:6px" aria-label="Closest first-layer support and part paths"></canvas>
+ <small id="footKey"></small><p id="footNote" class="muted"></p></details>
 <input aria-label="Layer" id="range" min="1" max="1" type="range" value="1"><div class="row"><button id="downLayer">−</button><input aria-label="Jump to layer" type="number" id="layerN" min="1" value="1"><button id="upLayer">+</button></div>
 <button id="labOpen">Layer analysis</button><div class="row layerActions"><button id="firstPath">First</button><button id="layerPlay">Play</button><button id="allPaths">Full plate</button></div>
 <label class="isolation"><input id="soloPath" type="checkbox">Only this layer</label>
@@ -79,15 +88,15 @@
 <input type="range" aria-label="Choose move" id="moveSeek" min="1" value="1"><div id="moveStats"></div><small>Current layer · straight chords for arcs · wall starts approximate seams</small>
 </details>
 <div id="viewStats"></div><p id="arcNote" class="muted"></p></div></div></section>
-<section id="monitor"><div class="title"><div><div class="eyebrow">LOCAL WI-FI &nbsp; / &nbsp; AD5X</div><h1>Printer overview</h1></div><div class="row"><button data-do="scan" data-icon="wifi" id="scan">Find printers</button><button class="primary" data-do="add" data-icon="plus">Add sliced plate</button></div></div>
-<div id="cards"></div><div class="stat hostsTitle"><h2>Additional printers</h2><button id="hostAdd">Add read-only host</button></div><div id="otherHosts"></div>
+<section id="monitor"><div class="title"><div><div class="eyebrow">Local Wi-Fi · AD5X</div><h1>Printers</h1></div><span class="workshopByline">Workshop CAD · AD5X Design by <b>OrryZA1</b> · Sculpo by <b>jwapps-app</b></span><div class="row"><button data-do="scan" data-icon="wifi" id="scan">Find printers</button><button class="primary" data-do="add" data-icon="plus">Add sliced plate</button></div></div>
+<div id="cards"></div><div class="stat hostsTitle"><h2>Monitoring</h2><button id="hostAdd">Add read-only host</button></div><div id="otherHosts"></div>
 <div class="title minor"><h2>Plate queue</h2><button data-page="plates" class="sub">View all &nbsp; →</button></div><div id="short"></div></section>
 <section hidden id="plates"><div class="title"><div><div class="eyebrow">LOCAL FILES</div><h1>Plate queue</h1></div><div class="row"><button data-page="design" data-icon="tune">Design</button><button data-do="slice" data-icon="layers">Quick slice</button><button class="primary" data-do="add" data-icon="plus">Add sliced plate</button></div></div><p>Use Design &amp; slice for new parts, Quick slice for a trusted Orca 3MF project, or add a sliced 3MF. Each print needs confirmation.</p><div class="queueFilter"><input id="queueSearch" type="search" placeholder="Search plates or filament" aria-label="Search plates or filament"><select id="queueSort" aria-label="Sort plates"><option value="new">Newest first</option><option value="old">Oldest first</option><option value="name">Name A–Z</option><option value="time">Shortest first</option><option value="weight">Lightest first</option></select>
 <label><input type="checkbox" id="warnOnly">Warnings only</label><label><input type="checkbox" id="starOnly">Starred only</label></div>
 <div class="stat"><div class="queueTotals" id="queueTotals"></div><button id="batchOpen">Plan a batch</button></div><p class="keepHelp">Star a plate to keep it in the queue after sending. Other accepted transfers move to Sent.</p><div id="list"></div>
 <details id="sentHistory"><summary>Sent <span id="sentCount">0</span></summary><p>Last 30 distinct plates sent from this computer. Restore adds the original file back to the queue without sending it.</p><div id="sentRows"></div></details></section>
 <section hidden id="log"><div class="title"><div><div class="eyebrow">THIS COMPUTER</div><h1>Activity</h1></div><button data-do="folder" data-icon="open">Local files</button></div><input type="search" id="eventSearch" placeholder="Search local activity" aria-label="Search local activity"><div id="events"></div></section>
-<footer><span id="summary">Checking local connections…</span><span id="process"></span><span>BRUTAL SLICER &nbsp; / &nbsp; 0.7.1</span></footer></main>
+<footer><span id="summary">Checking local connections…</span><span id="process"></span><button class="sub" id="updatesOpen">Brutal Slicer 0.8.1 · Updates</button></footer></main>
 <dialog id="versions"><div class="title"><h2>Design recovery</h2><button id="closeVersions" aria-label="Close recovery" class="sub">✕</button></div><p class="muted">Your last six copies stay on this PC. The editor keeps one before starting a new design, replacing a project, or restoring a copy. Use Save design for permanent files.</p><button id="checkpoint" class="primary">Keep a copy now</button><div id="backupList"></div></dialog>
 <dialog id="threads" aria-labelledby="threadTitle">
 <div class="title"><div><div class="eyebrow" id="threadKind"></div><h2 id="threadTitle">Add threads</h2></div><button class="sub" aria-label="Close" id="threadClose">✕</button></div>
@@ -343,6 +352,35 @@
  <div class="deskFoot"><p id="labMsg" class="muted"></p><button id="labInspect">View layer</button><button id="labAbove" class="primary">View next layer</button></div>
 </dialog>
 
+<dialog id="formats" aria-labelledby="exportTitle">
+<div class="stat"><h2 id="exportTitle">Export design</h2><button id="exportClose">Close</button></div>
+<p id="exportSummary"></p><label>Format<select id="exportType">
+<optgroup label="3D printing"><option value="3mf">3MF · multipart with color plan</option><option value="stl">STL · binary</option><option value="ascii">STL · text</option><option value="pack">STL pack · one mesh per color</option><option value="amf">AMF · additive manufacturing</option></optgroup>
+<optgroup label="CAD and mesh"><option value="step">STEP · faceted solid</option><option value="obj">OBJ · mesh</option><option value="ply">PLY · binary</option><option value="off">OFF · indexed mesh</option><option value="glb">GLB · 3D model with colors</option><option value="gltf">glTF · embedded buffers</option></optgroup>
+<optgroup label="2D cross section"><option value="svg">SVG · outlines</option><option value="dxf">DXF · closed polylines</option></optgroup>
+<optgroup label="Editable project"><option value="brutal">Brutal project · all plates</option></optgroup></select></label>
+<label id="exportZWrap" hidden>Cut height above plate (mm)<input type="number" step="any" id="exportZ"></label>
+<p id="exportHint"></p><p>For G-code or a sliced 3MF, slice the plate and use the export buttons in Preview.</p>
+<div id="exportWarning" role="status"></div><button class="primary" id="exportApply">Export file</button></dialog>
+<dialog id="profileVault" aria-labelledby="vaultTitle">
+<div class="stat"><h2 id="vaultTitle">My print profiles</h2><button id="vaultClose">Close</button></div>
+<div class="vaultLayout"><aside><input type="search" placeholder="Search material, brand, nozzle…" id="vaultSearch" aria-label="Search saved profiles">
+<div id="vaultRows"></div></aside>
+<form id="vaultForm"><strong id="vaultMachine"></strong><p id="vaultBase"></p>
+<div class="vaultGrid">
+<label class="span2">Profile name<input id="vpName" maxlength="60" required placeholder="e.g. Enclosure · fine detail"></label>
+<label>Filament brand<input id="vpBrand" maxlength="50" placeholder="Brand or supplier"></label>
+<label>Material or blend<input id="vpType" list="vpMaterials" maxlength="40" placeholder="e.g. PLA+"></label>
+<datalist id="vpMaterials"><option>PLA</option><option>PLA+</option><option>Silk PLA</option><option>PLA-CF</option><option>PETG</option><option>ABS</option><option>ASA</option><option>TPU</option><option>PA</option></datalist>
+<label>Product &amp; color<input id="vpProduct" maxlength="64" placeholder="e.g. Clear gloss"></label>
+<label>Nozzle material<select id="vpTip"><option>Unspecified</option><option>Brass</option><option>Stainless steel</option><option>Hardened steel</option><option>Plated copper</option><option>Ruby</option><option>Diamond</option><option>Tungsten carbide</option><option>Other</option></select></label>
+<label class="span2">Calibration notes<input id="vpNote" maxlength="240" placeholder="Nozzle model, spool lot, drying or test results"></label>
+</div>
+<details open><summary>Saved settings</summary><div id="vaultValues"></div></details>
+<p>Diameter, filament preset, plate, process and custom settings load together. Labels describe your hardware and spool. Choose a compatible base preset first. Per-color overrides stay with the design.</p>
+<div id="vaultError" role="status"></div>
+<div class="row"><button type="button" id="vpLoad" class="primary">Load profile</button><button type="submit" id="vpSave">Save new</button><button type="button" id="vpDelete" class="danger">Delete</button></div>
+</form></div></dialog>
 <dialog id="recipeDiff" class="deskDialog" aria-labelledby="diffTitle">
  <div class="deskHead"><div><div id="diffMachine" class="eyebrow"></div><h2 id="diffTitle">Compare settings</h2></div><button id="diffClose">Done</button></div>
  <div class="diffTop">
@@ -469,4 +507,50 @@
  </div>
  <div class="deskFoot"><p class="muted">Keeps scale and relative positions. Printer commands and process settings are ignored. Ctrl+Z restores your previous design.</p><button class="primary" id="modelApply" disabled>Import selected</button></div>
 </dialog>
-<div id="toast" role="status"></div><script src="themes.js?v=070"></script><script src="filament.js?v=071"></script><script src="app.js?v=071"></script><script src="hosts.js"></script><script src="library.js?v=070"></script><script type="module" src="studio.js?v=070"></script></body></html>
+<dialog id="updates" aria-labelledby="updatesTitle"><div class="stat"><h2 id="updatesTitle">App updates</h2><button id="updatesClose">Close</button></div>
+<p>Brutal Slicer 0.8.1 for Windows</p>
+<label class="updatePref"><input type="checkbox" id="noUpdates" checked> Disable automatic updates</label>
+<p>When enabled, the app checks GitHub at startup and once a day. A signed app update installs after you close Brutal Slicer. Turn updates off to cancel a pending automatic install.</p>
+<p>Printer firmware and OrcaSlicer stay unchanged. Design and slicing always work offline.</p>
+<div id="updateState" role="status"></div><button id="checkApp">Check GitHub now</button></dialog>
+<dialog id="kitMenu" aria-labelledby="kitHeading">
+ <div class="kitTop"><strong id="kitHeading"></strong><button type="button" class="sub" id="kitCancel" aria-label="Close menu">✕</button></div>
+ <div id="kitTabs"></div>
+ <div id="kitBody">
+  <div id="kitGrid"></div>
+  <div id="kitPanel" hidden>
+   <div class="kitForm">
+    <div class="kitSubhead"><strong id="kitTitle"></strong><span>Dimensions in mm</span></div>
+    <p id="kitDescription"></p>
+    <div id="kitFields"></div>
+   </div>
+   <div class="kitView">
+    <canvas id="kitCanvas" width="600" height="450" aria-label="3D preview. Drag to rotate."></canvas>
+    <span>Drag to rotate</span>
+   </div>
+  </div>
+ </div>
+ <div id="kitBottom">
+  <div role="status" id="kitNote"></div>
+  <button id="kitExtra" class="sub">Workshop CAD</button>
+  <button id="kitDismiss" class="sub">Cancel</button>
+  <button id="kitApply" class="primary">Add to plate</button>
+ </div>
+</dialog>
+<dialog id="plateCheck" aria-labelledby="plateCheckTitle">
+<div class="stat"><h3 id="plateCheckTitle">Check model</h3><button class="sub" id="plateCheckClose" aria-label="Close model check">✕</button></div>
+<div id="plateCheckResult"></div><p class="muted">This checks solid geometry and bed fit. Review overhangs, supports and toolpaths in the sliced preview.</p>
+</dialog>
+<dialog id="workshop" aria-label="Workshop CAD">
+<div class="workshopBar"><button id="workshopBack">‹ Back to plate</button><div class="workshopIdentity"><strong id="advancedTitle">Workshop CAD</strong>
+<span id="workshopCredit">AD5X Design by <b>OrryZA1</b> · Sculpo by <b>jwapps-app</b></span></div>
+<span id="workshopInfo" role="status">Opening local tools…</span>
+<button id="workshopImport" title="Bring the active slicer plate in as one mesh. Materials stay in the slicer." disabled>Copy plate in</button>
+<button id="workshopReplace" class="primary" hidden disabled>Apply to part</button>
+<button id="workshopSelectionNew" title="Send just the selected parts to their own new plate" disabled>Selection to new plate</button>
+<button id="workshopSelection" disabled>Add selection here</button>
+<button id="workshopCurrent" class="primary" disabled>Add all to plate</button>
+<button id="workshopAll" disabled>New plate</button></div>
+<iframe id="workshopFrame" title="Local CAD editor" sandbox="allow-scripts allow-same-origin allow-modals allow-downloads"></iframe>
+</dialog>
+<div id="toast" role="status"></div><script src="themes.js?v=080"></script><script src="filament.js?v=071"></script><script src="app.js?v=080"></script><script src="updates.js"></script><script src="hosts.js"></script><script src="library.js?v=080"></script><script type="module" src="studio.js?v=084"></script></body></html>

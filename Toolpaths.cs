@@ -9,6 +9,8 @@ partial class Studio {
   readonly FileStream cache=new(Path.Combine(home,Guid.NewGuid()+".preview"),FileMode.CreateNew,FileAccess.ReadWrite,FileShare.None,131072,FileOptions.DeleteOnClose);
   readonly List<int> ends=[];
   readonly List<double> levels=[];
+  Footprint? feet;
+  Footprint.Report? clearance;
   readonly ushort[] pack=new ushort[65536];
   int used,total,steps,role,tool;double feed;
   double x=double.NaN,y=double.NaN,z,h=.2,w=.42,ePos;
@@ -30,6 +32,7 @@ partial class Studio {
   void Line(double a,double b,double c,double d){
    if(!double.IsFinite(a+b+c+d)||a==c&&b==d||Math.Min(a,c)<ox||Math.Max(a,c)>ox+65535*step||Math.Min(b,d)<oy||Math.Max(b,d)>oy+65535*step)return;
    if(summaryOnly){total++;return;}
+   if(steps==1)feet?.Add(a,b,c,d,w);
    if(total>=60000000)throw new Exception("This preview exceeds 60 million segments. Split the project into plates.");
    if(used>=pack.Length)Flush();
    pack[used++]=Quant(a-ox);pack[used++]=Quant(b-oy);pack[used++]=Quant(c-ox);pack[used++]=Quant(d-oy);
@@ -53,6 +56,14 @@ partial class Studio {
     else if((l.StartsWith(";WIDTH:")||l.StartsWith("; LINE_WIDTH:")))w=Math.Clamp(Number(l[(l.IndexOf(':')+1)..],w),.03,5);
     else if(l.StartsWith(";TYPE:")||l.StartsWith("; FEATURE:")){
      var name=l[(l.IndexOf(':')+1)..].Trim();
+     if(steps==1&&feet!=null){
+      feet.type=name.ToString().ToLowerInvariant() switch {
+       "support" or "support material" or "support interface" or "support material interface"=>Footprint.Kind.Support,
+       "brim" or "skirt" or "skirt/brim"=>Footprint.Kind.Brim,
+       "inner wall" or "outer wall" or "overhang wall" or "gap infill" or "gap fill" or "bottom surface" or "top surface" or "bridge" or "internal bridge" or "internal solid infill" or "sparse infill" or "perimeter" or "external perimeter" or "solid infill"=>Footprint.Kind.Part,
+       _=>Footprint.Kind.Other
+      };
+     }
      internalFill=name.Equals("Internal solid infill",StringComparison.OrdinalIgnoreCase);
      feature=name.Contains("prime tower",StringComparison.OrdinalIgnoreCase)||name.Contains("wipe tower",StringComparison.OrdinalIgnoreCase)?4:
       name.Equals("sparse infill",StringComparison.OrdinalIgnoreCase)?2:name.Contains("support",StringComparison.OrdinalIgnoreCase)?3:
@@ -117,6 +128,7 @@ partial class Studio {
    if(Convert.ToHexString(SHA256.HashData(stream))!=hash)throw new Exception("Plate changed. Reimport the sliced file.");
    stream.Position=0;using var zip=new ZipArchive(stream,ZipArchiveMode.Read);
    Materials(zip);
+   if(!summaryOnly)feet=new();
    var src=zip.Entries.Single(e=>e.Name.EndsWith(".gcode",StringComparison.OrdinalIgnoreCase));
    using var reader=new StreamReader(src.Open(),System.Text.Encoding.UTF8,true,131072);
    long chars=0;int last=0;
@@ -125,9 +137,10 @@ partial class Studio {
     if(chars-last>8000000){last=(int)chars;progress((int)Math.Min(99,chars*100/Math.Max(1,src.Length)));}
    }
    if(steps==0||total==0)throw new Exception("No Orca extrusion layers found in this file.");
+   clearance=feet?.Measure(token);feet=null;
    ends.Add(total);levels.Add(z);Flush();cache.Flush();detail.Flush();
   }
-  public object Info()=>new{type="stack",hash,ticket,metrics=Metrics(),ends,levels,layerStats,ox,oy,step,zStep,area,box=new[]{minx,miny,0,maxx,maxy,top},approxArc};
+  public object Info()=>new{type="stack",hash,ticket,clearance,metrics=Metrics(),ends,levels,layerStats,ox,oy,step,zStep,area,box=new[]{minx,miny,0,maxx,maxy,top},approxArc};
   public object Chunk(int offset,int limit){
    if(offset<0||offset>=total||limit<=offset)throw new Exception("Invalid preview range.");
    int n=Math.Min(49152,Math.Min(total,limit)-offset);

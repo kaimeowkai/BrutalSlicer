@@ -1,0 +1,140 @@
+{
+  "id": "panel",
+  "version": 1,
+  "name": "Round product-specific connectors",
+  "nodes": {
+    "72be582a-6dc1-45ee-8208-2e596fbdec88": {
+      "id": "72be582a-6dc1-45ee-8208-2e596fbdec88",
+      "kind": "box",
+      "params": {
+        "w": 80,
+        "d": 60,
+        "h": 22,
+        "radius": 0
+      },
+      "position": [
+        0,
+        0,
+        11
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "solid",
+      "color": "#e05d5d"
+    },
+    "c390cf00-8d80-4cc3-aed0-7926bb2eff87": {
+      "id": "c390cf00-8d80-4cc3-aed0-7926bb2eff87",
+      "kind": "box",
+      "params": {
+        "w": 76,
+        "d": 56,
+        "h": 22,
+        "radius": 0
+      },
+      "position": [
+        0,
+        0,
+        13
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "hole",
+      "color": "#e05d5d"
+    },
+    "shell": {
+      "id": "shell",
+      "type": "group",
+      "label": "Hollow box",
+      "childIds": [
+        "72be582a-6dc1-45ee-8208-2e596fbdec88",
+        "c390cf00-8d80-4cc3-aed0-7926bb2eff87"
+      ],
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "b45e2c0a-3b53-4fea-864c-67a50ff8fabf": {
+      "id": "b45e2c0a-3b53-4fea-864c-67a50ff8fabf",
+      "kind": "cylinder",
+      "params": {
+        "r": 6.3,
+        "h": 4,
+        "segments": 64,
+        "bevel": 0
+      },
+      "position": [
+        0,
+        0,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "hole",
+      "color": "#5d8fe0",
+      "label": "4 mm banana SOCKET Type B (BAN-STB-GRN) circular mounting opening"
+    },
+    "36077a92-ae3b-4b40-afc1-00a59cf1c2d2": {
+      "id": "36077a92-ae3b-4b40-afc1-00a59cf1c2d2",
+      "type": "group",
+      "label": "Box with 4 mm banana SOCKET Type B (BAN-STB-GRN) opening",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "childIds": [
+        "shell",
+        "b45e2c0a-3b53-4fea-864c-67a50ff8fabf"
+      ]
+    }
+  },
+  "rootOrder": [
+    "36077a92-ae3b-4b40-afc1-00a59cf1c2d2"
+  ]
+}

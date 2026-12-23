@@ -1,0 +1,169 @@
+{
+  "id": "banana-box",
+  "name": "Banana plugs into the box",
+  "version": 1,
+  "nodes": {
+    "5d15c563-2abe-41ae-965e-425e8a7353e7": {
+      "id": "5d15c563-2abe-41ae-965e-425e8a7353e7",
+      "kind": "box",
+      "params": {
+        "w": 80,
+        "d": 60,
+        "h": 22,
+        "radius": 0
+      },
+      "position": [
+        0,
+        0,
+        11
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "solid",
+      "color": "#e05d5d"
+    },
+    "3a444ac0-be36-4da2-ae08-37c2ab83804e": {
+      "id": "3a444ac0-be36-4da2-ae08-37c2ab83804e",
+      "kind": "box",
+      "params": {
+        "w": 76,
+        "d": 56,
+        "h": 22,
+        "radius": 0
+      },
+      "position": [
+        0,
+        0,
+        13
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "hole",
+      "color": "#e05d5d"
+    },
+    "shell": {
+      "id": "shell",
+      "type": "group",
+      "label": "Hollow box",
+      "childIds": [
+        "5d15c563-2abe-41ae-965e-425e8a7353e7",
+        "3a444ac0-be36-4da2-ae08-37c2ab83804e"
+      ],
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "579859f2-30d7-4991-a88b-a81e0374cd58": {
+      "id": "579859f2-30d7-4991-a88b-a81e0374cd58",
+      "kind": "cylinder",
+      "params": {
+        "r": 4,
+        "h": 4,
+        "segments": 64,
+        "bevel": 0
+      },
+      "position": [
+        -15,
+        0,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "hole",
+      "color": "#5d8fe0",
+      "label": "Banana plug 1 - floor opening"
+    },
+    "1acaf330-6a65-4a34-8242-bca6fbbe3801": {
+      "id": "1acaf330-6a65-4a34-8242-bca6fbbe3801",
+      "kind": "cylinder",
+      "params": {
+        "r": 4,
+        "h": 4,
+        "segments": 64,
+        "bevel": 0
+      },
+      "position": [
+        15,
+        0,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "role": "hole",
+      "color": "#5d8fe0",
+      "label": "Banana plug 2 - floor opening"
+    },
+    "71ff2e94-617b-4d7f-8961-f9b8aabd98bb": {
+      "id": "71ff2e94-617b-4d7f-8961-f9b8aabd98bb",
+      "type": "group",
+      "label": "Box with banana-plug holes",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "childIds": [
+        "shell",
+        "579859f2-30d7-4991-a88b-a81e0374cd58",
+        "1acaf330-6a65-4a34-8242-bca6fbbe3801"
+      ]
+    }
+  },
+  "rootOrder": [
+    "71ff2e94-617b-4d7f-8961-f9b8aabd98bb"
+  ]
+}

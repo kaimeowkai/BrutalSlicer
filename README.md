@@ -2,9 +2,25 @@
 
 Windows desktop CAD, slicing and toolpath preview for multicolor 3D printing. Design a part, choose a printer profile, and inspect each color change before sending a job.
 
-**[Download 0.7.0 for Windows x64](https://github.com/kaimeowkai/BrutalSlicer/releases/download/v0.7.0/Brutal-Slicer-0.7.0-Windows-x64.zip)** · [Release notes and checksums](https://github.com/kaimeowkai/BrutalSlicer/releases/tag/v0.7.0) · [Build from source](Build.txt)
+**[Download 0.8.1 for Windows x64](https://github.com/kaimeowkai/BrutalSlicer/releases/download/v0.8.1/Brutal-Slicer-0.8.1-Windows-x64.zip)** · [Release notes and checksums](https://github.com/kaimeowkai/BrutalSlicer/releases/tag/v0.8.1) · [Build from source](Build.txt)
 
-**[Full feature list](#features)** · [New in 0.7.1](#new-in-071) · [All 427 profile controls](#all-427-profile-controls) · [Printer coverage](Printer-coverage.csv)
+**[Full feature list](#features)** · [New in 0.8.1](#new-in-081) · [All 428 profile controls](#all-428-profile-controls) · [Printer coverage](Printer-coverage.csv)
+
+### New in 0.8.1
+
+- **Easy-release supports** for AD5X PLA with a 0.4 mm nozzle. In Profiles, choose **Easy-release hollow trees** to enable slim trees with one wall, a 0.24 mm contact gap and two rectilinear top interface layers. The preset starts on the bed and covers critical regions. Check overhangs and first-layer clearance in Preview. [See all 35 saved settings](ui/easy-trees.json).
+- **Support preview** shows the closest estimated gap between support bases and parts. Adjust base clearance and re-slice when needed. Removable brims can touch.
+- **AD5X defaults** include 15% grid infill. Live IFS status, backup spool matches and starred queue items are also included in this release. See [the 0.7.1 changes](#new-in-071).
+
+
+- **Design & slice** brings 13 Workshop templates to the same plate as sketches, solids and threads. Click a category to enter dimensions and rotate the preview in a pop-up. Choose Add to plate when ready. Trays includes partial dividers, labels and retention clips. Jigs & fixtures has a Full jig options button for the detailed editors. Right-click a tray, organizer or enclosure to make a fitted lid. Regenerate the lid after changing the box.
+- **Workshop CAD** opens the full editor. The category menus also open specific tools, including hinges, removable bins, drilling templates and component cutouts. Add parts to the active plate or choose a new plate. Right-click a solid to edit it in Advanced tools and apply the result in place. Converting a native shape replaces its original controls. Save the plates and editable parts together as a .brutal file. The advanced view uses an AD5X reference bed. The active printer profile sets the actual plate limits.
+- The offline Workshop tools build on [AD5X Design by OrryZA1](https://github.com/OrryZA1/CrealityPrint-AD5X-Community/tree/820d4226aa95fb45205bd84e8639f27bda3da673/design) and [Sculpo by jwapps-app](https://github.com/jwapps-app/sculpo).
+- **My profiles** saves and searches printer, nozzle size and material, filament brand, product, base settings, overrides and calibration notes. Material labels document your setup. Choose the actual base filament and tune settings before saving.
+- **Export** offers 3MF, binary and text STL, aligned STL sets, AMF, OBJ, PLY, OFF, GLB, glTF, faceted STEP and SVG or DXF cross sections. Save native projects as .brutal. Preview exports sliced 3MF and G-code.
+- **Printer coverage** includes 47 FlashForge machine and nozzle profiles across 13 model families. Only AD5X supports direct print submission. Profile tests are digital.
+- **Settings > App updates** is optional and disabled by default. Signed Windows releases can install on exit. Manual checks contact GitHub. The local workflow remains available offline.
+- [Attribution and modifications](workshop/NOTICE.md) and [community runtime](community/README.md).
 
 ### Help improve Brutal Slicer
 
@@ -42,7 +58,7 @@ If the printer doesn't appear, enter its local IPv4 address and serial number ma
 
 ## Features
 
-This list covers Brutal Slicer from its first Windows preview through **0.7.1**. The [Windows download](https://github.com/kaimeowkai/BrutalSlicer/releases/tag/v0.7.0) is **0.7.0**. The additions under **New in 0.7.1** are in the local preview and have not been released yet.
+This list covers Brutal Slicer through **0.8.1**. See [New in 0.8.1](#new-in-081) for easy-release supports, integrated Workshop CAD, material profiles and export options.
 
 [New in 0.7.1](#new-in-071) · [Printer connectivity and controls](#printer-connectivity-and-controls) · [Built-in CAD and modeling](#built-in-cad-and-modeling) · [Threads and matching hardware](#threads-and-matching-hardware) · [Projects and recovery](#projects-and-recovery)
 
@@ -189,7 +205,7 @@ This list covers Brutal Slicer from its first Windows preview through **0.7.1**.
 - **Advanced slicing** — OrcaSlicer handles adaptive layer heights, per-object and height-range overrides, advanced painting, custom G-code, transition matrices, sequential order, tower placement and non-PLA tuning.
 - **Advanced calibration** — The OrcaSlicer workflow includes temperature, flow, pressure advance, retraction, maximum volumetric speed, cornering and surface-artifact tests. Separate shortcuts target installed Bambu Studio, Flash Studio and FlashPrint.
 
-## All 427 profile controls
+## All 428 profile controls
 
 Expand a category to see the control names, units and search keys. In Brutal Slicer, press **Ctrl+K** and type a key to find the setting. Availability depends on the printer, nozzle, filament and other enabled settings.
 
@@ -681,7 +697,7 @@ Expand a category to see the control names, units and search keys. In Brutal Sli
 </details>
 
 <details>
-<summary><strong>Support</strong> (44)</summary>
+<summary><strong>Support</strong> (45)</summary>
 
 | Control | Profile | Unit | Search key |
 | --- | --- | --- | --- |
@@ -719,6 +735,7 @@ Expand a category to see the control names, units and search keys. In Brutal Sli
 | Threshold angle | Process | ° | `support_threshold_angle` |
 | Threshold overlap | Process | mm or % | `support_threshold_overlap` |
 | Tip Diameter | Process | mm | `tree_support_tip_diameter` |
+| Top interface layers | Process | layers | `support_interface_top_layers` |
 | Top interface spacing | Process | mm | `support_interface_spacing` |
 | Top Z distance | Process | mm | `support_top_z_distance` |
 | Tree support branch angle | Process | ° | `tree_support_branch_angle` |
@@ -801,7 +818,7 @@ The extra [576 bed-face slices](AD5X-Face-Tests.csv) and [324 batch slices](AD5X
 
 ## Offline coverage
 
-The searchable report covers 333 workflows, 1,382 distinct configuration keys, 1,209 machine and nozzle entries and 3,134 four-color PLA trials. Profiles exposes 427 configurable keys. Some settings are conditional. The tests use a pinned OrcaSlicer 2.5.4 engine, simulated devices and local fixtures. All 630 AD5X trials passed. The mixed Bambu and Creator 5 trials recorded 445 incompatible temperature combinations and three rejected nozzle assignments. All 336 same-preset tests passed. See the [validation notes](Validation.md) for the separate paired flush experiment.
+The searchable report covers 333 workflows, 1,382 distinct configuration keys, 1,209 machine and nozzle entries and 3,134 four-color PLA trials. Profiles exposes 428 configurable keys. Some settings are conditional. The tests use a pinned OrcaSlicer 2.5.4 engine, simulated devices and local fixtures. All 630 AD5X trials passed. The mixed Bambu and Creator 5 trials recorded 445 incompatible temperature combinations and three rejected nozzle assignments. All 336 same-preset tests passed. See the [validation notes](Validation.md) for the separate paired flush experiment.
 
 The profile library contains 1,201 Orca machine/nozzle entries and eight Bambu handoff entries. Of 1,125 earlier offline test slices, 1,075 passed across 423 distinct model strings. The reader rechecked those 1,075 fixtures. Extra Creator 5 series 0.25 mm tests require matching local Flash Studio presets. The app does not distribute those manufacturer files.
 
@@ -811,6 +828,6 @@ Direct uploads remain scoped to the AD5X workflow. Bambu and other exported jobs
 
 ## Distribution
 
-The [Windows preview](https://github.com/kaimeowkai/BrutalSlicer/releases/tag/v0.7.0) bundles the unmodified [OrcaSlicer 2.5.4 portable engine](https://github.com/OrcaSlicer/OrcaSlicer/releases/tag/v2.5.4). Its [corresponding source](https://github.com/OrcaSlicer/OrcaSlicer/tree/v2.5.4) and the [third-party notices](Notices) are available separately. Live device data, pairing details, camera feeds, and personal models are excluded.
+The [Windows preview](https://github.com/kaimeowkai/BrutalSlicer/releases/tag/v0.8.1) bundles the unmodified [OrcaSlicer 2.5.4 portable engine](https://github.com/OrcaSlicer/OrcaSlicer/releases/tag/v2.5.4). Its [corresponding source](https://github.com/OrcaSlicer/OrcaSlicer/tree/v2.5.4) and the [third-party notices](Notices) are available separately. Live device data, pairing details, camera feeds, and personal models are excluded.
 
 The packaged presets and setting definitions derive from [OrcaSlicer 2.5.4](https://github.com/OrcaSlicer/OrcaSlicer/tree/v2.5.4) under its included AGPL license. Software and documentation from [Bambu Studio](https://github.com/bambulab/BambuStudio/tree/e80c5de18619d4a242c687fe2684c53fe4501ed9) informed the compatibility comparison. No Flash Studio binary or Bambu networking plugin is included.
