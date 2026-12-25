@@ -1,0 +1,1 @@
+{"private":true,"type":"module","dependencies":{"esbuild":"0.25.12","fflate":"0.8.2","occt-import-js":"0.0.23","three":"0.180.0"},"scripts":{"bundle":"esbuild formats.js --bundle --minify --outfile=obj/assets/formats.js --legal-comments=inline"}}

@@ -1,0 +1,65 @@
+[data-do="orca"],[data-do="edit"],[data-do="folder"],#openMod,#updatesOpen,.workshopByline,.designFoot{display:none!important}
+html,body{min-width:0!important;width:100%!important;overflow-x:hidden!important}
+body header{position:sticky;top:0;height:60px;padding:0 14px;gap:6px;z-index:30}
+body header .brand{font-size:15px;gap:4px}
+header>.row{gap:5px}
+header>.row button{font-size:0;gap:0;min-width:38px;padding:8px}
+header>.row button svg{width:20px;height:20px;margin:0}
+header>.row #guideOpen{font-size:17px}
+body header nav{position:fixed;inset:auto 0 0;width:100%;display:grid;grid-template-columns:repeat(5,1fr);gap:0;min-height:64px;background:var(--tile);border-top:1px solid var(--line);z-index:99}
+body header{backdrop-filter:none!important;transform:none!important;filter:none!important}
+body header nav button{flex-direction:column;gap:4px;font-size:11px;padding:8px 1px;min-width:0;height:62px;border-radius:0}
+body header nav button svg{width:19px;height:19px;margin:0}
+#count{display:none}body main{width:100%!important;max-width:100%;padding:15px 14px 98px;margin:0}
+body main>section{min-width:0!important;width:100%!important;height:auto!important}
+#toast{bottom:82px;max-width:90vw}#localJob:not([hidden]){position:fixed;bottom:68px;left:8px;right:8px;width:auto;z-index:80}
+dialog{max-width:96vw!important;max-height:90dvh!important;min-width:0!important;overflow:auto!important}
+body dialog .row{flex-wrap:wrap}button{touch-action:manipulation}input,select,textarea{max-width:100%;min-width:0}
+body #guide{padding:0;border:1px solid var(--line);border-radius:23px;background:var(--tile);width:min(426px,93vw);box-shadow:0 24px 80px #0009}
+#guide::backdrop{background:#070a0fe6}
+#guide .intro{background:radial-gradient(ellipse at 60% 85%,#34414d77,transparent 67%),linear-gradient(125deg,#222831,#11161d);position:relative;padding:14px 20px}
+#guide .intro img{display:block;height:min(23dvh,178px);margin:6px auto;object-fit:contain}
+#guide .stat{font-size:12px;color:var(--a);letter-spacing:1.5px;font-weight:700}
+#guide .stat button{background:none;border:none;padding:0 4px;color:#d4d8df}
+#guide .copy{padding:22px}
+#guide h2{font:750 25px/1.16 var(--font),sans-serif;margin:18px 0 13px}
+#guide p{font-size:15px;line-height:1.55;color:#c2c8d2;margin:10px 0}
+#guide b{color:var(--ink)}#guide .row{margin-top:22px}#guide .primary{flex:1;min-height:46px}
+#guide .steps{display:flex;gap:6px}#guide .steps i{background:var(--line);height:4px;flex:1;border-radius:4px}#guide .steps .done{background:var(--a)}
+@media(max-width:980px){
+ .title,.stat,.row,.plate,.entry,.queueFilter,.designHead,.profileGrid,.deskHead,.deskFoot,.host,.tabs,.workshopBar{flex-wrap:wrap!important;gap:8px}
+ .title h1{font-size:25px;margin:4px 0}body button{padding:0 10px;font-size:13px}
+ #cards,#otherHosts,#catalogLayout,.sliceBench,.bench,.profileGrid,.queueFilter,.sketchLayout,.stockPair,.controls,.settings,.dialogGrid{display:grid!important;grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto!important;min-width:0!important;height:auto!important;gap:12px!important}
+ #cards>*{min-width:0!important;width:100%}#cards .setup{gap:10px;padding:12px}#cards .setup img{max-width:30%}#cards .setup p{font-size:13px}
+ #cards .setup h3{font-size:16px}#cards .setup button{min-height:38px}
+ #design .designHead{display:flex;align-items:center;height:auto;padding:0;margin-bottom:8px}
+ #design .designHead>.row:last-child,#plateTools,#materialBadge,.workshopBar{max-width:100%;display:flex;flex-wrap:nowrap!important;overflow:auto!important;height:auto;flex-shrink:0}
+ #plateTools{padding:6px 0 10px}#design .designHead>.row:last-child>*{flex:none}#loadPart{order:-2}#savePart{order:-1}
+ body #design .bench,body #preview .sliceBench{grid-template-areas:none!important;overflow:visible!important}
+ .bench>*,.sliceBench>*,#catalogLayout>*{width:100%!important;min-width:0!important;grid-area:auto!important;height:auto!important;max-height:none!important}
+ #design #viewport,#preview #sheet{height:43dvh!important;min-height:260px!important;order:-3;touch-action:none;overflow:hidden}
+ .bench #nativeInspector{order:-2;overflow:visible;display:flex;flex-direction:column}
+ #nativeInspector .dock{position:static;flex-wrap:wrap;display:flex;padding:10px 0}
+ #parts{max-height:220px}#modelRows{max-height:200px}#catalogLayout .profileBody,#catalogLayout .well{min-width:0;overflow:auto}
+ .title>.row{max-width:100%}#library .title button{white-space:normal}#plateTools>*{flex:none}
+ #workshopFrame{width:100%;height:calc(90dvh - 74px)}.workshopIdentity,#workshopInfo{display:none}
+ dialog{padding:14px}dialog .row>*{min-width:0}#body,dialog .deskBody{overflow:auto}
+ .plate{overflow:auto}.plate>div{min-width:0}body main .bin{min-height:0}
+}
+body header nav{top:auto!important;height:64px!important}html,body{overflow-x:clip!important}body header{position:sticky!important}
+#sendToEditor,[data-do="editJob"]{display:none!important}
+header #finderOpen{display:none}
+body header>.row button[data-do="options"]{font-size:13px;padding:0 10px}
+#design #partName{width:100%!important;min-width:180px;max-width:80vw}
+#design .designHead>.row:first-child{width:100%}
+body header .brand span{display:inline!important;font-size:14px}
+#guide .intro img{height:min(21dvh,174px)}
+#preview>.title>.grow,#preview>.title>.row{flex-basis:100%;min-width:0}
+#preview #viewTitle{font-size:18px}
+#preview .title .row button{font-size:12px;padding:0 8px}
+#pathHelp{display:none}
+#preview .bin #range+.row{flex-wrap:nowrap!important}
+#preview .bin #range+.row>*{width:auto;flex:1}
+#guideCredits{margin-top:9px;font-size:12px;line-height:1.6;color:var(--grey)}
+#guideCredits summary{padding:7px 0}
+#guideCredits pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:11px;max-height:200px;overflow-y:auto}

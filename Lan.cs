@@ -25,7 +25,7 @@ static class Lan {
   socket.Client.SetSocketOption(SocketOptionLevel.Socket,SocketOptionName.ReuseAddress,true);
   socket.Client.Bind(new IPEndPoint(IPAddress.Any,18007));
   var targets=new HashSet<IPAddress>{IPAddress.Broadcast};
-  foreach(var net in NetworkInterface.GetAllNetworkInterfaces().Where(n=>n.OperationalStatus==OperationalStatus.Up&&n.GetIPProperties().GatewayAddresses.Count>0))
+  foreach(var net in NetworkInterface.GetAllNetworkInterfaces().Where(n=>n.OperationalStatus==OperationalStatus.Up&&(OperatingSystem.IsAndroid()||n.GetIPProperties().GatewayAddresses.Count>0)))
    foreach(var ip in net.GetIPProperties().UnicastAddresses.Where(a=>Local(a.Address.ToString()))) {
     var bytes=ip.Address.GetAddressBytes();var mask=ip.IPv4Mask.GetAddressBytes();
     for(int i=0;i<4;i++)bytes[i]|=(byte)~mask[i];targets.Add(new IPAddress(bytes));

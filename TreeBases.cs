@@ -9,10 +9,26 @@ partial class Studio {
   using var source=typeof(Studio).Assembly.GetManifestResourceStream("EasyTrees.json")!;
   return JsonNode.Parse(source)!.AsObject();
  });
+ // Support geometry is independent of the filament's temperature/flow preset.
+ static bool QuickTrees(JsonNode? project,bool selected)=>
+  selected && Plate.IsAD5X(project.Str("printer_model")) && project.Yes("enable_support")
+  && Scalar(project?["nozzle_diameter"],0)==.4;
  static void ContourTrees(ProcessStartInfo engine, bool manual=false){
   foreach(var (key,node) in EasyTrees.Value){
    string value=key=="support_type" && manual ? "tree(manual)" : node!.ToString();
    engine.ArgumentList.Add("--"+key.Replace('_','-')+"="+value);
+  }
+ }
+
+ static void CheckQuickTrees(string path,bool manual){
+  using var zip=System.IO.Compression.ZipFile.OpenRead(path);
+  using var stream=zip.GetEntry("Metadata/project_settings.config")?.Open()
+   ??throw new InvalidDataException("Missing support settings in sliced project.");
+  var settings=JsonNode.Parse(stream)!.AsObject();
+  foreach(var (key,value) in EasyTrees.Value){
+   string expected=manual&&key=="support_type"?"tree(manual)":value!.ToString();
+   if(!settings.Yes("enable_support")||First(settings[key])!=expected)
+    throw new InvalidDataException($"Easy-release setting {key} was not applied. Slice held outside the queue.");
   }
  }
 

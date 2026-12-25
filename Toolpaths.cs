@@ -31,7 +31,7 @@ partial class Studio {
   ushort Quant(double d)=> (ushort)Math.Clamp(Math.Round(d/step),0,65535);
   void Line(double a,double b,double c,double d){
    if(!double.IsFinite(a+b+c+d)||a==c&&b==d||Math.Min(a,c)<ox||Math.Max(a,c)>ox+65535*step||Math.Min(b,d)<oy||Math.Max(b,d)>oy+65535*step)return;
-   if(summaryOnly){total++;return;}
+   if(summaryOnly){CheckFrontStroke(a,b,c,d);total++;return;}
    if(steps==1)feet?.Add(a,b,c,d,w);
    if(total>=60000000)throw new Exception("This preview exceeds 60 million segments. Split the project into plates.");
    if(used>=pack.Length)Flush();

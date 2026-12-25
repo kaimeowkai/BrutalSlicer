@@ -62,6 +62,8 @@ record Plate(string path,string hash,string name,string image,string nozzle,stri
   var tools=p.Elements("filament").Select(e=>new Tool((int)e.Attribute("id")!-1,(string?)e.Attribute("type")??"",(string?)e.Attribute("color")??"",(double?)e.Attribute("used_g")??0,Group(e),Extruder(e),double.TryParse((string?)e.Attribute("nozzle_diameter"),NumberStyles.Float,CultureInfo.InvariantCulture,out var dia)&&dia>0&&dia<=5?dia:0,Value(e,"filament_settings_id"),Numeric(e,"nozzle_temperature"),Numeric(e,"filament_flow_ratio"),Numeric(e,"filament_max_volumetric_speed"),double.TryParse(Value(e,"filament_cost"),NumberStyles.Float,CultureInfo.InvariantCulture,out var kg)&&kg>=0&&kg<=100000?kg:-1)).Where(t=>double.IsFinite(t.grams)&&t.grams>0).ToArray();
   if(tools.Length<1||tools.Length>(isAD5X?4:64)||tools.Any(t=>t.id<0||t.id>=(isAD5X?4:64)||string.IsNullOrEmpty(t.type))||tools.Select(t=>t.id).Distinct().Count()!=tools.Length)throw new Exception("Invalid or missing tool assignments. Re-export the plate.");
   var warnings=p.Elements("warning").Select(e=>((string?)e.Attribute("msg")??"Review warnings in OrcaSlicer").Replace('_',' ')).ToArray();
+  if(isAD5X&&Studio.FrontStart(j.Str("machine_start_gcode"))!=j.Str("machine_start_gcode"))
+   warnings=[..warnings,"Older purge line location. Use Quick Slice on the original project to move the line to the front."];
   if(isAD5X&&tools.Length>1&&j.Str("enable_prime_tower")=="0")warnings=[..warnings,"No prime tower. IFS still purges. Check color bleed and underextrusion on a test print first."];
   if(path.StartsWith(Path.Combine(AppContext.BaseDirectory,"Local","Slices")+Path.DirectorySeparatorChar,StringComparison.OrdinalIgnoreCase)&&File.Exists(path+".log")){
    warnings=warnings.Concat(File.ReadLines(path+".log").Where(l=>l.Contains("warning:",StringComparison.OrdinalIgnoreCase)).Take(8)).ToArray();
@@ -92,6 +94,8 @@ record Plate(string path,string hash,string name,string image,string nozzle,stri
   if(req.Str("slotSignature")!=Lan.Signature(d))throw new Exception("IFS information changed. Refresh and review.");
   using var file=File.OpenRead(path);
   if(Convert.ToHexString(await SHA256.HashDataAsync(file))!=hash)throw new Exception("The file changed. Add it to the queue again.");
+  file.Position=0;
+  Studio.CheckFrontPath(this,file);
   file.Position=0;
   string safe=UploadName();
   using var body=new MultipartFormDataContent();
