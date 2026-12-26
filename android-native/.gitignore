@@ -1,0 +1,11 @@
+.gradle/
+.kotlin/
+build/
+local.properties
+src/main/jniLibs/
+src/main/assets/resources.zip
+src/main/assets/easy-trees.json
+src/main/assets/LICENSE.txt
+dist/
+vendor/
+src/main/assets/settings_layout.json

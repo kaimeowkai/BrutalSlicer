@@ -1,0 +1,9 @@
+# Third-party software and changes
+
+Brutal Slicer Android native preview, modified 2026-12-25. The combined application is distributed under the GNU Affero General Public License v3. See LICENSE. Preserve upstream attributions, licensing and source availability when redistributing.
+
+The Compose editor, native bindings, profile data and libraries are based on [OrcaSlicer Android v0.2.16-preview](https://github.com/LucasCoraca/orcaslicer-android/tree/v0.2.16-preview) by LucasCoraca and contributors, incorporating work from OrcaSlicer, Bambu Studio, PrusaSlicer and Slic3r. This is an independent adaptation. The source bundle includes the upstream port archive in upstream/src.zip. It contains the mobile source, patches, dependency scripts and pinned fetch instructions. Additional dependencies and the base OrcaSlicer checkout are fetched during an engine build.
+
+The preview uses prebuilt native libraries from the [upstream release](https://github.com/LucasCoraca/orcaslicer-android/releases/tag/v0.2.16-preview) for both architectures. No upstream APK is installed. For an independent native build extract upstream/src.zip on Linux and follow the [engine build instructions](https://github.com/LucasCoraca/orcaslicer-android/blob/v0.2.16-preview/README.md) in its README, including fetch-sources.sh and mobile/build-mobile.sh for arm64-v8a and x86_64. To use the resulting binaries, replace the corresponding extracted libraries in src/main/jniLibs after preparation and before Gradle assembly.
+
+prepare.py records the editor and resource changes including the native app routes, offline startup, support controls, palette, queue, disabled web extensions, AD5X presets and front prime strip. The custom Compose UI, LAN client, plate review and app initialization live in src/main/java/brutal. Gradle dependencies include AndroidX, Kotlin coroutines and AndroidSVG. Refer to build.gradle and upstream source for the dependency versions and individual licenses.
