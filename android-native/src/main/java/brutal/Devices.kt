@@ -40,7 +40,7 @@ import java.util.UUID
         var edit by remember{mutableStateOf(false)}
         fun run(work:suspend ()->Unit){
             if(busy)return
-            busy=true;status="Checkingâ€¦"
+            busy=true;status="Checking…"
             scope.launch{
                 try{work()}catch(e:Exception){status=e.message?:"No local reply. Check Wi-Fi and LAN Only."}
                 finally{busy=false}
@@ -56,9 +56,9 @@ import java.util.UUID
         if(connected==null||edit){
             Panel{
                 Label("LAN ONLY")
-                Hint("On your printer, enable Settings â†’ Network â†’ Network Mode â†’ LAN Only. Use the Printer ID shown there.")
+                Hint("On your printer, enable Settings → Network → Network Mode → LAN Only. Use the Printer ID shown there.")
                 Secondary("Find printers"){run{matches=withContext(Dispatchers.IO){discover()};status=if(matches.isEmpty())"No response. Try manual pairing." else "Choose a printer"}}
-                matches.forEach{p->TextButton(onClick={ip=p.ip;serial=p.serial;code=""}){Text(p.ip+" Â· â€¦"+p.serial.takeLast(6))}}
+                matches.forEach{p->TextButton(onClick={ip=p.ip;serial=p.serial;code=""}){Text(p.ip+" · …"+p.serial.takeLast(6))}}
                 OutlinedTextField(ip,{ip=it.trim()},label={Text("IP address")},singleLine=true,modifier=Modifier.fillMaxWidth())
                 OutlinedTextField(serial,{serial=it.trim()},label={Text("Serial number")},singleLine=true,modifier=Modifier.fillMaxWidth())
                 OutlinedTextField(code,{code=it.trim()},visualTransformation=PasswordVisualTransformation(),label={Text("LAN Printer ID")},singleLine=true,modifier=Modifier.fillMaxWidth())
@@ -76,13 +76,19 @@ import java.util.UUID
                 reply=withContext(Dispatchers.IO){if(action.isNotEmpty()){connected.control(action);delay(900)};connected.detail()}
                 status="Status refreshed"
             }}
+            LaunchedEffect(connected){if(reply==null)refresh()}
             Panel{
-                Label("PRINTER 0"+(index+1)+"    /    "+connected.ip)
+                Text(connected.ip,color=subtle)
                 reply?.let {d->
                     Head(d.optString("status").replaceFirstChar{it.uppercase()})
-                    Hint("Nozzle "+d.optString("rightTemp")+" Â°C   Â·   Bed "+d.optString("platTemp")+" Â°C")
-                    if(d.optString("printFileName").isNotBlank())Text(d.optString("printFileName")+"  "+d.optString("printProgress")+"%")
-                    for(slot in d.slots())Hint("Slot "+slot.optString("slotId")+"   "+slot.optString("materialName")+"   "+slot.optString("materialColor"))
+                    fun reading(key:String)=d.optDouble(key).takeIf{it.isFinite()}?.let{"%.1f".format(it)}?:"—"
+                    Hint("Nozzle "+reading("rightTemp")+" °C   ·   Bed "+reading("platTemp")+" °C")
+                    if(d.optString("printFileName").isNotBlank())Text(d.optString("printFileName")+"  "+reading("printProgress")+"%")
+                    Hint("Targets   "+reading("rightTargetTemp")+" °C   ·   "+reading("platTargetTemp")+" °C")
+                    if(d.has("printLayer"))Hint("Layer "+d.optString("printLayer")+" / "+d.optString("targetPrintLayer"))
+                    if(d.has("lightStatus"))Hint("Light   "+d.optString("lightStatus"))
+                    if(d.optString("errorCode") !in listOf("","0","00000000"))Text("Fault "+d.optString("errorCode"),color=accent)
+                    SlotStatus(d)
                     var watch by remember{mutableStateOf(false)}
                     Secondary(if(watch)"Close camera" else "View camera"){watch=!watch}
                     if(watch)Camera(connected)
@@ -141,13 +147,7 @@ import java.util.UUID
     if(busy)LinearProgressIndicator(Modifier.fillMaxWidth())
     if(problem.isNotBlank())Text(problem,color=accent)
     selected?.let{plate->Review(plate){saving=plate.file;export.launch(plate.file.name)}}
-    Label("ON THIS PHONE   /   "+files.size)
-    if(files.isEmpty())Hint("Slice a plate and choose Add to queue in the editor.")
-    files.forEach{file->Panel{
-        Text(file.name)
-        Hint("%.2f MB".format(file.length()/1000000.0))
-        Secondary("Review plate"){task{selected=null;selected=withContext(Dispatchers.IO){readPlate(file)}}}
-    }}
+    Production(files){file->task{selected=null;selected=withContext(Dispatchers.IO){readPlate(file)}}}
 }
 @Composable fun Review(plate:Plate,save:()->Unit)=key(plate.file){
     val ctx=LocalContext.current
@@ -158,36 +158,54 @@ import java.util.UUID
     var accepted by remember{mutableStateOf(false)}
     var pending by remember{mutableStateOf<Boolean?>(null)}
     var clear by remember{mutableStateOf(false)}
+    var level by remember{mutableStateOf(false)}
+    var lapse by remember{mutableStateOf(false)}
     val scope=rememberCoroutineScope()
     val index=ctx.getSharedPreferences("lan",0).getInt("picked",0)
     Panel{
         Label("REVIEW   /   "+plate.machine)
         Text(plate.file.name)
         plate.image?.let{b->remember(b){BitmapFactory.decodeByteArray(b,0,b.size)}?.let{Image(it.asImageBitmap(),"Plate preview",Modifier.fillMaxWidth().height(150.dp))}}
-        Hint("Nozzle "+plate.nozzle+" mm   Â·   "+plate.seconds/60+" min")
-        plate.tools.forEach{Hint(it.material+"    "+it.color+"   Â·   %.2f g".format(it.grams))}
+        Hint("Nozzle "+plate.nozzle+" mm   ·   "+plate.seconds/60+" min")
+        plate.tools.forEach{Hint(it.material+"    "+it.color+"   ·   %.2f g".format(it.grams))}
         Secondary("Save 3MF to phone",save)
         for(issue in plate.issues)Text(issue,color=accent)
         if(plate.issues.isEmpty()&&!accepted && !Routes.transferring){
             Secondary("Check AD5X 0"+(index+1)+" & spools"){
                 printer=null;slots=emptyList();clear=false;ids.indices.forEach{ids[it]=0}
                 scope.launch{
-                    message="Checking printerâ€¦"
+                    message="Checking printer…"
                     try{
                         val (p,d)=withContext(Dispatchers.IO){val p=paired(ctx,index)?:error("Pair this AD5X in Printers first.");p to p.detail()}
                         require(d.optString("status")=="ready"){"Printer is not ready."}
-                        slots=d.slots();printer=p;message=p.ip+"   Â·   "+d.optString("name")+"   Â·   â€¦"+p.serial.takeLast(5)
+                        slots=d.slots();printer=p;message=p.ip+"   ·   "+d.optString("name")+"   ·   …"+p.serial.takeLast(5)
                     }catch(e:Exception){message=e.message?:"No reply"}
                 }
             }
             if(printer!=null){
+                TextButton(onClick={
+                    clear=false
+                    ids.indices.forEach{ids[it]=0}
+                    for((i,tool) in plate.tools.withIndex()){
+                        val match=slots.singleOrNull{it.optString("materialName").equals(tool.material,true)&&
+                            sameColor(it.optString("materialColor"),tool.color)}
+                        if(match!=null && match.optInt("slotId") !in ids)ids[i]=match.optInt("slotId")
+                    }
+                }){Text("Match exact colors")}
                 for((i,tool) in plate.tools.withIndex()){
                     Text("Choose spool for "+tool.material+" "+tool.color)
                     for(s in slots.filter{it.optString("materialName").equals(tool.material,true)}){
                         val id=s.getInt("slotId")
-                        FilterChip(selected=ids[i]==id,onClick={ids[i]=id;clear=false},label={Text("Slot "+id+" Â· "+s.optString("materialColor"))})
+                        FilterChip(selected=ids[i]==id,enabled=ids[i]==id || id !in ids,onClick={ids[i]=if(ids[i]==id)0 else id;clear=false},label={Text("Slot "+id+" · "+s.optString("materialColor"))})
                     }
                 }
+                for(id in ids.filter{it>0}){
+                    val active=slots.first{it.optInt("slotId")==id}
+                    val backups=slots.filter{it.optInt("slotId") !in ids && matchesSpool(active,it)}
+                    if(backups.isNotEmpty())Hint("Slot "+id+" backup matches   "+backups.joinToString{it.optString("slotId")})
+                }
+                Row(verticalAlignment=Alignment.CenterVertically){Checkbox(level,{level=it});Text("Level before printing")}
+                Row(verticalAlignment=Alignment.CenterVertically){Checkbox(lapse,{lapse=it});Text("Time-lapse if supported")}
                 Row(verticalAlignment=Alignment.CenterVertically){Checkbox(clear,{clear=it});Text("Bed clear, nozzle and spool mapping checked")}
                 if(0 !in ids &&clear){
                     Action("Send & print"){pending=true}
@@ -197,7 +215,7 @@ import java.util.UUID
         }
         Hint(message)
         pending?.let{start->
-            AlertDialog(onDismissRequest={pending=null},title={Text(if(start)"Start this print?" else "Upload only?")},text={Text(plate.file.name+"\n"+message+"\nSlots "+ids.joinToString())},
+            AlertDialog(onDismissRequest={pending=null},title={Text(if(start)"Start this print?" else "Upload only?")},text={Text(plate.file.name+"\n"+message+"\nSlots "+ids.joinToString()+(if(start)"\nLeveling "+(if(level)"on" else "off")+" · Time-lapse "+(if(lapse)"on" else "off") else ""))},
                 dismissButton={TextButton(onClick={pending=null}){Text("Back")}},confirmButton={TextButton(onClick={
                     pending=null
                     if(!Routes.transferring){
@@ -205,15 +223,17 @@ import java.util.UUID
                         val p=printer!!;val mapping=ids.toList()
                         Routes.transferScope.launch{
                             try{
-                                withContext(Dispatchers.IO){p.send(plate,slots,mapping,start)}
-                                accepted=true;Routes.note="Printer accepted the transfer. Check its screen.";message=Routes.note
+                                withContext(Dispatchers.IO){p.send(plate,slots,mapping,start,level,lapse)}
+                                accepted=true
+                                runCatching { recordTransfer(ctx.applicationContext,plate,index,start) }
+                                Routes.note="Printer accepted the transfer. Check its screen.";message=Routes.note
                             }catch(e:Exception){message=(e.message?:"Transfer interrupted")+". Check the printer before retrying.";Routes.note=message}
                             finally{Routes.transferring=false}
                         }
                     }
                 }){Text("Confirm")}})
         }
-        if(Routes.transferring)Text("Transferringâ€¦ keep the app open.")
+        if(Routes.transferring)Text("Transferring… keep the app open.")
     }
 }
 @Composable private fun Camera(p:Printer){
@@ -263,3 +283,39 @@ import java.util.UUID
     else frame?.let{Image(it.asImageBitmap(),"Live printer camera",Modifier.fillMaxWidth())}?:Hint("Connecting to camera…")
 }
 
+
+private fun sameColor(a:String,b:String):Boolean {
+    val x=a.trim().removePrefix("#")
+    val y=b.trim().removePrefix("#")
+    return x.matches(Regex("[0-9A-Fa-f]{6}([0-9A-Fa-f]{2})?")) && x.equals(y,true)
+}
+private fun matchesSpool(a:JSONObject,b:JSONObject)=a.optString("materialName").isNotBlank() &&
+    a.optString("materialName").equals(b.optString("materialName"),true) &&
+    sameColor(a.optString("materialColor"),b.optString("materialColor"))
+
+@Composable private fun SlotStatus(d:JSONObject){
+    val station=d.optJSONObject("matlStationInfo")?:d.optJSONObject("MatlStationInfo")?:return
+    val list=station.optJSONArray("slotInfos")?:station.optJSONArray("SlotInfos")?:return
+    for(id in 1..4){
+        val slot=(0 until list.length()).mapNotNull{list.optJSONObject(it)}.find{it.optInt("slotId")==id}
+        val state=when {
+            slot==null->"Unknown"
+            station.optInt("currentLoadSlot")==id->"Changing"
+            slot.optString("hasFilament") in listOf("false","0")->"Empty"
+            slot.optString("hasFilament") !in listOf("true","1")->"Unknown"
+            station.optInt("currentSlot")!=id->"Available"
+            d.optString("hasRightFilament") !in listOf("true","1")->"Selected"
+            d.optString("status")=="printing"->"In use"
+            else->"Loaded"
+        }
+        val color=slot?.optString("materialColor").orEmpty()
+        Row(verticalAlignment=Alignment.CenterVertically){
+            if(sameColor(color,color)){
+                val swatch=androidx.compose.ui.graphics.Color(android.graphics.Color.parseColor("#"+color.trim().removePrefix("#").take(6)))
+                Box(Modifier.size(14.dp).background(swatch).border(1.dp,subtle))
+                Spacer(Modifier.width(8.dp))
+            }
+            Hint("Slot "+id+" · "+state+(if(state=="Empty" || slot==null)"" else "   "+slot.optString("materialName")+" "+color))
+        }
+    }
+}

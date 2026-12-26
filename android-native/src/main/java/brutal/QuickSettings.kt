@@ -13,6 +13,28 @@ import org.orcaport.mobile.*
 import org.orcaport.mobile.engine.jobj
 
 @Composable fun QuickSettings(app:AppState){
+    if (app.tab==MainTab.Prepare && !app.assembleView && (app.project.optJSONArray("selection")?.length() ?: 0)>0 &&
+        app.gizmo in listOf(null,"Scale","Rotate","Move") && !(org.orcaport.mobile.ui.isCompact() && app.sidebarCollapsed==false)){
+        SelectionTools(app)
+        return
+    }
+    if (app.tab==MainTab.Preview) {
+        var options by remember { mutableStateOf(false) }
+        Row(Modifier.fillMaxWidth().height(44.dp).background(Color(0xff191c21)),
+            verticalAlignment=Alignment.CenterVertically, horizontalArrangement=Arrangement.SpaceBetween) {
+            org.orcaport.mobile.prepare.SectionViewButton(app)
+            LayerTools(app)
+            Box {
+                TextButton(onClick={options=true}) { Text("View ▾",color=Color.White) }
+                org.orcaport.mobile.prepare.CanvasMenu(app,true,options){options=false}
+            }
+            if(app.viewOptions.optBoolean("show_canvas_zoom_button",true)){
+                TextButton(onClick={org.orcaport.mobile.engine.Native.vpZoomTo("plate");app.redraw()}){Text("Fit",color=Color.White)}
+            }
+            TextButton(onClick={app.tab=MainTab.Prepare}){Text("Edit",color=orange)}
+        }
+        return
+    }
     val scope=rememberCoroutineScope()
     var values by remember{mutableStateOf<JSONObject?>(null)}
     var busy by remember{mutableStateOf(false)}
@@ -43,3 +65,4 @@ import org.orcaport.mobile.engine.jobj
         }
     }
 }
+

@@ -10,8 +10,8 @@ android {
   applicationId 'com.brutalgamestudios.brutalslicer.nativepreview'
   minSdk 28
   targetSdk 36
-  versionCode 20001
-  versionName '2.0.0-alpha1'
+  versionCode 20003
+  versionName '2.0.0-alpha3'
  }
  compileOptions {
   sourceCompatibility JavaVersion.VERSION_17

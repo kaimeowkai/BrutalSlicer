@@ -19,7 +19,7 @@ fun File.digest():String {
     }
     return sha.digest().joinToString(""){"%02x".format(it)}
 }
-fun readPlate(file:File):Plate=ZipFile(file).use { z ->
+fun readPlate(file:File,summaryOnly:Boolean=false):Plate=ZipFile(file).use { z ->
     fun data(name:String, max:Int=5000000):ByteArray {
         val e=z.getEntry("Metadata/"+name)?:error("Missing "+name+". Slice this project first.")
         require(e.size in 1..max.toLong()){"Invalid "+name}
@@ -50,6 +50,8 @@ fun readPlate(file:File):Plate=ZipFile(file).use { z ->
     val base="plate_"+meta["index"]
     val entry=z.getEntry("Metadata/"+base+".gcode")?:error("Slice this project first.")
     require(entry.size in 1..1_500_000_000L){"Invalid G-code size"}
+    if(summaryOnly)return@use Plate(file,machine,meta["nozzle_diameters"].orEmpty(),tools,
+        meta["prediction"]?.toIntOrNull()?:0,warnings,null,"")
     val md=MessageDigest.getInstance("MD5")
     val prime=mutableListOf<String>()
     var first=false; var layer=0; var collision=false

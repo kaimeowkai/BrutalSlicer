@@ -3,7 +3,7 @@ $ErrorActionPreference='Stop'
 if(!$env:BS_PASS){throw 'Set BS_PASS for this process before signing.'}
 $package=Get-Item "$PSScriptRoot/build/outputs/apk/release/BrutalNative-release-unsigned.apk"
 $dest=New-Item -ItemType Directory -Force $Output
-$name="Brutal-Slicer-2.0.0-alpha1.apk"
+$name="Brutal-Slicer-2.0.0-alpha3.apk"
 $apk=Join-Path $dest $name
 $aligned="$PSScriptRoot/build/ready.apk"
 zipalign.exe -P 16 -f 4 $package.FullName $aligned

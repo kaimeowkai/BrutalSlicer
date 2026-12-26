@@ -76,7 +76,10 @@ val corners=RoundedCornerShape(20.dp)
     if(tab==4){
         BackHandler { Routes.go(0) }
         OrcaTheme {
-            MainScreen(app,act)
+            // Consume cutout and system bars at the shared frame, including side navigation.
+            Box(Modifier.fillMaxSize().background(panel).safeDrawingPadding()) {
+                MainScreen(app,act)
+            }
             LaunchedEffect(app.ready,Routes.pending){
                 if(app.ready){
                     app.call("app.appearance",org.json.JSONObject().put("dark",true)){app.redraw()}
@@ -116,30 +119,34 @@ val corners=RoundedCornerShape(20.dp)
                             }
                             when(tab){
                                 0->{
-                                    Label("ON DEVICE    /    2.0 ALPHA")
-                                    Head("Prepare a print")
-                                    Box(Modifier.fillMaxWidth().background(Brush.linearGradient(listOf(panel,accent.copy(alpha=.13f))),corners)){
-                                        Grid()
-                                        Column(Modifier.padding(18.dp),verticalArrangement=Arrangement.spacedBy(12.dp)){
-                                            Row(verticalAlignment=Alignment.CenterVertically){
-                                                Column(Modifier.weight(1f)){
-                                                    Text("Local slicing",fontWeight=FontWeight.Bold,fontSize=20.sp)
-                                                    Hint("Open STL, OBJ, 3MF, STEP and more.")
-                                                }
-                                                Image(painterResource(R.drawable.printer),"AD5X",Modifier.size(108.dp))
-                                            }
-                                            Action("Open model"){picker.launch(arrayOf("*/*"))}
-                                            Secondary(if(app.hasObjects)"Resume plate" else "Open 3D editor"){studio()}
+                                    val lan=act.getSharedPreferences("lan",0)
+                                    val slot=lan.getInt("picked",0)
+                                    val configured=lan.contains("p"+slot)
+                                    Row(Modifier.fillMaxWidth(),verticalAlignment=Alignment.CenterVertically){
+                                        Column(Modifier.weight(1f),verticalArrangement=Arrangement.spacedBy(6.dp)){
+                                            Head(if(app.hasObjects)"Current plate" else "New plate")
+                                            Hint(if(app.hasObjects)app.project.optString("project").ifBlank{"Untitled"} else "STL, 3MF, OBJ, STEP and more")
                                         }
+                                        Image(painterResource(R.drawable.printer),"AD5X",Modifier.size(104.dp))
                                     }
-                                    Panel{
-                                        Label(if(app.ready)"ACTIVE PROFILE" else "STARTING PROFILE")
-                                        Text(app.presets.optJSONObject("printer")?.optString("name")?:"Flashforge AD5X · 0.4 mm",fontWeight=FontWeight.Bold)
-                                        Hint(app.presets.optJSONObject("print")?.optString("name")?:"PLA  /  0.20 mm layers  /  15% grid")
-                                        Hint("When supports are enabled, the standard profile uses hollow trees on the build plate.")
-                                        TextButton(onClick={studio();app.editing="print"}){ Text("Edit print settings  →") }
+                                    Action("Open model"){picker.launch(arrayOf("*/*"))}
+                                    Secondary(if(app.hasObjects)"Resume plate" else "Open 3D editor"){studio()}
+                                    HorizontalDivider(color=panel)
+                                    Text("Print profile",fontWeight=FontWeight.Bold,fontSize=19.sp)
+                                    Row(Modifier.fillMaxWidth().clickable{studio();app.editing="print"}.padding(vertical=8.dp),verticalAlignment=Alignment.CenterVertically){
+                                        Column(Modifier.weight(1f),verticalArrangement=Arrangement.spacedBy(6.dp)){
+                                            Text(app.presets.optJSONObject("printer")?.optString("name")?:"Flashforge AD5X · 0.4 mm",fontWeight=FontWeight.Medium)
+                                            Hint(app.presets.optJSONObject("print")?.optString("name")?:"PLA · 0.20 mm · 15% grid")
+                                        }
+                                        Icon(Icons.Rounded.Tune,"Edit print settings",tint=accent)
                                     }
-                                    Secondary("Connect an AD5X"){Routes.go(2)}
+                                    HorizontalDivider(color=panel)
+                                    Row(Modifier.fillMaxWidth().clickable{Routes.go(2)}.padding(vertical=10.dp),verticalAlignment=Alignment.CenterVertically){
+                                        Icon(Icons.Rounded.Print,null,tint=subtle)
+                                        Spacer(Modifier.width(12.dp))
+                                        Text(if(configured)"AD5X 0${slot+1} · Printer status" else "Connect an AD5X",Modifier.weight(1f))
+                                        Icon(Icons.Rounded.ChevronRight,null,tint=subtle)
+                                    }
                                 }
                                 1->QueuePage()
                                 2->Printers()

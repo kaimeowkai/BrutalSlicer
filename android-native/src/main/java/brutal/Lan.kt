@@ -68,7 +68,7 @@ fun discover():List<Printer>{
     }
     return found.values.toList()
 }
-private fun Printer.post(path:String,payload:JSONObject?=null,plate:Plate?=null,map:JSONArray?=null,print:Boolean=false):JSONObject{
+private fun Printer.post(path:String,payload:JSONObject?=null,plate:Plate?=null,map:JSONArray?=null,print:Boolean=false,level:Boolean=false,lapse:Boolean=false):JSONObject{
     valid()
     val c=URL("http://"+ip+":8898/"+path).openConnection(Proxy.NO_PROXY) as HttpURLConnection
     try{
@@ -91,7 +91,8 @@ private fun Printer.post(path:String,payload:JSONObject?=null,plate:Plate?=null,
             header("serialNumber",serial);header("checkCode",key);header("fileSize",file.length());header("printNow",print)
             header("useMatlStation",true);header("gcodeToolCnt",plate.tools.size)
             header("materialMappings",base64(requireNotNull(map).toString().toByteArray()))
-            for(k in listOf("levelingBeforePrint","flowCalibration","firstLayerInspection","timeLapseVideo"))header(k,false)
+            header("levelingBeforePrint",print && level);header("timeLapseVideo",print && lapse)
+            header("flowCalibration",false);header("firstLayerInspection",false)
             c.setFixedLengthStreamingMode(file.length()+head.size+tail.size)
             c.outputStream.buffered().use{out->out.write(head);file.inputStream().use{it.copyTo(out)};out.write(tail)}
         }
@@ -128,7 +129,8 @@ fun Printer.control(action:String){
     }
     post("control",payload)
 }
-fun Printer.send(plate:Plate,slots:List<JSONObject>,ids:List<Int>,start:Boolean){
+fun Printer.send(plate:Plate,slots:List<JSONObject>,ids:List<Int>,start:Boolean,level:Boolean=false,lapse:Boolean=false){
+    require(ids.size==plate.tools.size && ids.distinct().size==ids.size){"Check the slot assignments."}
     require(plate.issues.isEmpty() && plate.file.digest()==plate.hash){"Reopen and review this plate."}
     val fresh=detail()
     require(fresh.optString("status")=="ready"&&fresh.optString("errorCode") in listOf("","0","00000000")){"Printer must be ready with no faults."}
@@ -139,5 +141,5 @@ fun Printer.send(plate:Plate,slots:List<JSONObject>,ids:List<Int>,start:Boolean)
         require(s.optString("materialName").equals(tool.material,true)&&s.optString("materialColor")==old.optString("materialColor")){"Spools changed. Review again."}
         mapping.put(jobj("toolId" to tool.id,"slotId" to ids[i],"materialName" to tool.material,"toolMaterialColor" to tool.color,"slotMaterialColor" to s.optString("materialColor")))
     }
-    post("uploadGcode",plate=plate,map=mapping,print=start)
+    post("uploadGcode",plate=plate,map=mapping,print=start,level=level,lapse=lapse)
 }
