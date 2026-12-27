@@ -1,8 +1,12 @@
 # Brutal Slicer
 
-Windows desktop CAD, slicing and toolpath preview for multicolor 3D printing. Design a part, choose a printer profile, and inspect each color change before sending a job.
+Brutal Slicer brings CAD, slicing and toolpath preview to Windows and Android. Design a part, choose a printer profile, and preview the toolpaths before sending a job.
 
 **[Download 0.8.1 for Windows x64](https://github.com/kaimeowkai/BrutalSlicer/releases/download/v0.8.1/Brutal-Slicer-0.8.1-Windows-x64.zip)** · [Release notes and checksums](https://github.com/kaimeowkai/BrutalSlicer/releases/tag/v0.8.1) · [Build from source](Build.txt)
+
+**[Download 2.0.0 Alpha 3 for Android (signed APK)](https://github.com/kaimeowkai/BrutalSlicer/releases/download/android-v2.0.0-alpha3/Brutal-Slicer-2.0.0-alpha3.apk)** · [Android release notes and installation instructions](https://github.com/kaimeowkai/BrutalSlicer/releases/tag/android-v2.0.0-alpha3) · Android 9+ (ARM64 or x86-64)
+
+## Windows
 
 **[Full feature list](#features)** · [New in 0.8.1](#new-in-081) · [All 428 profile controls](#all-428-profile-controls) · [Printer coverage](Printer-coverage.csv)
 
